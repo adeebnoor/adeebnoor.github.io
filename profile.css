@@ -121,3 +121,4 @@
 }
 @media print{.executive-sheet .cv-role{break-inside:avoid}.catalog .catalog-filter,.catalog .more-records{display:none!important}}
 .catalog .record h3 a:hover,.catalog .record p a[href*="scholar.google.com"]{color:var(--t-green);text-decoration:underline;text-underline-offset:3px}
+.year-span{white-space:nowrap}

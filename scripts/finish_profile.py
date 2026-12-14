@@ -61,4 +61,10 @@ for lang in ('en','ar'):
         # These new page fragments are outside the analytics service's fixed allowlist.
         doc = re.sub(r'<a\b[^>]*\bhref="[^"]*#(?:catalog|hospital-it|portfolio-scope)"[^>]*>',
                      lambda m: m[0] if 'data-analytics-ignore' in m[0] else m[0][:-1]+' data-analytics-ignore>',doc)
+        if ar and key in ('index','impact','about','advisory','executive-cv'):
+            # Keep numeric ranges in chronological order and on a single line in RTL.
+            def years(match):
+                return re.sub(r'(?<![0-9])20[0-9]{2}–20[0-9]{2}(?![0-9])',
+                              r'<bdi dir="ltr" class="year-span">\g<0></bdi>', match[0])
+            doc = re.sub(r'(?<!class="year-span")>[^<>]{0,150}20[0-9]{2}–20[0-9]{2}[^<>]{0,90}(?=<)',years,doc)
         path.write_text(doc)
