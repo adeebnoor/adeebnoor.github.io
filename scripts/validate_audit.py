@@ -29,18 +29,24 @@ for lang in ('en','ar'):
  catalog=(ROOT/(prefix+'ventures.html')).read_text()
  assert re.findall(r'data-project="([^"]+)"',catalog)==[p['id'] for p in featured_projects]
  assert home.count('id="work-and-ideas"')==1
- for page in ('index.html','about.html'):
+ for page in ('index.html','about.html','impact.html','executive-cv.html','contact.html'):
   docs=Doc((ROOT/(prefix+page)).read_text());people=[]
   for s in docs.scripts:
    if s.get('@type')=='Person': people.append(s)
    elif s.get('@type')=='ProfilePage' and isinstance(s.get('mainEntity'),dict) and s['mainEntity'].get('@type')=='Person': people.append(s['mainEntity'])
   assert len(people)==1 and 'https://github.com/adeebnoor' in people[0]['sameAs']
- for page in ('contact.html','writing/index.html'):
+  assert people[0]['email']=='mailto:adeeb.noor@gmail.com'
+  assert people[0]['knowsAbout'][:5]==json.loads((ROOT/'data/site_identity.json').read_text())['executive']['expertise'][:5]
+ for page in ('contact.html','ideas/index.html'):
   source=(ROOT/(prefix+page)).read_text();doc=Doc(source)
   forms=[a for t,a in doc.tags if t=='form' and 'data-inquiry-form' in a]
   assert len(forms)==1 and forms[0]['method']=='post'
   inputs={a.get('name'):a for t,a in doc.tags if t=='input'}
   assert inputs['email']['type']=='email' and 'required' in inputs['consent']
+  if page=='contact.html':
+   options=[a['value'] for t,a in doc.tags if t=='option']
+   for option in ('executive_search','search_firm'): assert options.count(option)==1,option
+   assert 'arnoor@kau.edu.sa' not in source
   assert 'site-inquiry-config' in source and 'contact-form.js' in source
  for a in ideas['articles']:
   source=(ROOT/(prefix+a['path'].lstrip('/'))).read_text();doc=Doc(source)

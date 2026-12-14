@@ -9,6 +9,7 @@ from html import escape as e
 from email.utils import format_datetime
 from datetime import datetime, timezone
 import json
+import hashlib
 import re
 import xml.etree.ElementTree as ET
 from localize_site import PAGES, public_path, finish
@@ -86,6 +87,7 @@ def inquiry_form(lang, updates=False):
     if not updates:
         fields+=input_field('organization',text('Organization / affiliation (optional)','الجهة أو الانتماء (اختياري)',lang),lang,autocomplete='organization')
         fields+=select_field('engagement',text('What is this request about?','ما نوع الطلب؟',lang),[
+            ('executive_search','Executive search / board appointment','ترشيح تنفيذي / عضوية مجلس إدارة'),
             ('advisory','Advisory or leadership engagement','استشارة أو تكليف قيادي'),
             ('board','Board / expert committee','مجلس إدارة / لجنة خبراء'),
             ('venture','Funding / investment','تمويل / استثمار'),
@@ -93,10 +95,11 @@ def inquiry_form(lang, updates=False):
             ('speaking','Lecture / keynote / workshop','محاضرة / كلمة / ورشة'),
             ('research','Partnership / collaboration','شراكة / تعاون')],lang)
         fields+=select_field('audience',text('I am contacting as','أتواصل بصفتي',lang),[
+            ('search_firm','Executive search firm','شركة توظيف تنفيذي'),
             ('institution','Institution / government','جهة مؤسسية أو حكومية'),('company','Company / investor','شركة أو مستثمر'),('researcher','Researcher / academic','باحث أو أكاديمي'),('student','Student','طالب')],lang)
         fields+=select_field('timeline',text('Desired timeline','الإطار الزمني المطلوب',lang),[('soon','Within a month','خلال شهر'),('quarter','Within three months','خلال ثلاثة أشهر'),('later','Later / exploratory','لاحقًا أو استكشافي')],lang)
         fields+=select_field('authority',text('Your role in the decision','دورك في القرار',lang),[('decision_maker','Decision maker / sponsor','صاحب القرار أو الراعي'),('team','Project team / recommender','فريق المشروع أو مقدم التوصية'),('individual','Individual inquiry / student','تواصل فردي أو طالب')],lang)
-        fields+='<div class="audit-field audit-full"><label for="inquiry-problem">'+text('What problem are you trying to solve? What outcome would be useful?','ما المشكلة التي تريد حلّها؟ وما النتيجة التي تحتاجها؟',lang)+'</label><textarea id="inquiry-problem" name="problem" minlength="20" maxlength="4000" required aria-describedby="inquiry-help"></textarea><p class="audit-help" id="inquiry-help">'+text('20–4,000 characters. Do not include patient information, passwords or confidential institutional material.','من 20 إلى 4,000 حرف. لا تُدرج بيانات مرضى أو كلمات مرور أو مواد مؤسسية سرية.',lang)+'</p></div>'
+        fields+='<div class="audit-field audit-full"><label for="inquiry-problem">'+text('What role, appointment or project would you like to discuss?','ما المنصب أو التكليف أو المشروع الذي ترغب في مناقشته؟',lang)+'</label><textarea id="inquiry-problem" name="problem" minlength="20" maxlength="4000" required aria-describedby="inquiry-help"></textarea><p class="audit-help" id="inquiry-help">'+text('20–4,000 characters. Do not include patient information, passwords or confidential institutional material.','من 20 إلى 4,000 حرف. لا تُدرج بيانات مرضى أو كلمات مرور أو مواد مؤسسية سرية.',lang)+'</p></div>'
     fields+='<div class="audit-honeypot" aria-hidden="true"><label for="inquiry-website">'+text('Website','الموقع الإلكتروني',lang)+'</label><input id="inquiry-website" name="website" tabindex="-1" autocomplete="off"></div>'
     consent=text('I agree that Adeeb Noor may use these details to respond to this request.','أوافق على استخدام أديب نور لهذه البيانات للرد على هذا الطلب.',lang)
     if updates:
@@ -105,11 +108,12 @@ def inquiry_form(lang, updates=False):
     fields+='<div class="audit-full"><button class="audit-button" type="submit" disabled>'+text('Save update request' if updates else 'Send inquiry','احفظ طلب التحديثات' if updates else 'أرسل الطلب',lang)+'</button></div><p class="audit-status audit-full" data-form-status role="status" aria-live="polite" tabindex="-1"></p>'
     note=text('Requests are saved in a private inbox; an automatic email receipt is not sent.','تُحفظ الطلبات في صندوق خاص، ولا تُرسل رسالة تأكيد آلية إلى البريد.',lang)
     if updates: note=text('This is a request for email updates, not an active newsletter subscription. Requests require review and email confirmation. RSS is available immediately.','هذا طلب لتحديثات بريدية، وليس اشتراكًا مفعّلًا في نشرة. يحتاج الطلب إلى مراجعة وتأكيد البريد. أما RSS فمتاح فورًا.',lang)
-    return '<section class="audit-section" id="'+('essay-updates' if updates else 'inquiry-form')+'"><div class="audit-kicker">'+text('Stay in touch' if updates else 'A focused conversation','ابقَ على تواصل' if updates else 'محادثة محددة الهدف',lang)+'</div><h2>'+text('Follow the essays.' if updates else 'Tell me what you are working on.','تابع المقالات.' if updates else 'أخبرني بما تعمل عليه.',lang)+'</h2><p>'+note+'</p><form method="post" class="audit-form" data-inquiry-form data-kind="'+kind+'">'+fields+'</form><noscript><p>'+text('JavaScript is needed for the form. Please use email instead.','يحتاج النموذج إلى JavaScript. استخدم البريد بدلًا منه.',lang)+'</p></noscript><div class="audit-links">'+link('mailto:'+IDENTITY['institutional_email'],IDENTITY['institutional_email'],lang)+ (link('/feed.xml',text('RSS feed','خلاصة RSS',lang),lang) if updates else '')+'</div></section>'
+    fallback=IDENTITY['opportunities_email']
+    return '<section class="audit-section" id="'+('essay-updates' if updates else 'inquiry-form')+'"><div class="audit-kicker">'+text('Stay in touch' if updates else 'A focused conversation','ابقَ على تواصل' if updates else 'محادثة محددة الهدف',lang)+'</div><h2>'+text('Follow the essays.' if updates else 'What would you like to discuss?','تابع المقالات.' if updates else 'ما الذي ترغب في مناقشته؟',lang)+'</h2><p>'+note+'</p><form method="post" class="audit-form" data-inquiry-form data-kind="'+kind+'">'+fields+'</form><noscript><p>'+text('JavaScript is needed for the form. Please use email instead.','يحتاج النموذج إلى JavaScript. استخدم البريد بدلًا منه.',lang)+'</p></noscript><div class="audit-links">'+link('mailto:'+fallback,fallback,lang)+ (link('/feed.xml',text('RSS feed','خلاصة RSS',lang),lang) if updates else '')+'</div></section>'
 
 
 def footer(lang):
-    links=[('/ideas/','Ideas','الأفكار'),('/writing/','Essays','المقالات'),('/engagements.html','Selected engagements','نماذج من العمل'),('/speaking.html','Speaking & media','التحدث والإعلام'),
+    links=[('/ideas/','Ideas & essays','الأفكار والمقالات'),('/engagements.html','Selected engagements','نماذج من العمل'),('/speaking.html','Speaking & media','التحدث والإعلام'),
            ('https://scholar.google.com/citations?user=XUQD1WAAAAAJ&hl=en','Google Scholar','Google Scholar'),
            ('https://orcid.org/0000-0002-8251-1853','ORCID','ORCID'),
            ('https://www.linkedin.com/in/adeeb-noor','LinkedIn','LinkedIn'),
@@ -121,7 +125,7 @@ def common_head(lang, form=False):
     html='<link rel="stylesheet" href="/audit.css?v='+VERSION+'"><link rel="alternate" type="application/rss+xml" title="'+text('Adeeb Noor — Essays','أديب نور — المقالات',lang)+'" href="'+url('/feed.xml',lang)+'">'
     if form:
         html+=json_script({'endpoint':ORIGIN.replace('https://adeebnoor.github.io', 'https://xcirpzxpcpbxpowjbpiq.supabase.co')+'/functions/v1/portfolio-inquiries','publicAnonKey':CONFIG['publicAnonKey']},'application/json','site-inquiry-config')
-        html+='<script defer src="/contact-form.js?v='+VERSION+'"></script>'
+        html+='<script defer src="/contact-form.js?v='+hashlib.sha256((ROOT/'contact-form.js').read_bytes()).hexdigest()[:12]+'"></script>'
     return html
 
 
@@ -153,14 +157,14 @@ def render_inbox(lang):
 
 
 def person(lang):
-    return {'@context':'https://schema.org','@type':'Person','@id':ORIGIN+'/#person','name':'Adeeb Noor','alternateName':['أديب نور','B. Adeeb Noor'],'url':ORIGIN+'/','jobTitle':[PROFILE['role'][lang],PROFILE['faculty'][lang]],'image':ORIGIN+'/assets/adeeb-portrait.jpg','worksFor':{'@type':'CollegeOrUniversity','name':'King Abdulaziz University'},'sameAs':['https://www.linkedin.com/in/adeeb-noor','https://scholar.google.com/citations?user=XUQD1WAAAAAJ&hl=en','https://orcid.org/0000-0002-8251-1853',DATA['github'],'https://x.com/AdeebnooR']}
+    return {'@context':'https://schema.org','@type':'Person','@id':ORIGIN+'/#person','email':'mailto:'+IDENTITY['opportunities_email'],'knowsAbout':PROFILE['expertise'],'name':'Adeeb Noor','alternateName':['أديب نور','B. Adeeb Noor'],'url':ORIGIN+'/','jobTitle':[PROFILE['role'][lang],PROFILE['faculty'][lang]],'image':ORIGIN+'/assets/adeeb-portrait.jpg','worksFor':{'@type':'CollegeOrUniversity','name':'King Abdulaziz University'},'sameAs':['https://www.linkedin.com/in/adeeb-noor','https://scholar.google.com/citations?user=XUQD1WAAAAAJ&hl=en','https://orcid.org/0000-0002-8251-1853',DATA['github'],'https://x.com/AdeebnooR']}
 
 
 def essay_meta(article,lang):
     target=(('ar/' if lang=='ar' else '')+article['path'].lstrip('/'))
     date=DATES.get(target,{})
     image=ORIGIN+'/assets/essays/'+article['slug']+'-'+lang+'.png'
-    schema={'@context':'https://schema.org','@type':'Article','@id':ORIGIN+url(article['path'],lang)+'#article','headline':article['title'][lang],'description':article['standfirst'][lang],'author':{'@type':'Person','@id':ORIGIN+'/#person','name':'Adeeb Noor','url':ORIGIN+'/about.html'},'mainEntityOfPage':ORIGIN+url(article['path'],lang),'inLanguage':lang,'image':[image],'dateModified':'2026-09-13'}
+    schema={'@context':'https://schema.org','@type':'Article','@id':ORIGIN+url(article['path'],lang)+'#article','headline':article['title'][lang],'description':article['standfirst'][lang],'author':{'@type':'Person','@id':ORIGIN+'/#person','email':'mailto:'+IDENTITY['opportunities_email'],'knowsAbout':PROFILE['expertise'],'name':'Adeeb Noor','url':ORIGIN+'/about.html','alternateName':['أديب نور','B. Adeeb Noor']},'mainEntityOfPage':ORIGIN+url(article['path'],lang),'inLanguage':lang,'image':[image],'dateModified':'2026-09-13'}
     if date.get('published'): schema['datePublished']=date['published']
     meta=json_script(schema)+'<meta property="og:type" content="article"><meta property="og:image" content="'+image+'"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="'+e(article['title'][lang],quote=True)+'"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+image+'"><meta property="article:modified_time" content="2026-09-13">'
     if date.get('published'): meta+='<meta property="article:published_time" content="'+e(date['published'],quote=True)+'">'
@@ -198,7 +202,7 @@ def build():
             elif page=='inquiries/index.html': source=render_inbox(lang)
             else: source=BLOCK.sub('',target.read_text())
             if page in ('404.html','collaborate.html'): continue
-            is_form=page in ('contact.html','writing/index.html')
+            is_form=page in ('contact.html','ideas/index.html')
             source=source.replace('</head>',block('head',common_head(lang,is_form))+'</head>')
             if page not in ('inquiries/index.html','analytics/index.html'):
                 source=source.replace('</body>',block('footer',footer(lang))+'</body>')
@@ -212,7 +216,7 @@ def build():
             if page=='contact.html':
                 # Put the real form before the five service cards.
                 source=add_to_main(source,'intake',inquiry_form(lang)+services(lang),True)
-                actions='<div class="hero-actions"><a class="primary" href="#inquiry-form">'+text('Open inquiry form','افتح نموذج التواصل',lang)+'</a><a href="mailto:'+IDENTITY['institutional_email']+'">'+text('Email instead','البريد بديلًا',lang)+'</a></div>'
+                actions='<div class="hero-actions"><a class="primary" href="#inquiry-form">'+text('Open inquiry form','افتح نموذج التواصل',lang)+'</a><a href="mailto:'+IDENTITY['opportunities_email']+'">'+text('Email instead','البريد بديلًا',lang)+'</a></div>'
                 source,count=re.subn(r'(<section class="page-hero">.*?)<div class="hero-actions">.*?</div>',lambda m:m[1]+actions,source,count=1,flags=re.S)
                 if count!=1: raise ValueError('Contact hero action target missing')
                 # Keep mail as an explicit fallback, while qualifying audience CTAs.
@@ -228,10 +232,10 @@ def build():
                 source=add_to_main(source,'repositories',panel)
             if page=='publications.html':
                 source=add_to_main(source,'public-catalog',publications(lang),True)
-            if page=='writing/index.html': source=add_to_main(source,'updates',inquiry_form(lang,True))
+            if page=='ideas/index.html': source=add_to_main(source,'updates',inquiry_form(lang,True))
             if page=='privacy.html':
                 copy=text('Contact and essay-update requests are separate from anonymous visit analytics. With your permission, the form sends your name, email and the fields you complete to a private Supabase database hosted in Australia. Only the site owner can read requests through the protected inbox. No form content is sent to analytics or placed in public GitHub files. Requests older than 180 days are removed during subsequent submissions or owner access; removal is not an always-running scheduled job. An email-update request is pending review, not an active newsletter subscription. No automated emails are sent. A short-lived, keyed anti-abuse fingerprint is used for rate limiting; the raw IP address is not stored in the inquiry tables. Do not include confidential or health information. To ask for deletion or withdraw an update request, contact the email below.','طلبات التواصل وتحديثات المقالات منفصلة عن إحصاءات الزيارات المجهولة. بعد موافقتك، يرسل النموذج اسمك وبريدك والحقول التي تعبئها إلى قاعدة بيانات Supabase خاصة مستضافة في أستراليا. يطّلع صاحب الموقع فقط على الطلبات عبر الصندوق المحمي. لا يُرسل محتوى النموذج إلى الإحصاءات ولا يُنشر في ملفات GitHub العامة. تُحذف الطلبات الأقدم من 180 يومًا عند استقبال طلبات لاحقة أو فتح الصندوق؛ وليست هذه عملية حذف مجدولة تعمل باستمرار. طلب التحديثات البريدية قيد المراجعة، وليس اشتراكًا مفعّلًا. لا تُرسل رسائل آلية. يُستخدم معرّف قصير الأجل مشتق بمفتاح للحماية من الإساءة وتحديد عدد الطلبات؛ ولا يُحفظ عنوان IP الأصلي في جداول الطلبات. لا تُرسل معلومات صحية أو سرية. لطلب الحذف أو سحب طلب التحديثات، تواصل عبر البريد أدناه.',lang)
-                source=add_to_main(source,'inquiry-privacy','<section class="audit-section" id="inquiry-privacy"><h2>'+text('Contact form privacy','خصوصية نموذج التواصل',lang)+'</h2><p>'+copy+'</p>'+link('mailto:'+IDENTITY['institutional_email'],IDENTITY['institutional_email'],lang)+'</section>')
+                source=add_to_main(source,'inquiry-privacy','<section class="audit-section" id="inquiry-privacy"><h2>'+text('Contact form privacy','خصوصية نموذج التواصل',lang)+'</h2><p>'+copy+'</p>'+link('mailto:'+IDENTITY["opportunities_email"],IDENTITY["opportunities_email"],lang)+'</section>')
             if page=='analytics/index.html':
                 source=add_to_main(source,'owner-inbox','<section class="audit-section"><h2>'+text('Professional inquiries','طلبات التواصل المهني',lang)+'</h2>'+link('/inquiries/',text('Open private inquiry inbox →','افتح صندوق الطلبات الخاص ←',lang),lang,'audit-button')+'</section>')
             for article in IDEAS['articles']:

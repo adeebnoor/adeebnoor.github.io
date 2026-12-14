@@ -91,12 +91,12 @@ def research_entry(lang):
     all_pubs = 'كل الأعمال العلمية' if ar else 'All research outputs'
     selected = ['10.1038/s41598-026-67997-7', '10.1002/jcph.70220', '10.1093/jamia/ocw128']
     cards = ''.join(record(next(w for w in WORKS if w['type']=='article' and w['doi'].lower().startswith(doi)), lang, True) for doi in selected)
-    return ('<!-- profile-research:start --><section class="section field-research" id="research-metrics"><div class="wrap">'
+    return ('<!-- profile-research:start --><section class="section field-research" id="research-metrics"><div class="wrap" id="latest-research">'
             f'<div class="section-heading"><div><div class="label">{label}</div><h2>{title}</h2></div>'
             f'<a href="{p}/publications.html#catalog" data-analytics-ignore>{all_pubs} ({len(WORKS)}) {"←" if ar else "→"}</a></div>'
             f'<div class="paper-row">{cards}</div><p class="field-links"><a href="{e(PROFILE["scholar"])}">Google Scholar ↗</a>'
             f'<a href="{p}/academic-cv.html">{"السيرة الأكاديمية" if ar else "Academic CV"}</a>'
-            f'<a href="{p}/research.html#projects">{"مشاريع المختبر" if ar else "Lab projects"}</a></p></div></section><!-- profile-research:end -->')
+            f'<a id="adeeb-lab" href="{p}/research.html#projects">{"مشاريع مختبر أديب" if ar else "Adeeb Lab projects"}</a><a href="{p}/publications.html#latest-research">{"مستجدات الأبحاث" if ar else "Research updates"}</a></p></div></section><!-- profile-research:end -->')
 
 
 def publications(lang):
@@ -117,8 +117,6 @@ def publications(lang):
 
 
 def linkedin_archive(posts,lang):
-    if len(posts)<=3:
-        return ''
     ar=lang=='ar'
     title='تصفّح أرشيف LinkedIn' if ar else 'Browse the LinkedIn archive'
     rows=[]
@@ -137,9 +135,9 @@ def linkedin_archive(posts,lang):
         date = e(post['date'])
         rows.append(f'<article class="record" data-entry="{lang_code}"><time datetime="{date}" dir="ltr">{date}</time>'
                     f'<p lang="{lang_code}" dir="auto"><a href="{e(link)}" target="_blank" rel="noopener noreferrer" data-analytics-ignore>{e(text)} ↗</a></p></article>')
-    return ('<details class="catalog" data-catalog id="posts-archive"><summary>'+title+' ('+str(len(rows))+')</summary>'
+    return ('<section class="catalog" data-catalog id="posts-archive"><h2>'+title+' ('+str(len(rows))+')</h2>'
             +tools(lang,{'ar':('Arabic','العربية'),'en':('English','الإنجليزية')})+
-            '<div class="entry-list">'+''.join(rows)+'</div>'+more(lang)+'</details>')
+            '<div class="entry-list">'+''.join(rows)+'</div>'+more(lang)+'</section>')
 
 
 LINKEDIN = json.loads((ROOT/'data'/'linkedin-posts.json').read_text(encoding='utf-8'))
@@ -154,7 +152,9 @@ def excerpt(text, limit=240):
 
 
 def linkedin(lang):
-    posts = LINKEDIN['posts'][:3]
+    selected = LINKEDIN['featured']
+    by_url = {p['url']:p for p in LINKEDIN['posts']}
+    posts = [by_url[url] for url in selected if url in by_url][:3]
     if not posts:
         return ''
     ar = lang == 'ar'
@@ -168,14 +168,44 @@ def linkedin(lang):
                   f'<a href="{e(post["url"], quote=True)}" target="_blank" rel="noopener noreferrer" data-analytics-ignore>'
                   f'{"اقرأ على LinkedIn" if ar else "Read on LinkedIn"} <span aria-hidden="true">↗</span></a></article>')
     head = ('<div class="section-heading"><div><div class="label">' + ('من LinkedIn' if ar else 'From LinkedIn') + '</div><h2>'
-            + ('آخر ما كتبت.' if ar else 'Latest writing and updates.') + '</h2></div><a href="' + LINKEDIN['profile'] + '">'
+            + ('مختارات من كتاباتي' if ar else 'Selected writing on leadership and AI') + '</h2></div><a href="' + LINKEDIN['profile'] + '">'
             + ('تابعني على LinkedIn ←' if ar else 'Follow on LinkedIn →') + '</a></div>')
     return ('<!-- polish:linkedin:start --><section class="section t-linkedin" id="linkedin" aria-label="LinkedIn"><div class="wrap">'
-            + head + '<div class="t-post-grid">' + cards + '</div>' + linkedin_archive(LINKEDIN["posts"],lang) + '</div></section><!-- polish:linkedin:end -->')
+            + head + '<div class="t-post-grid">' + cards + '</div>' + '</div></section><!-- polish:linkedin:end -->')
+
+
+
+def build_archive(lang):
+    """Preserve the whole archive separately from the three editorial picks."""
+    ar = lang == 'ar'
+    base = ROOT/('ar' if ar else '')
+    home = (base/'index.html').read_text()
+    header = re.search(r'<header class="site-header">.*?</header>',home,re.S)[0]
+    header = re.sub(r'(<a class="site-language" href=")[^"]+"',r'\1'+('/linkedin.html' if ar else '/ar/linkedin.html')+'"',header)
+    assets = ''.join(re.findall(r'<(?:link rel="stylesheet" href="/(?:portfolio|site-nav|polish|theme|profile)\.css[^>]*>|script defer src="/(?:site-nav|profile-catalog)\.js[^>]*></script>)',home))
+    title = 'أرشيف LinkedIn · أديب نور' if ar else 'LinkedIn archive · Adeeb Noor'
+    prefix = '/ar/' if ar else '/'
+    root = 'https://adeebnoor.github.io'
+    card = root + PROFILE['card'][lang]
+    archive = linkedin_archive(LINKEDIN['posts'],lang)
+    archive = archive.replace('<h2>','<h1>').replace('</h2>','</h1>')
+    return (f'<!doctype html><html lang="{lang}" dir="{"rtl" if ar else "ltr"}"><head><meta charset="utf-8">'
+            f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>'
+            '<meta name="robots" content="noindex,follow">'
+            f'<link rel="canonical" href="{root}{prefix}linkedin.html">'
+            f'<link rel="alternate" hreflang="en" href="{root}/linkedin.html"><link rel="alternate" hreflang="ar" href="{root}/ar/linkedin.html">'
+            f'<meta property="og:title" content="{title}"><meta property="og:image" content="{card}">'
+            '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{card}">{assets}</head>'
+            f'<body class="linkedin-archive">{header}<main class="wrap content" id="content">'
+            f'<p class="field-links"><a href="{prefix}ideas/">{"الأفكار والمقالات" if ar else "Ideas and essays"}</a>'
+            f'<a href="{LINKEDIN["profile"]}">{"حسابي على LinkedIn" if ar else "My LinkedIn profile"} ↗</a></p>{archive}</main>'
+            f'<footer class="footer"><div class="wrap"><a href="{prefix}contact.html">{"تواصل" if ar else "Contact"}</a> · '
+            '<a href="mailto:adeeb.noor@gmail.com">adeeb.noor@gmail.com</a></div></footer></body></html>')
 
 
 def refresh_catalogs():
-    """Refresh the four generated pages from a small checkout without build dependencies."""
+    """Refresh the six generated pages from a small checkout without build dependencies."""
     files = {}
     if not WORKS or len(WORKS) != len({w['id'] for w in WORKS}):
         raise ValueError('Missing or duplicate work IDs')
@@ -184,6 +214,7 @@ def refresh_catalogs():
         raise ValueError('Duplicate DOI')
     for lang in ('en', 'ar'):
         base = ROOT / ('ar' if lang=='ar' else '')
+        files[base/'linkedin.html'] = build_archive(lang)
         for page, marker, replacement in [
             ('index', 'polish:linkedin', linkedin(lang)),
             ('index', 'profile-research', research_entry(lang)),
@@ -196,7 +227,7 @@ def refresh_catalogs():
                 raise ValueError(f'Check {marker} in {file}')
             files[file] = block.sub(lambda _: replacement, doc)
     for path, doc in files.items():
-        if doc != path.read_text(encoding='utf-8'):
+        if not path.exists() or doc != path.read_text(encoding='utf-8'):
             path.write_text(doc, encoding='utf-8')
             print('Updated', path.relative_to(ROOT))
 

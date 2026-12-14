@@ -9,6 +9,7 @@ import json
 import re
 from html import escape
 from profile_catalog import linkedin, LINKEDIN_BLOCK
+from executive import PROFILE, IDENTITY
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP = ('kinetic-hr/', 'SulTaN/', 'lab/')
@@ -33,29 +34,26 @@ COUNT_ENDPOINT = 'https://xcirpzxpcpbxpowjbpiq.supabase.co/functions/v1/portfoli
 JS_VERSION = hashlib.sha256((ROOT/'visitor-count.js').read_bytes()).hexdigest()[:10]
 SERVICES = re.compile(r'<!-- site-audit:home-services:start -->.*?<!-- site-audit:home-services:end -->', re.S)
 
-CTA = {
-    'en': ('Have a decision that deserves better evidence?',
-           'Share the question, the decision it informs and your timeline. We will agree scope after a short first conversation.',
-           ('/contact.html#inquiry-form', 'Start a conversation →'), ('/executive-cv.html', 'Executive CV')),
-    'ar': ('هل لديك قرار يستحق أدلة أفضل؟',
-           'شاركني السؤال والقرار الذي يخدمه والإطار الزمني. نتفق على النطاق بعد محادثة أولى قصيرة.',
-           ('/ar/contact.html#inquiry-form', 'ابدأ محادثة ←'), ('/ar/executive-cv.html', 'السيرة التنفيذية')),
-}
-
-
-def cta(lang):
-    title, text, primary, secondary = CTA[lang]
+def cta(lang, partnerships=False):
+    ar=lang=='ar'
+    title='التعيينات التنفيذية وعضوية المجالس' if ar else 'Executive, board and advisory appointments'
+    text='للتواصل بشأن الترشيحات التنفيذية وعضوية المجالس، راسلني مباشرة.' if ar else 'For executive search and board conversations, please email me directly.'
+    link=''
+    if partnerships:
+        label='الشراكات البحثية' if ar else 'Research partnerships'
+        link=f'<p><a href="{"/ar" if ar else ""}/research.html#lab-contact">{label} {"←" if ar else "→"}</a></p>'
     return ('<!-- polish:cta:start --><section class="polish-cta" aria-labelledby="polish-cta-title"><div class="wrap"><div>'
-            f'<h2 id="polish-cta-title">{title}</h2><p>{text}</p></div><div class="polish-cta-actions">'
-            f'<a class="primary" href="{primary[0]}">{primary[1]}</a><a href="{secondary[0]}">{secondary[1]}</a>'
+            f'<h2 id="polish-cta-title">{title}</h2><p>{text}</p>{link}</div><div class="polish-cta-actions">'
+            f'<a class="primary" href="{PROFILE["pdf"][lang]}" data-analytics-ignore download>{"السيرة التنفيذية (PDF)" if ar else "Executive CV (PDF)"}</a>'
+            f'<a href="mailto:{IDENTITY["opportunities_email"]}">{"راسلني" if ar else "Email me"}</a>'
             '</div></div></section><!-- polish:cta:end -->')
 
 
 TEXT = {
     'en': {'start': 'Start here', 'paths': 'Find the right way in.', 'who': 'Or start from who you are', 'res': 'Profiles and resources',
-           'q_label': 'Recommendations', 'q_title': 'What colleagues say.', 'q_note': 'Excerpts from public LinkedIn recommendations.', 'q_more': 'All recommendations on LinkedIn →'},
+           'q_label': 'Recommendations', 'q_title': 'What colleagues say.', 'q_note': 'Excerpts from LinkedIn recommendations.', 'q_more': 'LinkedIn profile →'},
     'ar': {'start': 'ابدأ من هنا', 'paths': 'اختر مدخلك إلى عملي.', 'who': 'أو ابدأ بحسب صفتك', 'res': 'الملفات والمصادر',
-           'q_label': 'توصيات', 'q_title': 'ماذا يقول الزملاء؟', 'q_note': 'مقتطفات مترجمة من توصيات منشورة بالإنجليزية على LinkedIn.', 'q_more': 'كل التوصيات على LinkedIn ←'},
+           'q_label': 'توصيات', 'q_title': 'ماذا يقول الزملاء؟', 'q_note': 'مقتطفات مترجمة من توصيات منشورة بالإنجليزية على LinkedIn.', 'q_more': 'الملف الشخصي على LinkedIn ←'},
 }
 
 
@@ -65,7 +63,7 @@ def testimonials(lang):
         f'<figure class="polish-quote"><blockquote><p>{escape(item.get("excerpt",item["quote"])[lang])}</p></blockquote>'
         f'<figcaption><span class="polish-avatar" aria-hidden="true">{escape(item["initials"])}</span><span><b>{escape(item["name"])}</b>'
         f'<small>{escape(item["title"][lang])}</small><small>{escape(item["relation"][lang])}</small></span></figcaption></figure>'
-        for item in TESTIMONIALS['items'][:2])
+        for item in TESTIMONIALS['items'])
     return ('<!-- polish:testimonials:start --><section class="section polish-quotes" id="recommendations" aria-labelledby="recommendations-title"><div class="wrap">'
             f'<div class="section-heading"><div><div class="label">{t["q_label"]}</div><h2 id="recommendations-title">{t["q_title"]}</h2></div>'
             f'<a href="{TESTIMONIALS["source"]}">{t["q_more"]}</a></div><div class="polish-quote-grid" role="region" tabindex="0" aria-label="{t["q_label"]}">{cards}</div>'
@@ -158,14 +156,15 @@ for path in sorted(ROOT.rglob('*.html')):
     source = VISITORS_STYLE_BLOCK.sub('', original)
     if rel.startswith(DESIGN_SKIP):
         # HEALTHx retains its own design; only the new footer count is styled.
-        source = source.replace('</head>', VISITORS_STYLE + '</head>', 1)
+        pass
     else:
         source = CSS_BLOCK.sub('', source)
         source = source.replace('</head>', f'<!-- polish:css:start --><link rel="stylesheet" href="/polish.css?v={CSS_VERSION}"><link rel="stylesheet" href="/theme.css?v={THEME_VERSION}"><!-- polish:css:end --></head>', 1)
-    # Aggregate visitor count beside the privacy link (hidden until the public endpoint answers).
+    # Retire the public counter while preserving the private analytics integration.
     source = VISITORS_BLOCK.sub('', source)
-    source = PRIVACY_END.sub(lambda m: '<!-- polish:visitors:start --><span class="visitor-count" data-visitor-count data-endpoint="' + COUNT_ENDPOINT
-                             + '" hidden></span><script defer src="/visitor-count.js?v=' + JS_VERSION + '"></script><!-- polish:visitors:end --></div>' + m[1], source, count=1)
+    if rel in ('about.html','impact.html','ar/about.html','ar/impact.html'):
+        lang='ar' if rel.startswith('ar/') else 'en'
+        source=CTA_BLOCK.sub('',source).replace('</main>',cta(lang,True)+'</main>',1)
     if rel in ('index.html', 'ar/index.html'):
         source = polish_home(source, 'ar' if rel.startswith('ar/') else 'en')
     if source != original:

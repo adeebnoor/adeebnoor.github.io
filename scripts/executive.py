@@ -30,7 +30,7 @@ def hero(lang):
             f'<a class="button" href="{prefix}/impact.html">{record}</a><a class="button" href="{prefix}/contact.html">{contact}</a></div>'
             f'<p class="exec-links"><a href="{prefix}/publications.html#catalog" data-analytics-ignore>{publications}</a>'
             f'<a href="{prefix}/research.html">{"الأبحاث والمختبر" if ar else "Research &amp; Lab"}</a>'
-            f'<a href="#linkedin" data-analytics-ignore>LinkedIn</a></p>'
+            f'<a href="{esc(PROFILE["linkedin"])}">LinkedIn ↗</a></p>'
             f'<img class="exec-portrait" src="/assets/adeeb-portrait.jpg" width="480" height="480" alt="{alt}" fetchpriority="high"></div></section>')
 
 
@@ -59,7 +59,7 @@ def render_cv(lang):
                 f'<article class="cv-sheet executive-sheet"><header class="cv-head"><div><h1>{name}</h1>'
                 f'<div class="cv-title">{esc(i["role"][lang])}</div><div class="cv-subtitle">{esc(i["faculty"][lang])}</div></div>'
                 f'<div class="cv-contact">{location}<br><a href="mailto:{email}" data-site="opportunities-email" dir="ltr"><strong>{email}</strong></a>'
-                f'<br><a href="mailto:{mail}" data-site="institutional-email" dir="ltr">{mail}</a><br><a href="{esc(i["linkedin"])}">LinkedIn</a> · '
+                f'<br><a href="{esc(i["linkedin"])}">LinkedIn</a> · '
                 f'<a href="{p}/publications.html#catalog" data-analytics-ignore>{"المنشورات" if ar else "Publications"}</a></div></header>',
                 '<section id="experience-basis" class="cv-section"><h2>'+('نبذة تنفيذية' if ar else 'Executive profile')+'</h2>'
                 '<p class="cv-summary">'+esc(CV['summary_ar' if ar else 'summary'])+'</p></section>']

@@ -20,7 +20,7 @@ class DateCards(HTMLParser):
         if tag=='p': self.slug=None
 for lang in ('en','ar'):
     prefix='ar/' if lang=='ar' else ''
-    for archive in ('ideas/index.html','writing/index.html'):
+    for archive in ('ideas/index.html',):
         source=(ROOT/(prefix+archive)).read_text()
         actual=DateCards(source).cards
         expected={a['slug']:[DATES[prefix+a['path'].lstrip('/')]['published']] for a in IDEAS['articles']}
@@ -46,4 +46,4 @@ for lang in ('en','ar'):
     assert contact.index('id="inquiry-form"') < contact.index('id="engagement-options"')
     assert re.search(r'<div class="hero-actions"><a class="primary" href="#inquiry-form">',contact)
     assert contact.count('data-inquiry-form')==1
-print(f'Follow-up passed: 16 dated archive cards; matched gateways, {len(FOCUS["projects"])} home projects, {len(PROJECTS)} catalog projects and form-first Contact pages.')
+print(f'Follow-up passed: 8 dated archive cards; matched gateways, {len(FOCUS["projects"])} home projects, {len(PROJECTS)} catalog projects and form-first Contact pages.')

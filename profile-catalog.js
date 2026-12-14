@@ -1,6 +1,10 @@
 // All links remain usable without JavaScript. Filter only this site's public text.
 (() => {
   const ar = document.documentElement.lang === 'ar';
+  if (location.hash === '#posts-archive' && !document.getElementById('posts-archive')) {
+    location.replace((ar ? '/ar/' : '/') + 'linkedin.html#posts-archive');
+    return;
+  }
   const normalize = text => text.normalize('NFKD').replace(/[\u0640\u064b-\u065f\u0300-\u036f]/gu, '').toLowerCase();
   for (const section of document.querySelectorAll('[data-catalog]')) {
     const controls = section.querySelector('.catalog-filter');

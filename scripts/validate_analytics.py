@@ -1,6 +1,7 @@
 """Keep public analytics configuration and private dashboard boundaries consistent."""
 from html.parser import HTMLParser
 from pathlib import Path
+from routes import REDIRECTS
 import base64
 import json
 from localize_site import PAGES, public_path
@@ -35,7 +36,7 @@ for page in PAGES:
     for arabic in (False, True):
         path = ROOT/(('ar/' if arabic else '') + page)
         doc = Document(path.read_text())
-        expected = int(bool(config['enabled']) and page not in excluded)
+        expected = int(bool(config['enabled']) and page not in excluded and page not in REDIRECTS)
         assert len(doc.trackers) == expected, f'{path}: expected {expected} tracking scripts'
         if expected:
             tracker = doc.trackers[0]

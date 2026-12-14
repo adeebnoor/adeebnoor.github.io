@@ -13,10 +13,29 @@
     const control = form.elements.namedItem(name);
     if (control && [...control.options].some(option => option.value === value)) control.value = value;
   }
+  // Preserve the precise inquiry type in the private message. The live service
+  // groups these requests under its existing board and company categories.
+  function searchContext(data) {
+    const labels = [];
+    if (data.engagement === 'executive_search') labels.push(say('Executive search / board appointment', 'ترشيح تنفيذي / عضوية مجلس إدارة'));
+    if (data.audience === 'search_firm') labels.push(say('Executive search firm', 'شركة توظيف تنفيذي'));
+    return labels.length ? '[' + labels.join(' · ') + ']\n' : '';
+  }
   forms.forEach(form => {
     if (form.dataset.kind === 'inquiry') {
       choose(form, 'audience', query.get('audience') || presets[location.hash.slice(1)] || '');
       choose(form, 'engagement', query.get('engagement') || '');
+      const field = form.elements.namedItem('problem');
+      const setLimit = () => {
+        const prefix = searchContext(Object.fromEntries(new FormData(form)));
+        field.maxLength = 4000 - prefix.length;
+        field.setCustomValidity(field.value.length > field.maxLength ?
+          say('Please shorten the message to ', 'يرجى اختصار الرسالة إلى ') + field.maxLength + say(' characters.', ' حرفًا.') : '');
+      };
+      form.addEventListener('input', setLimit);
+      form.addEventListener('change', setLimit);
+      form.addEventListener('reset', () => queueMicrotask(setLimit));
+      setLimit();
     }
     let requestId = crypto.randomUUID();
     let busy = false;
@@ -31,6 +50,12 @@
       if (busy || !form.reportValidity()) return;
       const input = Object.fromEntries(new FormData(form));
       if ((input.website || '').trim()) return;
+      const prefix = searchContext(input);
+      if (prefix) {
+        if (input.engagement === 'executive_search') input.engagement = 'board';
+        if (input.audience === 'search_firm') input.audience = 'company';
+        input.problem = prefix + input.problem;
+      }
       const signature = JSON.stringify(input);
       if (submittedFields && submittedFields !== signature) requestId = crypto.randomUUID();
       submittedFields = signature;
@@ -74,6 +99,7 @@
       if (!form) return;
       if (link.dataset.intakeAudience) choose(form, 'audience', link.dataset.intakeAudience);
       if (link.dataset.intakeEngagement) choose(form, 'engagement', link.dataset.intakeEngagement);
+      form.dispatchEvent(new Event('change'));
     });
   });
 })();

@@ -128,8 +128,8 @@ def build_press(lang):
 
 def patch_contact():
     options = {
-        'en': '<option value="">Please select</option><option value="institution">Funder / grantmaker</option><option value="company">Investor / venture partner</option><option value="researcher">University / academic institution</option><option value="student">Student</option><option value="researcher">Researcher / collaborator</option><option value="institution">Government / institution</option>',
-        'ar': '<option value="">يرجى الاختيار</option><option value="institution">جهة مانحة</option><option value="company">مستثمر / شريك مشروع</option><option value="researcher">جامعة / جهة أكاديمية</option><option value="student">طالب</option><option value="researcher">باحث / متعاون</option><option value="institution">جهة حكومية / مؤسسة</option>'
+        'en': '<option value="">Please select</option><option value="search_firm">Executive search firm</option><option value="institution">Funder / grantmaker</option><option value="company">Investor / venture partner</option><option value="researcher">University / academic institution</option><option value="student">Student</option><option value="researcher">Researcher / collaborator</option><option value="institution">Government / institution</option>',
+        'ar': '<option value="">يرجى الاختيار</option><option value="search_firm">شركة توظيف تنفيذي</option><option value="institution">جهة مانحة</option><option value="company">مستثمر / شريك مشروع</option><option value="researcher">جامعة / جهة أكاديمية</option><option value="student">طالب</option><option value="researcher">باحث / متعاون</option><option value="institution">جهة حكومية / مؤسسة</option>'
     }
     for lang, rel in [('en','contact.html'),('ar','ar/contact.html')]:
         path=ROOT/rel; source=path.read_text()

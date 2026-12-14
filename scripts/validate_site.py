@@ -76,3 +76,42 @@ for lang in ('en', 'ar'):
     for item in program[lang]['timeline']:
         assert escape(item['href'], quote=True) in research, f'{lang}: missing lineage source'
 print('Validated bilingual research identity, doctoral sources and historical scope.')
+
+# The public sitemap must contain only discoverable, canonical destinations.
+from routes import REDIRECTS
+from localize_site import public_path
+from xml.etree import ElementTree as ET
+ns='{http://www.sitemaps.org/schemas/sitemap/0.9}'
+site=ET.parse(ROOT/'sitemap.xml').getroot()
+locs=set()
+for item in site.findall(ns+'url'):
+    path=urlsplit(item.findtext(ns+'loc')).path
+    assert path not in locs and re.fullmatch(r'20\d\d-\d\d-\d\d',item.findtext(ns+'lastmod') or ''),path
+    locs.add(path)
+    doc=(ROOT/(path.lstrip('/')+('index.html' if path.endswith('/') else ''))).read_text()
+    assert doc.count('property="og:image"')==1 and re.search(r'property="og:image" content="https://adeebnoor.github.io/assets/[^"]+\.jpg"',doc),path
+    assert 'visitor-count.js' not in doc and 'hreflang="en"' in doc and 'hreflang="ar"' in doc,path
+    assert 'Research · Advisory · Ventures' not in doc and 'الأبحاث · الاستشارات · المشاريع' not in doc,path
+    if path.split('/')[-1] not in ('academic-cv.html','research.html','publications.html','teaching.html','students.html','funders.html','phd.html'):
+        assert 'arnoor@kau.edu.sa' not in doc and 'mailto:adeeb.noor@gmail.com' in doc,path
+posts=json.loads((ROOT/'data/linkedin-posts.json').read_text())
+works=json.loads((ROOT/'data/public-works.json').read_text())
+for ar in (False,True):
+    base = ROOT/('ar' if ar else '')
+    for name,(page,anchor) in REDIRECTS.items():
+        dest=public_path(page,ar)
+        assert public_path(name,ar) not in locs and dest in locs,name
+        doc=(base/name).read_text()
+        assert f'rel="canonical" href="https://adeebnoor.github.io{dest}"' in doc
+        assert f'http-equiv="refresh" content="0;url={dest}'+('#'+anchor if anchor else '')+'"' in doc
+    home=(base/'index.html').read_text()
+    assert home.count('class="polish-quote"')==4 and home.index('Hussam Al-Baz')<home.index('Stela Lupushor')
+    assert 'Michel Dumontier' in (base/'research.html').read_text()
+    assert 'Hussam Al-Baz' in (base/'impact.html').read_text()
+    assert 'id="posts-archive"' not in home and home.count('class="t-post"')==3
+    assert home.count('class="field-paper"')==3 and home.count('s41598-026-67997-7')==1
+    archive=(base/'linkedin.html').read_text()
+    assert archive.count('data-entry=')==len(posts['posts']) and 'noindex,follow' in archive
+    assert all(escape(p['url']) in archive for p in posts['posts'])
+    assert (base/'publications.html').read_text().count('data-entry=')==len(works['works'])
+print('Checked',len(locs),'canonical URLs, bilingual redirects, selected work, recommendations and both complete archives.')

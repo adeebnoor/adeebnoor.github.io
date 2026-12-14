@@ -128,18 +128,14 @@ def normalize_ventures(source, arabic=False):
         source = project_block(source, project_id, state, year, ar_role if arabic else en_role, arabic)
     return source
 
-def engagement_field(arabic=False):
-    if arabic:
-        return '<div class="audit-field"><label for="inquiry-engagement">ما نوع الطلب؟</label><select id="inquiry-engagement" name="engagement" required><option value="">اختر نوع الطلب</option><option value="advisory">استشارة أو تكليف قيادي</option><option value="board">مجلس إدارة / لجنة خبراء</option><option value="venture">تمويل / استثمار</option><option value="other">إشراف</option><option value="speaking">محاضرة / كلمة / ورشة</option><option value="research">شراكة / تعاون</option></select></div>'
-    return '<div class="audit-field"><label for="inquiry-engagement">What is this request about?</label><select id="inquiry-engagement" name="engagement" required><option value="">Please select</option><option value="advisory">Advisory or leadership engagement</option><option value="board">Board / expert committee</option><option value="venture">Funding / investment</option><option value="other">Student supervision</option><option value="speaking">Lecture / keynote / workshop</option><option value="research">Partnership / collaboration</option></select></div>'
-
 def normalize_contact(source, arabic=False):
     field_pattern = re.compile(r'<div class="audit-field"><label for="inquiry-engagement">.*?</label><select id="inquiry-engagement" name="engagement" required>.*?</select></div>', re.S)
+    field = field_pattern.search(source)
     source, count = field_pattern.subn('', source, count=1)
     if count != 1:
         raise ValueError('Missing engagement field')
     form_pattern = re.compile(r'(<form\b[^>]*data-inquiry-form[^>]*data-kind="inquiry"[^>]*>)', re.I)
-    source, count = form_pattern.subn(lambda m: m.group(1)+engagement_field(arabic), source, count=1)
+    source, count = form_pattern.subn(lambda m: m.group(1)+field[0], source, count=1)
     if count != 1:
         raise ValueError('Missing inquiry form')
     return source

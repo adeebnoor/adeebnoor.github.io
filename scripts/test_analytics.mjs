@@ -303,6 +303,10 @@ print(json.dumps(result))
   const pages = inventory.map(item => item.page);
   let checked = 0;
   for (const item of inventory) {
+    if (/^\/(ar\/)?linkedin\.html$/.test(item.page)) {
+      assert.ok(!item.ids.includes('portfolio-analytics'), 'Archive must stay outside the tracked inventory');
+      continue;
+    }
     // The bilingual Lab page does not load the tracker; links into it are still checked from every other page.
     if (/^\/(?:ar\/)?(?:analytics\/|inquiries\/|privacy\.html|404\.html|collaborate\.html|lab\/)/.test(item.page)) continue;
     const env = environment({ url: 'https://adeebnoor.github.io' + item.page, pages, ids: item.ids });

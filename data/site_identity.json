@@ -98,14 +98,14 @@
       {
         "id": "hospital",
         "scope": {
-          "en": "IT staff · King Abdulaziz University Hospital, 2016–2018",
-          "ar": "موظفًا في إدارة تقنية المعلومات · مستشفى جامعة الملك عبدالعزيز، 2016–2018"
+          "en": "Technology organization · SAR 18.8M budget · King Abdulaziz University Hospital, 2016–2018",
+          "ar": "ميزانية 18.8 مليون ريال · مستشفى جامعة الملك عبدالعزيز، 2016–2018"
         },
         "source_page": "executive-cv.html",
         "source_anchor": "hospital-it",
         "headline": {
-          "en": "70",
-          "ar": "70"
+          "en": "70-person",
+          "ar": "إدارة تقنية من 70 موظفًا"
         }
       },
       {
@@ -181,12 +181,12 @@
       },
       {
         "value": {
-          "en": "70 IT staff",
-          "ar": "70 موظفًا"
+          "en": "70-person",
+          "ar": "إدارة تقنية من 70 موظفًا"
         },
         "caption": {
-          "en": "SAR 18.8M annual operating budget",
-          "ar": "ميزانية تشغيلية سنوية قدرها 18.8 مليون ريال"
+          "en": "Technology organization · SAR 18.8M budget",
+          "ar": "ميزانية 18.8 مليون ريال"
         },
         "source": {
           "en": "KAU Hospital · 2016–2018",
@@ -209,6 +209,23 @@
         },
         "target": "portfolio-scope"
       }
+    ],
+    "expertise": [
+      "Digital transformation",
+      "AI strategy",
+      "Workforce planning",
+      "Healthcare IT",
+      "Research governance",
+      "AI update accountability",
+      "Responsible AI",
+      "Human capital strategy",
+      "Decision intelligence",
+      "AI evaluation",
+      "AI ethics",
+      "Biomedical informatics",
+      "Drug–drug interactions",
+      "Digital health",
+      "AI in education"
     ]
   }
 }

@@ -1,7 +1,27 @@
 {
-  "_note": "Public LinkedIn recommendations received by Adeeb Noor (visible to all LinkedIn members). Excerpts are verbatim; omissions are marked with an ellipsis. Arabic text is a translation. Rendered on the homepage by scripts/polish_site.py.",
+  "_note": "Excerpts from LinkedIn recommendations. Arabic translations accompany the original text.",
   "source": "https://www.linkedin.com/in/adeeb-noor",
   "items": [
+    {
+      "name": "Hussam Al-Baz",
+      "initials": "HB",
+      "title": {
+        "en": "Director of Quality Management, King Abdulaziz University Hospital",
+        "ar": "مدير إدارة الجودة، مستشفى جامعة الملك عبدالعزيز"
+      },
+      "relation": {
+        "en": "Worked on the same team · February 2024",
+        "ar": "عمل معه في الفريق نفسه · فبراير 2024"
+      },
+      "quote": {
+        "en": "Dr. Adeeb has excelled in this role, teamwork and exhibited one of the highest levels of leadership and productivity I have seen in my 17 years in the hospital’s leadership. … These efforts resulted in getting the ISO certification for his department for the first time in the University Hospital.",
+        "ar": "تميّز د. أديب في هذا الدور وفي العمل الجماعي، وأظهر واحدًا من أعلى مستويات القيادة والإنتاجية التي رأيتها خلال 17 عامًا في قيادة المستشفى. … وأسفرت هذه الجهود عن حصول إدارته على شهادة ISO لأول مرة في المستشفى الجامعي."
+      },
+      "excerpt": {
+        "en": "… exhibited one of the highest levels of leadership and productivity I have seen in my 17 years in the hospital’s leadership.",
+        "ar": "… أظهر أحد أعلى مستويات القيادة والإنتاجية التي شهدتها خلال 17 عامًا في قيادة المستشفى."
+      }
+    },
     {
       "name": "Prof. Amin Noaman",
       "initials": "AN",
@@ -38,24 +58,8 @@
         "ar": "كان العمل مع البروفيسور أديب حين كان مديرًا لتقنية المعلومات في مستشفى جامعة الملك عبدالعزيز تجربة ممتعة لا تُنسى. كان تطوير بوابة شفاء للمرضى واحدًا من مشاريع ناجحة كثيرة قادها. سيكون إضافة كبيرة لأي مؤسسة ينضم إليها، وقائد فريق متميزًا."
       },
       "excerpt": {
-        "en": "The development of the Shifaa patient portal was one of many successful projects he led. Prof. Adeeb would be a great asset to any institution he joins and an excellent team leader.",
-        "ar": "كان تطوير بوابة شفاء للمرضى واحدًا من مشاريع ناجحة كثيرة قادها. سيكون إضافة كبيرة لأي مؤسسة ينضم إليها، وقائد فريق متميزًا."
-      }
-    },
-    {
-      "name": "Hussam Al-Baz",
-      "initials": "HB",
-      "title": {
-        "en": "Director of Quality Management, King Abdulaziz University Hospital",
-        "ar": "مدير إدارة الجودة، مستشفى جامعة الملك عبدالعزيز"
-      },
-      "relation": {
-        "en": "Worked on the same team · February 2024",
-        "ar": "عمل معه في الفريق نفسه · فبراير 2024"
-      },
-      "quote": {
-        "en": "Dr. Adeeb has excelled in this role, teamwork and exhibited one of the highest levels of leadership and productivity I have seen in my 17 years in the hospital’s leadership. … These efforts resulted in getting the ISO certification for his department for the first time in the University Hospital.",
-        "ar": "تميّز د. أديب في هذا الدور وفي العمل الجماعي، وأظهر واحدًا من أعلى مستويات القيادة والإنتاجية التي رأيتها خلال 17 عامًا في قيادة المستشفى. … وأسفرت هذه الجهود عن حصول إدارته على شهادة ISO لأول مرة في المستشفى الجامعي."
+        "en": "Prof. Adeeb would be a great asset to any institution he joins and an excellent team leader.",
+        "ar": "سيكون البروفيسور أديب إضافة كبيرة لأي مؤسسة ينضم إليها، وقائد فريق متميزًا."
       }
     },
     {
@@ -72,7 +76,22 @@
       "quote": {
         "en": "I had the pleasure of collaborating with Adeeb and am impressed by his deep passion for the impact of AI on organizations and businesses. … His ability to analyze AI’s influence and translate it into actionable business insights is remarkable.",
         "ar": "سعدتُ بالتعاون مع أديب، وأُعجبت بشغفه العميق بأثر الذكاء الاصطناعي في المؤسسات والأعمال. … وقدرته على تحليل أثر الذكاء الاصطناعي وتحويله إلى رؤى عملية قابلة للتنفيذ لافتة حقًا."
+      },
+      "excerpt": {
+        "en": "His ability to analyze AI’s influence and translate it into actionable business insights is remarkable.",
+        "ar": "تتميّز قدرته على تحليل أثر الذكاء الاصطناعي وتحويله إلى رؤى يمكن تطبيقها في الأعمال."
       }
     }
-  ]
+  ],
+  "research": {
+    "name": "Prof. Michel Dumontier",
+    "title": {
+      "en": "Distinguished University Professor, Maastricht University · November 2026",
+      "ar": "أستاذ جامعي متميز، جامعة ماستريخت · نوفمبر 2026"
+    },
+    "excerpt": {
+      "en": "… a valuable combination of research depth, practical understanding of healthcare institutions, and a collaborative spirit …",
+      "ar": "… مزيج قيّم من العمق البحثي والفهم العملي للمؤسسات الصحية وروح التعاون …"
+    }
+  }
 }

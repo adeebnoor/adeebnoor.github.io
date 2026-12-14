@@ -1,5 +1,5 @@
 """Render the executive homepage and the research and ideas entry points."""
-from executive import PROFILE, hero, stats
+from executive import PROFILE, IDENTITY, hero, stats
 from pathlib import Path
 from html import escape
 import json
@@ -44,14 +44,14 @@ def profile_schema(lang):
         'jobTitle': [PROFILE['role'][lang], PROFILE['faculty'][lang]],
         'description': PROFILE['description'][lang],
         'url': ORIGIN+'/',
-        'email': 'mailto:arnoor@kau.edu.sa',
+        'email': 'mailto:'+IDENTITY['opportunities_email'],
         'nationality': {'@type':'Country','name':'Saudi Arabia'},
         'worksFor': {'@type':'CollegeOrUniversity','name':'King Abdulaziz University','url':'https://www.kau.edu.sa/'},
         'alumniOf': [
             {'@type':'CollegeOrUniversity','name':'University of Colorado Boulder'},
             {'@type':'CollegeOrUniversity','name':'Taibah University'}
         ],
-        'knowsAbout': ['AI Update Accountability','Strategy and governance','Human capital strategy','Workforce intelligence','Organizational design','Decision intelligence','AI evaluation','AI ethics','Responsible AI','Biomedical informatics','Drug–drug interactions','Digital health','Digital transformation','AI in education','Workforce planning','Research governance'],
+        'knowsAbout': PROFILE['expertise'],
         'sameAs': [
             'https://www.linkedin.com/in/adeeb-noor',
             'https://scholar.google.com/citations?user=XUQD1WAAAAAJ',

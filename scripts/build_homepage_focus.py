@@ -70,9 +70,10 @@ for lang in ('en', 'ar'):
                     f'<p>{escape(item["text"])}</p><a href="{prefix+item["url"]}">{escape(item["cta"])} {arrow}</a></article>' for item in text['paths'])
     gateway = ('<!-- ideas-gateway:start --><section class="section focus-gateway" id="work-and-ideas"><div class="wrap">'
                f'<h2 class="sr-only">{text["gatewayTitle"]}</h2><div class="focus-paths">{paths}</div></div></section><!-- ideas-gateway:end -->')
-    latest = required(r'<!-- latest-research:start -->.*?<!-- latest-research:end -->', source)
+    leadership = required(r'<section class="section partners-section" id="leadership">.*?</section>', source)
+    source = source.replace(leadership,'',1)
     # The full publication feed remains on Publications; home retains the research link.
-    for name in ('expertise-map', 'site-audit:home-services', 'ideas-gateway', 'latest-research'):
+    for name in ('expertise-map', 'site-audit:home-services', 'ideas-gateway', 'latest-research', 'lab-teaser', 'lab-style'):
         source = block(name).sub('', source)
     source = source.replace(full, '', 1)
     stats = required(r'<section class="stats".*?</section>', source)
@@ -81,7 +82,7 @@ for lang in ('en', 'ar'):
     source = block('polish:testimonials').sub('', source)
     source = re.sub(r'<section class="pubmetric-widget".*?</section>', '', source, flags=re.S)
     source = block('profile-research').sub('', source)
-    source = source.replace(stats, stats+reference+research_entry(lang)+gateway+projects+latest, 1)
+    source = source.replace(stats, stats+reference+leadership+research_entry(lang)+gateway+projects, 1)
     home.write_text(stylesheet(source))
 
     target = ROOT/(prefix.lstrip('/')+'/' if prefix else '')/'ventures.html'

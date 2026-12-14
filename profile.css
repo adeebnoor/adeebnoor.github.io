@@ -122,3 +122,16 @@
 @media print{.executive-sheet .cv-role{break-inside:avoid}.catalog .catalog-filter,.catalog .more-records{display:none!important}}
 .catalog .record h3 a:hover,.catalog .record p a[href*="scholar.google.com"]{color:var(--t-green);text-decoration:underline;text-underline-offset:3px}
 .year-span{white-space:nowrap}
+.profile-quote{margin:1.6rem 0 2rem;padding:clamp(22px,3.4vw,42px);color:#153b33;background:#f0f5ef;border-inline-start:4px solid #a78b4e;border-radius:4px 14px 14px 4px}
+.profile-quote blockquote{max-width:45em;padding:0;margin:0 0 1.2rem;font:500 clamp(1.14rem,2vw,1.5rem)/1.55 Georgia,serif;color:inherit}
+.profile-quote figcaption{display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap;color:#32564e;font-size:.93rem}
+:lang(ar) .profile-quote blockquote{font-family:inherit;line-height:1.9}
+.linkedin-archive .content{padding:clamp(2rem,6vw,4.8rem) 0}
+.linkedin-archive h1{font-size:clamp(1.65rem,4vw,3.1rem);letter-spacing:normal;line-height:1.25}
+.linkedin-archive .entry-list p{max-width:70ch}
+.academic-join{border-top:1px solid #ccc;padding-block:1.8rem;line-height:1.65}
+.academic-join .theme-grid,.academic-join .card-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+@media print{.academic-join{display:none}}
+html[lang=ar] .exec-stat[href$="#hospital-it"] b,html[lang=ar] [data-identity-metric="hospital"] b{font-size:clamp(21px,2.05vw,31px)!important;white-space:normal;line-height:1.45!important;text-wrap:balance}
+html[lang=ar] .exec-stat[href$="#hospital-it"] b{min-width:0}
+@media(max-width:640px){html[lang=ar] .exec-stat[href$="#hospital-it"] b{font-size:18px!important}}

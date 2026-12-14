@@ -112,8 +112,8 @@ def validate():
         'ar/academic-cv.html': ('2016–حتى الآن', 'أستاذ زائر — مجموعة أبحاث الأنطولوجيا الحيوية، كاوست', 'أستاذ زائر · مجموعة أبحاث الأنطولوجيا الحيوية'),
         'executive-cv.html': ('2016–Present', 'Visiting Professor — Bio-Ontology Research Group, KAUST'),
         'ar/executive-cv.html': ('2016–حتى الآن', 'أستاذ زائر — مجموعة أبحاث الأنطولوجيا الحيوية، كاوست'),
-        'advisory.html': ('Visiting Professor, KAUST (since 2016)',),
-        'ar/advisory.html': ('أستاذ زائر في KAUST منذ 2016',),
+        'impact.html': ('Visiting Professor, KAUST (since 2016)',),
+        'ar/impact.html': ('أستاذ زائر في KAUST منذ 2016',),
     }
     kaust_forbidden = (
         'Former Visiting Professor',
@@ -149,11 +149,11 @@ def validate():
     # The KAU research-office advisory title and the HEALTHx founder line are canonical.
     kau_title = 'Chief Strategy Advisor, Office of the Vice President for Research and Innovation'
     kau_ar = 'كبير مستشاري الاستراتيجية لوكيل الجامعة للبحث والابتكار'
-    healthx_line = 'framework for documenting and tracing health solutions; invention disclosure under review'
-    for name in ('executive-cv.html', 'about.html', 'advisory.html'):
+    healthx_line = 'framework for documenting and tracing health solutions'
+    for name in ('executive-cv.html', 'about.html', 'impact.html'):
         if kau_title not in unescape((ROOT / name).read_text()):
             errors.append(f'{name}: KAU advisory title must read exactly: {kau_title}')
-    for name in ('ar/executive-cv.html', 'ar/about.html', 'ar/advisory.html'):
+    for name in ('ar/executive-cv.html', 'ar/about.html', 'ar/impact.html'):
         if kau_ar not in (ROOT / name).read_text():
             errors.append(f'{name}: Arabic KAU advisory title missing')
     if kau_title not in json.dumps(master, ensure_ascii=False):
@@ -179,7 +179,7 @@ def validate():
             errors.append(f'{pre}: recommendations must precede ideas')
     healthx_record = next(item for item in master['ventures'] if 'HEALTHx' in item[0])
     if healthx_record != ['Founder, HEALTHx', healthx_line]:
-        errors.append('data/master_cv.json: HEALTHx must stay Founder, HEALTHx — framework for documenting and tracing health solutions; invention disclosure under review')
+        errors.append('data/master_cv.json: HEALTHx must stay Founder, HEALTHx — framework for documenting and tracing health solutions')
     obsolete_titles = (
         'Senior Strategy Advisor',
         'Chief Transformation Advisor',
@@ -188,7 +188,7 @@ def validate():
         'Office of the VP for Research',
         'كبير المستشارين الاستراتيجيين',
     )
-    identity_files = [ROOT / 'data/master_cv.json', ROOT / 'data/opportunities.json', ROOT / 'executive-cv.html', ROOT / 'about.html', ROOT / 'advisory.html', ROOT / 'ar/executive-cv.html', ROOT / 'ar/about.html', ROOT / 'ar/advisory.html']
+    identity_files = [ROOT / 'data/master_cv.json', ROOT / 'data/opportunities.json', ROOT / 'executive-cv.html', ROOT / 'about.html', ROOT / 'impact.html', ROOT / 'ar/executive-cv.html', ROOT / 'ar/about.html', ROOT / 'ar/impact.html']
     for path in identity_files:
         text = path.read_text(encoding='utf-8')
         for phrase in obsolete_titles:

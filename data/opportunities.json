@@ -34,11 +34,6 @@
             "href": "https://x.com/KAU_Health/status/1077963621634842624"
           },
           {
-            "title": "Scientific Reports, 2026",
-            "meta": "Context-aware AI assistance reduces diagnostic error",
-            "href": "https://www.nature.com/articles/s41598-026-67997-7"
-          },
-          {
             "title": "KAUST Research Conference",
             "meta": "Invited speaker, 2016",
             "href": "https://cbrcconferences.kaust.edu.sa/speakers/2016-kaust-research-conference-speakers-adeeb-noor"
@@ -92,11 +87,6 @@
             "title": "أكثر من 20,000 مستخدم مسجّل",
             "meta": "إنجاز شفاء كما أعلنه مستشفى الجامعة",
             "href": "https://x.com/KAU_Health/status/1077963621634842624"
-          },
-          {
-            "title": "Scientific Reports، 2026",
-            "meta": "مساعدة الذكاء الاصطناعي الواعية بالسياق تقلل أخطاء التشخيص",
-            "href": "https://www.nature.com/articles/s41598-026-67997-7"
           },
           {
             "title": "مؤتمر KAUST للأبحاث",
@@ -208,8 +198,8 @@
           "label": "Reported year-one savings from strategic workforce analysis"
         },
         {
-          "value": "70+ team",
-          "label": "Technology organization led at KAU Hospital, ~SAR 18.8M operating budget"
+          "value": "70-person",
+          "label": "Technology organization at KAU Hospital · SAR 18.8M budget"
         }
       ],
       "proof_note": "Figures are rounded. Supporting details are available on request.",
@@ -222,7 +212,7 @@
           "org": "King Abdulaziz University"
         },
         {
-          "when": "Nov 2024–Present",
+          "when": "Jun 2024–Present",
           "role": "Professor of Data Science & AI",
           "org": "King Abdulaziz University · Faculty of Computing & Information Technology"
         },
@@ -352,8 +342,8 @@
           "label": "وفورات مبلّغ عنها في السنة الأولى من التحليل الاستراتيجي للقوى العاملة"
         },
         {
-          "value": "70+ موظفًا",
-          "label": "منظومة تقنية قدتها في مستشفى جامعة الملك عبدالعزيز بميزانية تشغيلية تقارب 18.8 مليون ريال"
+          "value": "70 موظفًا",
+          "label": "إدارة تقنية في مستشفى جامعة الملك عبدالعزيز بميزانية 18.8 مليون ريال"
         }
       ],
       "proof_note": "الأرقام تقريبية، والتفاصيل متاحة عند الطلب.",
@@ -366,7 +356,7 @@
           "org": "جامعة الملك عبدالعزيز"
         },
         {
-          "when": "نوفمبر 2024–حتى الآن",
+          "when": "يونيو 2024–حتى الآن",
           "role": "أستاذ علوم البيانات والذكاء الاصطناعي",
           "org": "جامعة الملك عبدالعزيز · كلية الحاسبات وتقنية المعلومات"
         },
@@ -488,7 +478,7 @@
           "stage": "In Development",
           "stage_class": "",
           "sector": "Digital health · Clinical innovation",
-          "text": "framework for documenting and tracing health solutions; invention disclosure under review",
+          "text": "framework for documenting and tracing health solutions",
           "role": "Founder, HEALTHx",
           "built": "In development",
           "seeking": "Health-system and technology partners",
@@ -645,7 +635,7 @@
           "stage": "In Development",
           "stage_class": "",
           "sector": "الصحة الرقمية · الابتكار السريري",
-          "text": "إطار لتوثيق الحلول الصحية وتتبعها؛ إفصاح عن اختراع قيد المراجعة",
+          "text": "إطار لتوثيق الحلول الصحية وتتبعها",
           "role": "مؤسس، HEALTHx",
           "built": "قيد التطوير",
           "seeking": "شركاء من الأنظمة الصحية وقطاع التقنية",

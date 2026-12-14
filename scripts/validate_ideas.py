@@ -1,5 +1,6 @@
 """Verify the two peer navigation paths, complete essays and their evidence links."""
 from pathlib import Path
+from routes import REDIRECTS
 from html import escape
 from html.parser import HTMLParser
 import json
@@ -42,13 +43,13 @@ if len(DATA['articles']) != 4 or len(DATA['theses']) != 4:
 for lang in ('en','ar'):
     prefix = 'ar/' if lang == 'ar' else ''
     for page in PAGES:
-        if page == 'collaborate.html':
+        if page == 'collaborate.html' or page in REDIRECTS:
             continue
         doc = (ROOT/(prefix+page)).read_text()
         expected = [{'href':item['href'][lang] if 'href' in item else public_path(item['page'],lang=='ar'), 'text':IDENTITY[item['identity_label']][lang] if 'identity_label' in item else item[lang]} for item in NAV]
         if Navigation(doc).links != expected:
             errors.append(prefix+page+': primary navigation differs from the central source')
-    for archive in ('ideas/index.html','writing/index.html'):
+    for archive in ('ideas/index.html',):
         doc = (ROOT/(prefix+archive)).read_text()
         for article in DATA['articles']:
             href = ('/ar' if lang == 'ar' else '')+article['path']

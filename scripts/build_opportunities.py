@@ -158,7 +158,8 @@ def patch_footers():
                  f'<a data-opp="1" href="{public_path("partnerships.html", ar)}">{e(f["investors"])}</a>')
         source = re.sub(r'(<div class="audit-footer"><nav [^>]*>)', lambda m: m[1] + links, source, count=1)
         mail = f'<a data-opp="1" href="mailto:{EMAIL}" data-contact-owner="site" data-site="opportunities-email">{EMAIL}</a>'
-        source = re.sub(r'(<nav class="footer-nav"[^>]*>.*?data-site="institutional-email">[^<]*</a>)', lambda m: m[1] + mail, source, count=1, flags=re.S)
+        if 'class="footer-nav"' not in source:
+            source = re.sub(r'(<div class="audit-footer"><nav [^>]*>)', lambda m: m[1] + mail, source, count=1)
         if source != original:
             path.write_text(source)
 def main():

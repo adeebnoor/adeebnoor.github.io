@@ -47,19 +47,6 @@ def card(item,lang,compact=False):
             f'<h3>{title}</h3><p class="latest-venue">{venue}</p><p>{summary}</p>'
             f'<a class="latest-source" href="{url}">{cta} <small>{source}</small></a></article>')
 
-def home_section(lang):
-    ar=lang=='ar'
-    items=[x for x in DATA['items'] if x.get('featured')][:4]
-    kicker='البحث الحالي وأحدث المنشورات' if ar else 'Current research & publications'
-    heading='أسئلة جديدة، وأعمال منشورة.' if ar else 'New questions. Published work.'
-    intro=('تحديثات من البحث الجاري والنسخ الأولية والأعمال المنشورة، مع توضيح مرحلة كل عمل. '
-           'تربط المنشورات بسجلاتها العامة، والبحث الجاري بوصف مساره.') if ar else (
-           'Updates from ongoing research, preprints and published work, with each stage stated explicitly. '
-           'Publications link to public records; work in progress links to the research program.')
-    all_label='كل الأبحاث والمنشورات ←' if ar else 'All research & publications →'
-    pub='/ar/publications.html#latest-research' if ar else '/publications.html#latest-research'
-    return START+f'<section class="section latest-updates" id="latest-research"><div class="wrap latest-home"><div class="latest-home-head"><div><div class="label">{kicker}</div><h2>{heading}</h2><p class="latest-intro">{intro}</p></div><a class="latest-all-link" href="{pub}">{all_label}</a></div><div class="latest-list">'+''.join(card(x,lang,True) for x in items)+f'</div>{follow_links(lang)}</div></section>'+END
-
 def publications_section(lang):
     ar=lang=='ar'
     kicker='أحدث الأبحاث والسجلات العامة' if ar else 'Latest research & public records'
@@ -81,19 +68,6 @@ def publications_section(lang):
 def replace_block(text,section):
     text=re.sub(re.escape(START)+r'.*?'+re.escape(END),'',text,flags=re.S)
     return text,section
-
-for path,lang in [(ROOT/'index.html','en'),(ROOT/'ar/index.html','ar')]:
-    text=path.read_text()
-    text,section=replace_block(text,home_section(lang))
-    expertise=re.search(r'<!-- expertise-map:start -->.*?<!-- expertise-map:end -->',text,flags=re.S)
-    if expertise:
-        insert_at=expertise.end()
-    else:
-        m=re.search(r'(<section class="stats"[^>]*>.*?</section>)',text,flags=re.S)
-        if not m: raise ValueError(f'{path}: stats section missing')
-        insert_at=m.end()
-    text=text[:insert_at]+section+text[insert_at:]
-    path.write_text(text)
 
 for path,lang in [(ROOT/'publications.html','en'),(ROOT/'ar/publications.html','ar')]:
     text=path.read_text()

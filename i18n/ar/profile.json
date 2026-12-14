@@ -108,7 +108,7 @@
       "Allocation identity and decision intelligence for consequential AI systems.": "هوية التخصيص وذكاء القرار لأنظمة الذكاء الاصطناعي ذات التبعات المهمة.",
       "HEALTHx": "HEALTHx",
       "Founder, HEALTHx": "مؤسس، HEALTHx",
-      "framework for documenting and tracing health solutions; invention disclosure under review": "إطار لتوثيق الحلول الصحية وتتبعها؛ إفصاح عن اختراع قيد المراجعة",
+      "framework for documenting and tracing health solutions": "إطار لتوثيق الحلول الصحية وتتبعها",
       "AI & Education": "الذكاء الاصطناعي والتعليم",
       "Readiness, evidence and curriculum systems for higher education.": "الجاهزية والأدلة وأنظمة المناهج في التعليم العالي.",
       "Research Governance": "حوكمة البحث",
@@ -181,7 +181,6 @@
       "I led hospital IT at King Abdulaziz University Hospital and national workforce planning at the Ministry of Education. I now advise the university’s Vice President for Research and Innovation and teach data science and AI.": "قدت إدارة تقنية المعلومات في مستشفى جامعة الملك عبدالعزيز وتخطيط القوى العاملة في وزارة التعليم. أقدّم اليوم المشورة لوكيل الجامعة للبحث والابتكار، وأدرّس علوم البيانات والذكاء الاصطناعي.",
       "Publications →": "المنشورات ←",
       "Chief Strategy Advisor, Office of the Vice President for Research and Innovation · King Abdulaziz University": "كبير مستشاري الاستراتيجية لوكيل الجامعة للبحث والابتكار · جامعة الملك عبدالعزيز",
-      "Nov 2024–Present": "نوفمبر 2024–حتى الآن",
       "Professor of Data Science & AI · King Abdulaziz University": "أستاذ علوم البيانات والذكاء الاصطناعي · جامعة الملك عبدالعزيز",
       "Nov 2021–Nov 2024": "نوفمبر 2021–نوفمبر 2024",
       "Senior Executive Advisor, National Human Capability Development · Ministry of Education": "مستشار تنفيذي أول لتنمية القدرات البشرية الوطنية · وزارة التعليم",
@@ -192,7 +191,10 @@
       "Mar 2016–Mar 2018": "مارس 2016–مارس 2018",
       "IT Director & Digital Transformation Lead · King Abdulaziz University Hospital": "مدير تقنية المعلومات وقائد التحول الرقمي · مستشفى جامعة الملك عبدالعزيز",
       "Graduate studies · University of Colorado Boulder": "الدراسات العليا · جامعة كولورادو بولدر",
-      "MS in Computer Science (2010) and PhD in Computer Science, Bioinformatics (2015).": "ماجستير علوم الحاسب (2010) ودكتوراه علوم الحاسب في المعلوماتية الحيوية (2015)."
+      "MS in Computer Science (2010) and PhD in Computer Science, Bioinformatics (2015).": "ماجستير علوم الحاسب (2010) ودكتوراه علوم الحاسب في المعلوماتية الحيوية (2015).",
+      "Jun 2024–Present": "يونيو 2024–حتى الآن",
+      "JUNE 2024 · ACADEMIC PROMOTION": "يونيو 2024 · ترقية أكاديمية",
+      "A framework for documenting and tracing healthcare innovations.": "إطار لتوثيق الابتكارات الصحية وتتبعها."
     },
     "attrs": {
       "Adeeb Noor — Saudi Professor of Data Science and Artificial Intelligence, researcher, executive advisor and builder working across AI, digital health, education and institutional transformation.": "أديب نور — أستاذ دكتور سعودي في علم البيانات والذكاء الاصطناعي، وباحث ومستشار تنفيذي ومؤسس مشاريع في الذكاء الاصطناعي والصحة الرقمية والتعليم والتحول المؤسسي.",
@@ -289,7 +291,6 @@
       "Research framework and interactive system for allocation identity in AI.": "إطار بحثي ونظام تفاعلي لدراسة هوية التخصيص في الذكاء الاصطناعي.",
       "Partnership & commercialization": "الشراكات والاستثمار التجاري",
       "Research translation needs an operating model.": "تحويل البحث إلى تطبيق يحتاج إلى نموذج تشغيل.",
-      "The CV record includes work with KPMG, BCG, EY, PwC, AT Kearney, Devoteam and Microsoft, alongside university-industry-government partnership design, IP licensing, venture building and commercialization pathways.": "يتضمن سجل السيرة العمل مع KPMG وBCG وEY وPwC وAT Kearney وDevoteam وMicrosoft، إلى جانب تصميم الشراكات بين الجامعات والصناعة والحكومة، وترخيص الملكية الفكرية، وتأسيس المشاريع، ومسارات الاستثمار التجاري.",
       "01": "01",
       "Strategy": "الاستراتيجية",
       "Define the decision, institutional objective and economic logic.": "تحديد القرار والهدف المؤسسي والمنطق الاقتصادي.",
@@ -366,7 +367,9 @@
       "The workforce planning program recorded a 25% improvement in productivity. The career framework covered 49 education districts.": "سجّل برنامج تخطيط القوى العاملة تحسنًا في الإنتاجية بنسبة 25٪. وشمل إطار المسارات المهنية 49 إدارة تعليمية.",
       "Responsibilities": "المسؤوليات",
       "Budgets, teams and outcomes": "الميزانيات والفرق والنتائج",
-      "Figures are rounded. Supporting details are available on request.": "الأرقام تقريبية، والتفاصيل متاحة عند الطلب."
+      "Figures are rounded. Supporting details are available on request.": "الأرقام تقريبية، والتفاصيل متاحة عند الطلب.",
+      "At the Ministry of Education, I represented the Ministry on projects with KPMG, BCG, EY, PwC and Devoteam. At King Abdulaziz University, I help researchers and industry partners develop licensing and commercialization plans.": "مثّلت وزارة التعليم في مشاريع مع KPMG وBCG وEY وPwC وDevoteam. وفي جامعة الملك عبدالعزيز، أساعد الباحثين وشركاء الصناعة على وضع خطط الترخيص وتسويق نتائج الأبحاث.",
+      "Led a 70-person technology organization, founded the SHIFAA patient portal and led the department through ISO 9001 certification.": "قدت إدارة تقنية من 70 موظفًا، وأسست بوابة شفاء للمرضى، وقدت الإدارة للحصول على شهادة ISO 9001."
     },
     "attrs": {
       "Adeeb Noor — Saudi Professor of Data Science and Artificial Intelligence with impact across research, government, healthcare, education, AI platforms and venture translation.": "أديب نور — أستاذ دكتور سعودي في علم البيانات والذكاء الاصطناعي، يمتد أثر عمله إلى البحث والحكومة والرعاية الصحية والتعليم ومنصات الذكاء الاصطناعي وتحويل الأفكار إلى مشاريع.",
@@ -483,7 +486,8 @@
       "Academic CV": "السيرة الأكاديمية",
       "Visiting Professor — Bio-Ontology Research Group, KAUST": "أستاذ زائر — مجموعة أبحاث الأنطولوجيا الحيوية، كاوست",
       "AI ethics, responsible AI, predictive analytics, graph/knowledge systems and decision support.": "أخلاقيات الذكاء الاصطناعي والذكاء الاصطناعي المسؤول والتحليلات التنبؤية وأنظمة الرسوم البيانية/المعرفة ودعم القرار.",
-      "Visiting Professor · Bio-Ontology Research Group": "أستاذ زائر · مجموعة أبحاث الأنطولوجيا الحيوية"
+      "Visiting Professor · Bio-Ontology Research Group": "أستاذ زائر · مجموعة أبحاث الأنطولوجيا الحيوية",
+      "Jun 2024–Present": "يونيو 2024–حتى الآن"
     },
     "attrs": {
       "Academic CV of Adeeb Noor — Professor at King Abdulaziz University working across AI, decision intelligence, biomedical informatics, digital health and education.": "السيرة الأكاديمية لأديب نور — أستاذ دكتور بجامعة الملك عبدالعزيز يعمل في الذكاء الاصطناعي وذكاء القرار والمعلوماتية الطبية الحيوية والصحة الرقمية والتعليم.",
@@ -597,7 +601,7 @@
       "Precision-medicine venture validated through the KAUST/TAQADAM ecosystem.": "مشروع في الطب الدقيق جرى التحقق من جدواه عبر منظومة كاوست وTAQADAM.",
       "HEALTHx": "HEALTHx",
       "Founder, HEALTHx": "مؤسس، HEALTHx",
-      "framework for documenting and tracing health solutions; invention disclosure under review": "إطار لتوثيق الحلول الصحية وتتبعها؛ إفصاح عن اختراع قيد المراجعة",
+      "framework for documenting and tracing health solutions": "إطار لتوثيق الحلول الصحية وتتبعها",
       "IMAM GenAI": "IMAM GenAI",
       "Saudi GenAI education ecosystem with institutional commercialization pathways.": "منظومة تعليم سعودية بالذكاء الاصطناعي التوليدي، مع مسارات للاستثمار التجاري المؤسسي.",
       "Governance & Advisory Service": "المشاركة في الحوكمة والاستشارات",

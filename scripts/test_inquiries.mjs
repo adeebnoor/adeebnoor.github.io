@@ -23,3 +23,34 @@ test('Wrong high-entropy key may read only the settings hash',async()=>{const e=
 test('Correct owner key unlocks and cleans before bounded read',async()=>{const key='A'.repeat(43);const hash=Buffer.from(await webcrypto.subtle.digest('SHA-256',new TextEncoder().encode(key))).toString('hex');const e=setup(u=>Response.json(u.includes('settings')?[{admin_key_hash:hash}]:u.includes('cleanup')?null:[]));const r=await e.handler(request('GET',undefined,{'x-analytics-key':key}));assert.equal(r.status,200);assert.deepEqual(await r.json(),{items:[]});assert.equal(e.calls.length,3);assert.ok(e.calls[1].u.includes('cleanup'));assert.ok(e.calls[2].u.endsWith('limit=100'));});
 test('An owner cannot accidentally patch arbitrary fields or identifiers',async()=>{const key='A'.repeat(43),hash=Buffer.from(await webcrypto.subtle.digest('SHA-256',new TextEncoder().encode(key))).toString('hex');const e=setup(u=>Response.json(u.includes('settings')?[{admin_key_hash:hash}]:null));let r=await e.handler(request('PATCH',{request_id:'anything',status:'closed'},{'x-analytics-key':key}));assert.equal(r.status,400);r=await e.handler(request('PATCH',{request_id:randomUUID(),status:'closed',email:'overwrite@evil.invalid'},{'x-analytics-key':key}));assert.equal(r.status,200);const body=JSON.parse(e.calls.at(-1).i.body);assert.deepEqual(Object.keys(body),['status','updated_at']);});
 test('SQL access model is private and consent/rate checks are atomic',()=>{const sql=readFileSync(new URL('../supabase/schema/portfolio-inquiries.sql',import.meta.url),'utf8');assert.ok(sql.includes('enable row level security'));assert.ok(sql.includes('from public, anon, authenticated'));assert.ok(sql.includes('pg_advisory_xact_lock'));assert.ok(sql.includes("interval '180 days'"));assert.ok(!sql.toLowerCase().includes('security definer'));});
+
+for (const language of ['en','ar']) {
+  test('Executive search retains both choices in the private message ('+language+')',async()=>{
+    const events={},status={dataset:{},focus(){}},button={textContent:'Send'};
+    const field={value:'',setCustomValidity(text){assert.equal(text,'');}};
+    const data={...valid(),consent:'on',audience:'search_firm',engagement:'executive_search'};
+    const form={
+      elements:{namedItem(name){return name==='problem'?field:null;}},
+      dataset:{kind:'inquiry'},querySelector(selector){return selector.includes('status')?status:button;},
+      addEventListener(event,fn){events[event]=fn;},reportValidity(){return true;},
+      setAttribute(){},removeAttribute(){},reset(){}
+    };
+    let payload;
+    const document={documentElement:{lang:language}, getElementById(){return {textContent:'{}'};},
+      querySelectorAll(query){return query==='[data-inquiry-form]'?[form]:[];}};
+    runInNewContext(readFileSync(new URL('../contact-form.js',import.meta.url),'utf8'),{
+      document,location:{hash:'',search:''},URLSearchParams,AbortSignal,crypto:webcrypto,
+      FormData:class {constructor(){return Object.entries(data);}},
+      async fetch(_,config){payload=JSON.parse(config.body);return Response.json({ok:true});}
+    });
+    assert.ok(field.maxLength<4000);
+    data.problem='q'.repeat(field.maxLength);
+    await events.submit({preventDefault(){}});
+    const item=setup().normalize(payload);
+    assert.equal(item.engagement,'board');
+    assert.equal(item.audience,'company');
+    assert.equal(item.problem.length,4000);
+    assert.ok(item.problem.includes(language==='ar'?'ترشيح تنفيذي / عضوية مجلس إدارة · شركة توظيف تنفيذي':'Executive search / board appointment · Executive search firm'));
+    assert.equal(status.dataset.state,'success');
+  });
+}

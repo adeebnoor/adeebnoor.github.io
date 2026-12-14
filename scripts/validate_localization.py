@@ -1,6 +1,7 @@
 """Regression checks for full-page translations and language-preserving navigation."""
 from html.parser import HTMLParser
 from pathlib import Path
+from routes import REDIRECTS
 from urllib.parse import urlsplit, urljoin, parse_qsl
 import re
 import json
@@ -48,7 +49,7 @@ for page in PAGES:
             errors.append(f'{name}: incorrect language')
         if arabic and document.html.get('dir') != 'rtl':
             errors.append(f'{name}: missing RTL direction')
-        if page != 'collaborate.html':
+        if page != 'collaborate.html' and page not in REDIRECTS:
             if document.header_count != 1 or len(document.navs) < 2:
                 errors.append(f'{name}: missing shared desktop/mobile navigation')
             switches = [a for a in document.links if 'site-language' in a.get('class','').split()]

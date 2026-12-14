@@ -95,9 +95,9 @@ def page(n,scale):
         x=42 if ar else 338
         side='left' if ar else 'right'
         text('جدة، المملكة العربية السعودية' if ar else 'Jeddah, Saudi Arabia',x,32,215,9,muted,False,side)
-        for i,email in enumerate([IDENTITY['opportunities_email'], IDENTITY['institutional_email']]):
+        for i,email in enumerate([IDENTITY['opportunities_email']]):
             text(email,x,51+i*15,215,9.8,green,i==0,side,'en','mailto:'+email)
-        text('LinkedIn ↗',x,82,215,9.3,green,True,side,'en',PROFILE['linkedin'])
+        text('LinkedIn ↗',x,69,215,9.3,green,True,side,'en',PROFILE['linkedin'])
         y+=11
         rect(42,y,511,1,green)
         y=text(CV['summary_ar' if ar else 'summary'],42,y+10,511,10.65*scale,ink)+13
