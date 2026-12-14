@@ -77,7 +77,7 @@ def validate():
                         errors.append(f'{name}: navigation Contact label diverges from canonical identity')
             if re.search(r'17\+\s+[Yy]ears|(?:أكثر من|تزيد على)\s+17\s+عام', source):
                 errors.append(f'{name}: obsolete experience total remains')
-            if page in ('index.html', 'about.html', 'impact.html') and identity['experience']['label'][lang] not in source:
+            if page in ('index.html', 'about.html', 'impact.html') and identity['experience']['label'][lang].lower() not in source.lower():
                 errors.append(f'{name}: canonical experience headline missing')
             if page in guide_pages and doc.guides != 1:
                 errors.append(f'{name}: expected one visible explanation of the two CVs')
@@ -93,10 +93,10 @@ def validate():
                     if not any(link['href'] == destination for link in links):
                         errors.append(f'{name}: {key} needs a visible link to its scope and source')
             if page == 'executive-cv.html':
-                for anchor in ('metric-sources', 'experience-basis', 'educator-scope', 'platform-reach'):
+                for anchor in ('metric-sources', 'experience-basis', 'educator-scope', 'hospital-it', 'portfolio-scope'):
                     if anchor not in doc.ids:
                         errors.append(f'{name}: source note #{anchor} missing')
-                if identity['evidence']['owner_reported'][lang] not in source:
+                if identity['evidence']['note'][lang] not in source:
                     errors.append(f'{name}: provenance qualification must remain in the scope/source notes')
                 if re.search(r'5 (?:AI )?Platforms|5 منصات', source):
                     errors.append(f'{name}: mixed-stage platform count is presented as a headline')
@@ -147,7 +147,7 @@ def validate():
             errors.append(f'{path.relative_to(ROOT)}: KAUST visiting role is described as former')
 
     # The KAU research-office advisory title and the HEALTHx founder line are canonical.
-    kau_title = 'Chief Strategy Advisor, Office of the Vice President for Research and Innovation, King Abdulaziz University (2025–Present)'
+    kau_title = 'Chief Strategy Advisor, Office of the Vice President for Research and Innovation'
     kau_ar = 'كبير مستشاري الاستراتيجية لوكيل الجامعة للبحث والابتكار'
     healthx_line = 'framework for documenting and tracing health solutions; invention disclosure under review'
     for name in ('executive-cv.html', 'about.html', 'advisory.html'):
@@ -161,8 +161,22 @@ def validate():
     opportunity_text = json.dumps(opportunities, ensure_ascii=False)
     if kau_title not in opportunity_text or kau_ar not in opportunity_text:
         errors.append('data/opportunities.json: KAU advisory title missing')
-    if 'Founder, HEALTHx' not in unescape((ROOT / 'executive-cv.html').read_text()) or healthx_line not in unescape((ROOT / 'executive-cv.html').read_text()):
-        errors.append('executive-cv.html: HEALTHx must be presented as Founder, HEALTHx with the modest platform line')
+    for lang in ('en','ar'):
+        pre = 'ar/' if lang == 'ar' else ''
+        cv = (ROOT / (pre+'executive-cv.html')).read_text()
+        home = (ROOT / (pre+'index.html')).read_text()
+        for page in ('executive-cv.html','index.html','about.html','impact.html'):
+            if '1,000,000+' in (ROOT / (pre+page)).read_text():
+                errors.append(f'{pre}{page}: unscoped platform count')
+        if any(word in cv for word in ('How to read the figures','current-cv:start','Founder &amp; Lead Architect','invention disclosure under review')):
+            errors.append(f'{pre}executive-cv.html: stale executive content')
+        if 'HEALTHx' not in (ROOT / (pre+'ventures.html')).read_text():
+            errors.append(f'{pre}ventures.html: missing HEALTHx project')
+        for doc in (home,cv):
+            if identity['executive']['pdf'][lang] not in doc or 'mailto:'+identity['opportunities_email'] not in doc:
+                errors.append(f'{pre}: executive PDF or contact is absent')
+        if not home.index('id="recommendations"') < home.index('id="work-and-ideas"'):
+            errors.append(f'{pre}: recommendations must precede ideas')
     healthx_record = next(item for item in master['ventures'] if 'HEALTHx' in item[0])
     if healthx_record != ['Founder, HEALTHx', healthx_line]:
         errors.append('data/master_cv.json: HEALTHx must stay Founder, HEALTHx — framework for documenting and tracing health solutions; invention disclosure under review')

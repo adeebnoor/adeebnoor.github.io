@@ -1,13 +1,104 @@
 {
-  "_note": "Posts shown in the homepage 'From LinkedIn' section, newest first. Posts published through the 'Publish to LinkedIn and the site' form are added automatically; add posts written on LinkedIn by pasting their links into the 'LinkedIn post' form (scripts/add_linkedin_post.py).",
+  "_note": "Public writing by Adeeb Noor. The three latest posts and searchable archive are generated on both homepages. Dates follow Riyadh time. Only original excerpts and public links are included.",
   "profile": "https://www.linkedin.com/in/adeeb-noor",
   "posts": [
     {
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7525710025760288768/",
-      "date": "2026-11-10",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538187074416406528/",
+      "date": "2026-12-14",
+      "lang": "ar",
+      "text": "أصعب ما في أي منصب قيادي جديد هو الأسبوع الأول، لأن الجميع ينتظر منك خطة. … لذلك أبدأ دائماً بالطريقة نفسها. أستمع ثلاثين يوماً قبل أن أقترح شيئاً.",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536482091178352640/",
+      "date": "2026-12-09",
+      "lang": "ar",
+      "text": "لفتني حديث لوزير التربية والتعليم المصري يبدأ من سؤال واحد: ما صورة الخريج الذي نريده؟ ثم يبني التعليم ليصل إليها.",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535341683354443776/",
+      "date": "2026-12-06",
       "lang": "en",
-      "text": "\"A score is not a decision.\"\n\nThat idea is the foundation of Adeeb Lab for Responsible Decision Intelligence at King Abdulaziz University. We test what changes when AI changes, and for whom, before a decision is adopted.\n\nSix projects. Preregistered methods. Open code and data.\n\nToday we open our doors to students, researchers and partners who want to be part of the founding team.\n\nStart here:\nhttps://adeebnoor.github.io/research.html",
-      "source": "site"
+      "text": "What happens when an AI answer that was correct yesterday becomes wrong today? We often evaluate AI systems for accuracy, reliability, and performance. But knowledge evolves. Regulations change. Medical guidance is updated. Security…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534641604226146305/",
+      "date": "2026-12-04",
+      "lang": "ar",
+      "text": "Dr. Hessan (حسان) Babtain, M.Ed.، كل التقدير لك ولأسرة مدارس دار الفكر على هذه المبادرة المتميزة. في رأيي، ريادة المؤسسات التعليمية لا تُقاس بمجرد تبني أحدث التقنيات، بل بقدرتها على تحويلها إلى ثقافة للتفكير النقدي والإبداع…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533544619960057856/",
+      "date": "2026-12-01",
+      "lang": "en",
+      "text": "The next challenge in AI is not intelligence. It is judgment. Across technology leadership, healthcare, government and higher education, I have learned that transformation is rarely about technology alone. It is about knowing when AI…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533107790878461953/",
+      "date": "2026-11-30",
+      "lang": "en",
+      "text": "What can personalised medicine teach us about AI strategy? In medicine, a treatment that works on average is not necessarily the right treatment for every patient. Why should we expect a single AI performance score to tell us whether…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532483100040392704/",
+      "date": "2026-11-28",
+      "lang": "en",
+      "text": "The hardest part of enterprise AI is not choosing a model. It is deciding which business outcomes AI should improve, who owns those outcomes, and how the organization will know whether they have improved. Across government…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531644395566100480/",
+      "date": "2026-11-26",
+      "lang": "ar",
+      "text": "سؤال لنهاية الأسبوع، في عام الذكاء الاصطناعي: أنجزنا بسرعة ما تحتاج دول أخرى سنوات لإنجازه: خطط حوسبة بالجيجاواط، وأطر للأخلاقيات وإدارة المخاطر، وأكثر من مليون متدرب، ونسب تبنٍّ تشيد بها التقارير الدولية. هذا إنجاز حقيقي، لكنه يقيس…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530410334629552129/",
+      "date": "2026-11-23",
+      "lang": "en",
+      "text": "Your AI update passed. But what actually changed? Imagine a bank upgrading its AI assistant. The dashboard stays green. Performance scores look unchanged. Yet some customers may now receive different answers. Did the system improve…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529922646105464832/",
+      "date": "2026-11-21",
+      "lang": "ar",
+      "text": "الإسناد لا ينقل المسؤولية. ينقل التشغيل فقط. ناقش مجلس شؤون التعليم العام في اجتماعه الأول مشروع ضوابط الإسناد للشراكة مع القطاع الخاص وغير الربحي في التعليم العام. خطوة تفتح بابًا حقيقيًا لرفع كفاءة التشغيل. من سنوات عملي في وزارة…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528683736402620416/",
+      "date": "2026-11-18",
+      "lang": "ar",
+      "text": "مذكرة التفاهم ليست قرارًا. القرار يُبنى بعدها. هذا الأسبوع وقّعت SFDA - هيئة الغذاء والدواء مذكرة تفاهم مع Medicines and Healthcare products Regulatory Agency البريطانية، تشمل تبادل الخبرة في تطبيق الذكاء الاصطناعي والنمذجة والمحاكاة…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527959169707081728/",
+      "date": "2026-11-16",
+      "lang": "ar",
+      "text": "دمج الذكاء الاصطناعي داخل نظام الأشعة ليس نهاية المشروع. هو بدايته. الأسبوع الماضي أُعلن توريد حلول ذكاء اصطناعي لتحليل أشعة الصدر والماموغرام إلى Ministry of National Guard Health Affairs (MNGHA)، مدمجة في نظام PACS عبر حلول stc…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527600745404272640/",
+      "date": "2026-11-15",
+      "lang": "en",
+      "text": "A model update can pass every test and still change which patients get flagged first. Most boards approve AI once, at procurement. Then updates ship, the dashboard stays green, and nobody signs anything. That is the governance gap. A…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7526993438530236416/",
+      "date": "2026-11-13",
+      "lang": "ar",
+      "text": "البنك لا يعتمد تعديل نموذج مالي دون مدقق مستقل يوقّع عليه. أما نموذج الذكاء الاصطناعي، فيُحدَّث بضغطة زر، وأحيانًا بصمت. في الطب، قد تتغير التوصية لمريض بعينه. وفي القانون، قد يتغير الرأي في قضية بعينها. والدرجة الإجمالية ثابتة…",
+      "source": "linkedin"
     },
     {
       "url": "https://www.linkedin.com/posts/adeeb-noor_aepaesaeyaeraepaejabraepaesaepaedaefaeuaepaehaey-share-7525915101246287872-0SnX/",
@@ -17,11 +108,46 @@
       "source": "linkedin"
     },
     {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7525710025760288768/",
+      "date": "2026-11-10",
+      "lang": "en",
+      "text": "\"A score is not a decision.\"\n\nThat idea is the foundation of Adeeb Lab for Responsible Decision Intelligence at King Abdulaziz University. We test what changes when AI changes, and for whom, before a decision is adopted.\n\nSix projects. Preregistered methods. Open code and data.\n\nToday we open our doors to students, researchers and partners who want to be part of the founding team.\n\nStart here:\nhttps://adeebnoor.github.io/research.html",
+      "source": "site"
+    },
+    {
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7525329187306545152/",
-      "date": "2026-11-08",
+      "date": "2026-11-09",
       "lang": "ar",
       "text": "«الدرجة ليست قراراً.»\n\nعلى هذه الفكرة يقوم مختبر أديب لذكاء القرار المسؤول في جامعة الملك عبدالعزيز. نختبر ما الذي يتغيّر حين يتغيّر الذكاء الاصطناعي، ولمن، قبل أن يُعتمد القرار.\n\nستة مشاريع. منهجية مسجّلة مسبقاً. كود وبيانات مفتوحة.\n\nواليوم نفتح أبوابنا للطلاب والباحثين والشركاء الذين يريدون أن يكونوا من الفريق المؤسِّس.\n\nابدأ من هنا:\nhttps://adeebnoor.github.io/ar/research.html",
       "source": "site"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7524212603850665984/",
+      "date": "2026-11-05",
+      "lang": "en",
+      "text": "Suppose your AI triage tool misses 30 urgent patients a month. Your nurses miss 50. The board sees 40% fewer misses and approves. But the 30 are not a subset of the 50. Many could be patients a nurse would have caught. Switching it…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7522436681795366912/",
+      "date": "2026-11-01",
+      "lang": "en",
+      "text": "Imagine your loan is refused. You appeal, and learn that another system, just as accurate, would have approved you. Was the decision wrong? By every test we use, no. Both systems passed. This is what the public has not been told…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7522020450395373569/",
+      "date": "2026-10-30",
+      "lang": "ar",
+      "text": "أغلب عقود أنظمة الذكاء الاصطناعي في جهاتنا تتكلم عن الترخيص والدعم الفني ومدة التشغيل. قليل منها يجاوب على سؤال واحد: وش يصير لما المورّد يحدّث النموذج؟ التحديث ممكن يغيّر قرارات حقيقية بدون ما تتغيّر الدرجة. واختبارات المورّد تثبت…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7520013263309385728/",
+      "date": "2026-10-25",
+      "lang": "en",
+      "text": "Most boards approve AI spending on the strength of a pilot's accuracy. That is the wrong evidence. Accuracy tells you how the model performed. It does not tell you what the institution is now exposed to. Before the next AI line item…",
+      "source": "linkedin"
     },
     {
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7519635804277596160/",
@@ -43,6 +169,608 @@
       "lang": "en",
       "text": "Regulators now expect AI updates to be planned before they ship. They do not yet say what the plan must check.\n\nFDA's final PCCP guidance asks for \"pre-defined acceptance criteria\" (Section V.A). If \"the predefined acceptance criteria for a specific modification are not met\", then \"the specific modification(s) will not be implemented\" (p.27).\n\nThe EU AI Act, Art. 43(4), says changes \"pre-determined by the provider at the moment of the initial conformity assessment\" and documented under Annex IV 2(f) \"shall not constitute a substantial modification\".\n\nBoth require the criterion. Neither says what it must contain.\n\nOften, today:\n→ an aggregate score above a threshold\n→ no drop against the previous version\n\nWhat it must contain:\n→ paired case-level change, in both directions\n→ a repeat-execution baseline, so run-to-run noise is not read as change\n→ the evidence the model actually read\n\nWhy it matters: in my preregistered, open experiment, five standard retrieval metrics were identical, yet correctness changed in 17.27% of queries. A criterion built on those scores would have approved the update without seeing which cases changed.\n\nMy role: I measure what the score leaves undetermined. I turn that into acceptance criteria a named person can sign.\n\nA score is not a decision.\n\nadeebnoor.github.io/ridi\n\nالخلاصة: FDA وقانون الذكاء الاصطناعي الأوروبي يطلبان معايير قبول محددة مسبقاً قبل تحديث النموذج، لكنهما لا يحددان ما يجب أن تتضمنه.\nفي تجربتي المسجلة مسبقاً بقيت مقاييس الاسترجاع متطابقة، بينما تغيّرت صحة الإجابة في 17.27% من الأسئلة.\nالمعيار يجب أن يسجّل التغيّر حالةً بحالة، وخط أساس التكرار، والدليل الذي قرأه النموذج.",
       "source": "site"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7518657952556142592/",
+      "date": "2026-10-21",
+      "lang": "en",
+      "text": "Much of sustainable AI will come from model swaps: smaller, cheaper versions approved because the benchmark score holds. An equal score does not show that the new version still decides the same way. This is the question behind RIDI…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7518624543683579905/",
+      "date": "2026-10-21",
+      "lang": "ar",
+      "text": "قبل أن يقيّم الذكاء الاصطناعي أي مرشح، اسأل: هل نعرف أصلًا ما الذي نقيس عليه؟ كثير من أنظمة التوظيف تعطي كل مرشح درجة \"تطابق\" مع المسمى الوظيفي. لكن المسمى وحده لا يشرح الوظيفة. \"محلل بيانات\" في مستشفى غير \"محلل بيانات\" في وزارة:…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7518178164003688448/",
+      "date": "2026-10-20",
+      "lang": "en",
+      "text": "A model ranks 1,000 applicants. There are 50 interview slots. The model produced a score. The number 50 produced the decision. Change the slots to 40 or 80 and a different group of people crosses the line, while the model stays…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7517698821057978368/",
+      "date": "2026-10-19",
+      "lang": "ar",
+      "text": "التحول الصحي في المملكة ما راح ينجح بالتقنية وحدها. اشتغلت سنوات بين المستشفى والوزارة والجامعة، وتعلمت إن أصعب جزء في أي مشروع صحي رقمي مو البرمجة، بل الثقة: ثقة المريض في البيانات، وثقة الطبيب في القرار، وثقة صانع القرار في…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7517449685805195264/",
+      "date": "2026-10-18",
+      "lang": "ar",
+      "text": "خلال عملي في وزارة التعليم مع كبرى الشركات الاستشارية العالمية، تعلّمت درسًا أستخدمه اليوم مع الذكاء الاصطناعي: العرض المقنع ليس دليلًا. قبل أن أوافق على أي تحديث لنظام ذكاء اصطناعي، أطرح أربعة أسئلة (في الصورة). أهمها الأول: إذا لم…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7516225073142431744/",
+      "date": "2026-10-14",
+      "lang": "ar",
+      "text": "الحمد لله على نعمة السعودية",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7515717630733922304/",
+      "date": "2026-10-13",
+      "lang": "ar",
+      "text": "نظامان للذكاء الاصطناعي. الدرجة نفسها في التقييم. معظم المؤسسات ستعتبرهما متساويين وتعتمد التحديث. في تجارب مسجّلة مسبقًا ضمن أداة RIDI، تغيّرت إجابة واحدة تقريبًا من كل ست رغم تطابق الدرجة. الدرجة لم ترَ من انتقل من إجابة صحيحة إلى…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7514328700528803841/",
+      "date": "2026-10-09",
+      "lang": "en",
+      "text": "An evaluation can certify two systems as equivalent and stay silent about the case whose answer changed. In preregistered experiments, standard retrieval metrics were identical by construction, yet correctness differed on about one…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7512234739873787904/",
+      "date": "2026-10-03",
+      "lang": "ar",
+      "text": "القرآن والسنة منطلقٌ للأسئلة العلمية، لا شاهدٌ متأخر عليها. لعقود طويلة وقفنا موقف المنتظر: يكتشف غيرنا حقيقة علمية، ثم نبحث في نصوصنا عما يوافقها. فصار العلم هو المصدر، وصار الوحي شاهدًا متأخرًا. هذه «أسلمة المعرفة»: ردّ فعل دائم…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7512197621910966272/",
+      "date": "2026-10-03",
+      "lang": "en",
+      "text": "🏥 Your hospital holds knowledge no patent will ever capture. The protocols, diagnostic reasoning and workflows your teams master every day are valuable expertise, but they rarely become innovation. HEALTHx, a project I lead, works…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7511783515688951809/",
+      "date": "2026-10-02",
+      "lang": "ar",
+      "text": "طلابنا يسألون ChatGPT وClaude وGemini عن المقرر قبل أن يفتحوا موقعه. فبدل أن ننافس ذلك، ذهبنا إلى حيث يذاكرون فعلًا. شركات التأمين تفعل الشيء نفسه الآن: تطلق تطبيقاتها داخل مساعدات الذكاء الاصطناعي لأن العميل يبدأ المقارنة هناك…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7511324017463713793/",
+      "date": "2026-10-01",
+      "lang": "ar",
+      "text": "الغباء الاصطناعي ليس أن يخطئ الذكاء الاصطناعي. الخطأ متوقع. الغباء الاصطناعي هو أن تنتج المؤسسات قرارًا واثقًا من نظام لا تفهم حدوده، ثم تتعامل معه كأنه حقيقة. يبدأ عندما تتحول إجابة النموذج إلى قرار، ودرجة الثقة إلى حقيقة، والدقة…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7510246587349204993/",
+      "date": "2026-09-28",
+      "lang": "ar",
+      "text": "عندما يستطيع الذكاء الاصطناعي توليد الإجابة، يجب أن يستطيع الطالب تفسير لماذا هي صحيحة، ومتى تتوقف عن كونها كذلك. من هذه الفكرة طوّرت نموذج iSCARB وطبّقته في مقرر هندسة البرمجيات King AbdulAziz University يتخذ الطالب قرارًا، ويحدّد…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7509313867634802688/",
+      "date": "2026-09-25",
+      "lang": "en",
+      "text": "Sko Buffs! There really is nothing quite like CU Boulder—between the Flatirons in the backdrop, the energy on campus, and the incredible community across the departments, it leaves a lasting mark. Once a Buff, always a Buff! Shoulder…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7509308342763225088/",
+      "date": "2026-09-25",
+      "lang": "en",
+      "text": "New preprint: From Answer Production to Defensible Engineering Judgment in AI-Containing Systems When AI can produce a fluent answer to almost any take-home prompt, a submitted answer is weak evidence of what a student can do. So I…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7509290584365490177/",
+      "date": "2026-09-25",
+      "lang": "en",
+      "text": "What if the same AI score hides a different decision? My research focuses on making those hidden differences measurable: — AI Evaluation: showing when equal benchmark scores mask different item-level actions, rankings, or evidence…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7508087484191322113/",
+      "date": "2026-09-22",
+      "lang": "en",
+      "text": "Higher education doesn’t need another LMS. It needs a better learning operating system. We are opening iSCARB an instructional architecture that turns static course content into a structured, evidence-driven learning path: Map the…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7504988745771790336/",
+      "date": "2026-09-13",
+      "lang": "en",
+      "text": "Turning research and AI into better decisions and stronger institutions. My updated personal website brings together 18+ years across executive advisory, government, digital health, and higher education, alongside projects including…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7503343525741166592/",
+      "date": "2026-09-09",
+      "lang": "en",
+      "text": "What #AI Evaluation Can Miss",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7462613206499262464/",
+      "date": "2026-05-20",
+      "lang": "en",
+      "text": "great opportunity with great university and people. Majed Alhasin Yousef Samman Kindly apply using our projects",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7455929317894705152/",
+      "date": "2026-05-01",
+      "lang": "ar",
+      "text": "من افضل ما قيل في إداره الرعاية الصحية",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7447937838496559104/",
+      "date": "2026-04-09",
+      "lang": "en",
+      "text": "Over the past decade, I’ve watched too many AI transformations fail — not because the tech wasn’t ready, but because no one first asked: Is the data ready? Is the organization ready? Is the governance in place? So I stopped selling…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7407906577086754816/",
+      "date": "2025-12-20",
+      "lang": "en",
+      "text": "I am sharing my updated executive profile detailing my work at the intersection of AI Innovation, National Policy, and Financial Sustainability. Over the last few years, I have had the privilege of bridging the gap between academic…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7386799743332405248/",
+      "date": "2025-10-22",
+      "lang": "en",
+      "text": "I was delighted to participate and share my insights on AI during this valuable discussion with HR. A special thanks to Marwan Kherizah for the invitation, مجتمع المدينة لرأس المال البشري MHCC for hosting such a well-organized event…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7260599016306962432/",
+      "date": "2024-11-08",
+      "lang": "en",
+      "text": "Understanding the rules of the game before you start playing is crucial, and ethical considerations are paramount in the world of AI. #AI #ethics #opportunity #collaboration #responsibleAI",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7257408336776646657/",
+      "date": "2024-10-30",
+      "lang": "en",
+      "text": "Generative AI's immense potential is undeniable, BUT regulation's struggle to keep pace with innovation may temporarily hinder its widespread adoption. #ai #innovation #techtrends #AIInsights #techleadership #artficialintelligence…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7253062537296891905/",
+      "date": "2024-10-18",
+      "lang": "en",
+      "text": "Should we #trust what we see? Should we #trust what we read? Should we #trust what we use? Should we #trust what we learn? Should we #trust #AI? 😖 damn. So, what should we do? #AI #AILaw #GenerativeAI #TechLaw #AIEthics #Techtrends…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7253000840670494720/",
+      "date": "2024-10-18",
+      "lang": "en",
+      "text": "I highly recommend this talk by a truly exceptional speaker. Thanks in advance Paavo Ritala #strategy #leadership #knowledgesharing #visionaryleader",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7252993399497150464/",
+      "date": "2024-10-18",
+      "lang": "en",
+      "text": "A truly insightful and eye-opening piece. I would definitely take the time to read the article thoroughly. Thank you, Torbjørn Netland مجلس شؤون الجامعات #AI #AILaw #GenerativeAI #Edutech #AIEthics #Techtrends #AIInsights…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7252985785296080896/",
+      "date": "2024-10-18",
+      "lang": "en",
+      "text": "Alexandra Mousavizadeh, you are always an inspiration. Thank you for taking the time to elaborate. However, I would appreciate your thoughts on the AI law as well. #AI #AILaw #GenerativeAI #TechLaw #AIEthics #Techtrends #AIInsights…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7251311094487552002/",
+      "date": "2024-10-13",
+      "lang": "en",
+      "text": "🚨 To ensure #accountability for outputs and foster public trust in its applications, especially with the rise of #GenAI, strong #legal frameworks are needed to govern AI development and deployment, moving beyond mere #guidelines and…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7250036802181378048/",
+      "date": "2024-10-10",
+      "lang": "en",
+      "text": "Strong leadership in the age of AI means more than just going with the flow. It requires critical thinking, independent decision-making, and a willingness to challenge the status quo. I couldn't agree more! It's essential to bring a…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7248749084289691648/",
+      "date": "2024-10-06",
+      "lang": "en",
+      "text": "It was inspiring to connect with so many forward-thinking people at #LEARN. I'm energized by the conversations around AI's potential in education, and eager to collaborate on shaping the future of learning. #AIinEducation…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7246879385654296577/",
+      "date": "2024-10-01",
+      "lang": "en",
+      "text": "#Innovation is Intrinsic to Human Nature #GenerativeAI, despite its potential for remarkable personalization, poses a significant threat to our collective cultural identity, as illustrated by the thought-provoking Dead Internet…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7245154459016646656/",
+      "date": "2024-09-26",
+      "lang": "en",
+      "text": "Fascinating and insightful Shaz Ansari, and I couldn't agree more. However, it's clear that we urgently need robust #GenAI #laws to ensure accountability, maintain human oversight, and tackle the ethical complexities head-on. #ai…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7244004658120204289/",
+      "date": "2024-09-23",
+      "lang": "en",
+      "text": "📣 In the realm of #RD, #LLMs and #GenAI present a unique challenge. It's crucial to prioritize quality over quantity when it comes to the outputs generated. Research, Development and Innovation Authority (RDIA) #AIforGood…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7243586423885377536/",
+      "date": "2024-09-22",
+      "lang": "en",
+      "text": "We've consistently stressed the need for prudence. Furthermore, it's vital to consider the existing #legal and #ethical frameworks designed to safeguard everyone engaged in the utilization and advancement of #Generative AI. #ai…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7243000348506738688/",
+      "date": "2024-09-20",
+      "lang": "en",
+      "text": "Being a consultant is akin to being a project manager (PMO) in a suit - both orchestrate complex endeavors #consultancy #pmo #BigFouraccountingfirms #future #visionaryleader #doitright #vision2030 #community",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7241856745717837824/",
+      "date": "2024-09-17",
+      "lang": "en",
+      "text": "🚨 Be Careful: Today's executive meeting on business resilience in the age of GenAI revealed a striking paradox: despite widespread enthusiasm for GenAI adoption, even among AI experts, the crucial issue of AI insurance and risk…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7232249921435770880/",
+      "date": "2024-08-22",
+      "lang": "en",
+      "text": "I have registered for the third edition of the #GainSummit. Join me in advancing AI for the good of humanity. https://lnkd.in/e3hXqaCg",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7206606332404056065/",
+      "date": "2024-06-12",
+      "lang": "en",
+      "text": "Today marks a significant milestone in my career. I'm honored to announce my promotion to Full Professor at King Abdulaziz University. This journey has been filled with learning, growth, and countless rewarding collaborations…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7186346621801000960/",
+      "date": "2024-04-17",
+      "lang": "en",
+      "text": "Are you a healthcare leader or innovator in Saudi Arabia? My research provides valuable insights into current #eHealth adoption and pinpoints areas for growth. Find actionable takeaways here: https://lnkd.in/eU2g6Xkr…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7177440090812469248/",
+      "date": "2024-03-24",
+      "lang": "en",
+      "text": "👋 https://lnkd.in/encMJKxv The potential collaboration between Saudi Arabia's Public Investment Fund and Andreessen Horowitz is a game-changer for the global AI landscape. #pif #ai #innovation #techtrends #AIInsights…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7177079849314873344/",
+      "date": "2024-03-23",
+      "lang": "en",
+      "text": "💡 \"I'm convinced that GenAI competency frameworks are the key to successful business adoption. Let's share our experiences and best practices – I'm eager to learn how the community is building and using these frameworks #ai…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7165061620090535936/",
+      "date": "2024-02-18",
+      "lang": "en",
+      "text": "🚨 Caution: Ignoring #genai isn't an option anymore! It's a team member. Adapt now or risk falling behind. #ai #innovation #techtrends #AIInsights #techleadership #artficialintelligence #genai #future #visionaryleader #aiinbusiness…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7164018646497882112/",
+      "date": "2024-02-16",
+      "lang": "en",
+      "text": "Maximize #genai potential with Human-in-the-Loop! #genai IS MORE THAN #software—it's a collaborative journey where human insight meets #ai innovation. Dive into the future of #ai #optimization / #transformation, where your expertise…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7162097993913999361/",
+      "date": "2024-02-10",
+      "lang": "en",
+      "text": "Do we really need #AI competency #assessments in today's tech-driven workforce? As #AI becomes essential in our professional landscape, the gap in AI understanding and usage among #leaders and #employees is evident. But, is assessing…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7159576851726680064/",
+      "date": "2024-02-03",
+      "lang": "en",
+      "text": "Discovering an insightful #article that brilliantly navigates the complexities of #genai for #ceos. It delves into both the indispensable benefits and the potential risks associated with this cutting-edge technology. A must-read for…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7159309205105987584/",
+      "date": "2024-02-03",
+      "lang": "en",
+      "text": "Happy to share our new #publication to stop #malicious activities https://lnkd.in/eNT_yFiq #security #deeplearning #neuralnetworks #convolutionalneuralnetworks #networksecurity #ai",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7158873590833008640/",
+      "date": "2024-02-01",
+      "lang": "en",
+      "text": "In my opinion, #genai represents a paradigm of #optimization rather than #transformation. This aligns seamlessly with what I term the \"3P Model\": #purpose: Pinpointing key use cases where AI can truly elevate the performance and…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7158542987793154048/",
+      "date": "2024-01-31",
+      "lang": "en",
+      "text": "very inspiring",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7158101983910875136/",
+      "date": "2024-01-30",
+      "lang": "en",
+      "text": "One of the best company I really love to read their insights, they always think differently. Alder Koten | IMD",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7157884745643692034/",
+      "date": "2024-01-30",
+      "lang": "en",
+      "text": "#ai Are from Mars, #businesses Are from Venus, this nowadays are #leadership issues. It was a great talk about AI resilience from #davos 2024. Stela Lupushor, Brent Hire, Ranya Al Houthali ْ رانيّه الهُذَلِي",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7156963476848975872/",
+      "date": "2024-01-27",
+      "lang": "en",
+      "text": "The best country in the world, my lovely #kingdomofsaudiarabia #vision2030",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7155293539243802626/",
+      "date": "2024-01-22",
+      "lang": "en",
+      "text": "Fit-for-use v.s Fit-for-you. I prioritize a 'fit-for-use' approach over 'fit-for-you', concentrating on building teams that contribute to a positive work environment for everyone, rather than just suiting my personal preferences…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7154523150590820352/",
+      "date": "2024-01-20",
+      "lang": "en",
+      "text": "Higley recommend it for executives.",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7154217884217393153/",
+      "date": "2024-01-20",
+      "lang": "en",
+      "text": "Another important #publication on #dementia prediction using #machinelearning in high impact #journal #frontiers https://lnkd.in/eDrpy26d #researchanddevelopment #biotechnology #ai #2024success",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7153121932672958466/",
+      "date": "2024-01-16",
+      "lang": "en",
+      "text": "Happy to share our new #publication on #parkinsonsdisease using #deeplearning on #nature publisher https://lnkd.in/ddN7adpP 😍",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7125971892133343232/",
+      "date": "2023-11-03",
+      "lang": "en",
+      "text": "I’m happy to share that I’m starting a new position as a People Analytics Consultant at the Ministry of Education, Saudi Arabia!",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7105213652764377088/",
+      "date": "2023-09-06",
+      "lang": "en",
+      "text": "I have just registered for my free pass to Cityscape Global, the world’s largest real estate event, being held in Malham, Riyadh, Kingdom of Saudi Arabia. Join me at the four-day show – 10-13 September 2023 - and access amazing…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7088441928354004992/",
+      "date": "2023-07-22",
+      "lang": "en",
+      "text": "Golden opportunity with excellent person Michel Dumontier in competitive environment. Don't miss the opportunity",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7057126751826526209/",
+      "date": "2023-04-27",
+      "lang": "en",
+      "text": "So proud of my university and to be an alumni. Go Buffs. Viva University of Colorado Boulder",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7024425119238217728/",
+      "date": "2023-01-26",
+      "lang": "en",
+      "text": "I just registered for my visitor's pass to attend #LEAP23 on 6-9 February 2023 at Riyadh Front Expo Centre, Saudi Arabia. Join me! https://lnkd.in/dQk6Zqig LEAPandInnovate",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7015288879586938881/",
+      "date": "2023-01-01",
+      "lang": "en",
+      "text": "great opportunity with great guy. I encourage suitable people to apply #opportunity #people #research",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7010513180250517504/",
+      "date": "2022-12-19",
+      "lang": "en",
+      "text": "great opportunity with great guy. Highly encourage you to apply. #opportunity #biomedical",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6995823614025433088/",
+      "date": "2022-11-08",
+      "lang": "en",
+      "text": "Happy to share my new #publication in using #feature #transformation to understand and identify #heartfailure disease. https://lnkd.in/e_qhvZVS #measurement #journal",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6944746899933429760/",
+      "date": "2022-06-20",
+      "lang": "en",
+      "text": "That is so true. I face this everywhere",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6931565650326786048/",
+      "date": "2022-05-15",
+      "lang": "en",
+      "text": "great opportunity to link with experts and be focused. #vision2030 #saudiarabia",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6918876229290930176/",
+      "date": "2022-04-10",
+      "lang": "en",
+      "text": "The first attempt to create a negatively reported DDIs #databse to improve the #specificity of #drugInteraction #pharmacovigilance . You can now reduce your #false #prediction. https://lnkd.in/gGcRvEbR via Hindawi Publishing Happy to…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6905285881616302080/",
+      "date": "2022-03-04",
+      "lang": "en",
+      "text": "I was taught to open a new direction when doing #research. I am happy to share my new #publication on how to understand #adverseevents through linking it to #mechanisms of #drug #interaction. I hope you enjoy reading it…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6884508026250809344/",
+      "date": "2022-01-05",
+      "lang": "en",
+      "text": "Happy to share my new #publication , https://lnkd.in/e94-6rfN New to the #bioinformatics domain coming with a #computerscience background, I strongly encourage you to read the article to build a #reproducibile and #maintainable…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:6875571726156132352/",
+      "date": "2021-12-12",
+      "lang": "en",
+      "text": "I’m happy to share that I’m starting a new position as a Business Strategy Specialist at the Ministry of Education, Saudi Arabia. Glad to be back at MOE",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:6812876501696974848/",
+      "date": "2021-06-22",
+      "lang": "en",
+      "text": "I was asked by some friends to share my #resumes for reference, here it is.. #vision2030 #datascience #medicalinnovation",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6716964362927542272/",
+      "date": "2020-09-30",
+      "lang": "en",
+      "text": "Another step ahead in #KSA, a paper in the best #SaudiJournal at King Saud University #multipath #drugsafety #semanticweb #cancer #research #medicine #healthcare",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6689449051512938496/",
+      "date": "2020-07-16",
+      "lang": "en",
+      "text": "Check out our new #paper on #Ensemble #classifiers",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:6668319690001027072/",
+      "date": "2020-05-19",
+      "lang": "en",
+      "text": "Glad for the opportunity and the appreciation #hackathon #hackaton #healthcaresystem #saudivision2030 #innovation #entrepreneurship",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6668223305377574912/",
+      "date": "2020-05-18",
+      "lang": "en",
+      "text": "Check out our new #papers on #stochastic processes https://lnkd.in/g-j8Mxq #biostatistics #sensitivity",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6664019403031621632/",
+      "date": "2020-05-07",
+      "lang": "en",
+      "text": "So happy to be accepted for #techinnovation #startup by #hope #hackathon for my #smart #wheelchair solution. I will post the details once I finish, stay tuned",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6657549467509764096/",
+      "date": "2020-04-19",
+      "lang": "en",
+      "text": "Honor for the opportunity, please join us #innovation #entrepreneurship # #techinnovation",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6654039916235882496/",
+      "date": "2020-04-09",
+      "lang": "en",
+      "text": "D4: Deep Drug-drug interaction Discovery and Demystification http://disq.us/t/3nn1626 Check out our new work on a mechanism of action prediction for drug-drug interaction using deep learning and biomedical ontologies #machinelearning…",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6603756011511775232/",
+      "date": "2019-11-23",
+      "lang": "en",
+      "text": "check out our new #paper on gene prediction using #deeplearning https://lnkd.in/gziGvVA",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6588770293458841600/",
+      "date": "2019-10-12",
+      "lang": "en",
+      "text": "Our new paper on #heartfailure #prediction #paper #healthcare",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6569865193957003264/",
+      "date": "2019-08-21",
+      "lang": "en",
+      "text": "I am attending Global Health Exhibition 10-12 Sept 2019. Join me at Saudi's Premier Healthcare Business Platform",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6462085127081197568/",
+      "date": "2018-10-28",
+      "lang": "en",
+      "text": "Ph.D. thesis has been downloaded more than 100 #datamining #pharmacovigilance #semanticweb #knowledgebase #healthcare #pharmacology #druginteractions , find more",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6462083834501566464/",
+      "date": "2018-10-28",
+      "lang": "en",
+      "text": "#Startups on KAUST for precision #medicine. #healthcare",
+      "source": "linkedin"
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:6459750799575777280/",
+      "date": "2018-10-21",
+      "lang": "en",
+      "text": "Thanks, Allah, being interviewed by Microsoft for success in building a huge #datacenter in #healthcare. According to them, we not only done it but also beating the deadline. https://lnkd.in/gDPgytp",
+      "source": "linkedin"
     }
   ]
 }

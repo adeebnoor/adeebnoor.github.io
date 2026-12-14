@@ -13,9 +13,9 @@ One-time setup (about ten minutes):
 LinkedIn access tokens last 60 days and apps outside LinkedIn's partner programme get no refresh tokens, so step 3 repeats every two months (two minutes). `data/linkedin-mode.txt` switches the whole flow: `test` validates each pending issue and checks the token against LinkedIn without posting anything (the issue gets a "Test only" comment and stays open); `live` publishes. A failed post is never lost: the issue gets a comment naming the cause and the run shows as failed; the workflow then retries every open `linkedin-publish` issue hourly (quietly, repeating the comment only when the cause changes), or close and reopen the issue to retry now. An issue that already carries a "Published on LinkedIn" comment is never posted twice. `LINKEDIN_VERSION` (repository variable, `YYYYMM`) overrides the API version if LinkedIn retires the default (previous month).
 
 
-## Posts written directly on LinkedIn: paste the link only
+## Posts written directly on LinkedIn
 
-LinkedIn does not offer a free API or feed for a member's own posts, and the public profile and its activity list sit behind a login wall, so posts written on LinkedIn cannot be discovered automatically. They are added by link, in one step:
+The website renders the public excerpts and original links from `data/linkedin-posts.json`. A separate check can add verified public posts to this file. If account access is unavailable, the owner can also import a link directly.
 
 1. On LinkedIn, open the post's menu (…) → **Copy link to post**. Several posts can go in one go.
 2. Open https://github.com/adeebnoor/adeebnoor.github.io/issues/new?template=linkedin-post.yml (works in the GitHub mobile app).

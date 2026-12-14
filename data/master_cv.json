@@ -6,7 +6,7 @@
     "title": "Professor — Department of Information Technology, Faculty of Computing & Information Technology",
     "location": "Jeddah, Saudi Arabia",
     "email": "arnoor@kau.edu.sa",
-    "personal_email": "arnoor@kau.edu.sa",
+    "personal_email": "adeeb.noor@gmail.com",
     "phone": "+966 56 551 2353",
     "website": "https://adeebnoor.github.io/",
     "linkedin": "https://www.linkedin.com/in/adeeb-noor",
@@ -14,15 +14,15 @@
     "researchgate": "https://www.researchgate.net/profile/Adeeb-Noor-2",
     "kaust": "https://cemse.kaust.edu.sa/profiles/adeeb-noor"
   },
-  "summary": "Executive leader, professor, researcher and builder with 18+ years across Saudi government, higher education and healthcare. Work spans AI strategy and governance, national workforce intelligence, research-and-innovation operating models, digital health, commercialization and institutional transformation. The recurring pattern is to translate evidence into systems, policies, platforms and operating models that can function at institutional or national scale.",
+  "summary": "AI and digital transformation executive and Professor of Data Science & AI with 18+ years across Saudi government, healthcare and higher education. Led national workforce planning at the Ministry of Education and hospital IT at King Abdulaziz University Hospital. Now advises the university on research strategy, AI governance and commercialization.",
   "metrics": [
     [
       "540,000+ Educators",
       "National human-capital and workforce programs"
     ],
     [
-      "1,000,000+ Users",
-      "Digital platforms at scale"
+      "70 IT staff",
+      "King Abdulaziz University Hospital, 2016–2018"
     ],
     [
       "~SAR 190M",
@@ -34,7 +34,7 @@
     ],
     [
       "~SAR 11.3M",
-      "Reported year-one savings through workforce analysis"
+      "First-year savings from workforce analysis"
     ],
     [
       "Research to Practice",
@@ -55,27 +55,35 @@
   ],
   "experience": [
     {
-      "date": "Jan 2025–Present",
-      "title": "Chief Strategy Advisor, Office of the Vice President for Research and Innovation, King Abdulaziz University (2025–Present)",
-      "org": "King Abdulaziz University, Jeddah, Saudi Arabia",
+      "date": "Dec 2024–Present",
+      "title": "Chief Strategy Advisor, Office of the Vice President for Research and Innovation",
+      "org": "King Abdulaziz University",
       "audiences": [
         "master",
         "executive"
       ],
       "bullets": [
-        "Leads research-and-innovation strategy, governance, commercialization, industry integration and institutional redesign.",
-        "Developed partnership and operating-model concepts spanning industry liaison, living-lab commercialization and research-to-market pathways.",
-        "Program and partnership figures are presented as reported institutional records unless independently audited."
-      ]
+        "Advise the Vice President on research strategy, AI governance and commercialization.",
+        "Lead partnerships with industry, government and healthcare providers. Define how the university evaluates AI systems before adoption."
+      ],
+      "key": "kau",
+      "ar": {
+        "date": "ديسمبر 2024–حتى الآن",
+        "title": "كبير مستشاري الاستراتيجية لوكيل الجامعة للبحث والابتكار",
+        "org": "جامعة الملك عبدالعزيز",
+        "bullets": [
+          "أقدّم المشورة لوكيل الجامعة في استراتيجية البحث وحوكمة الذكاء الاصطناعي وتسويق مخرجات الأبحاث.",
+          "أقود شراكات مع قطاعات الصناعة والحكومة والصحة، وأحدّد معايير تقييم أنظمة الذكاء الاصطناعي قبل اعتمادها."
+        ]
+      }
     },
     {
       "date": "Dec 2024–Present",
-      "title": "Founder & Lead Architect — IMAM, now within iSCARB",
-      "org": "Independent Venture",
+      "title": "IMAM within iSCARB",
+      "org": "King Abdulaziz University · Teaching",
       "audiences": [
-        "master",
-        "executive",
-        "academic"
+        "academic",
+        "master"
       ],
       "bullets": [
         "Developed a Saudi GenAI learning ecosystem connecting local identity, AI-assisted curriculum design and workforce readiness.",
@@ -83,58 +91,93 @@
       ]
     },
     {
-      "date": "Jan 2024–Present",
-      "title": "Full Professor — Department of Information Technology",
-      "org": "Faculty of Computing & Information Technology, King Abdulaziz University",
+      "date": "Nov 2024–Present",
+      "title": "Professor of Data Science & AI",
+      "org": "King Abdulaziz University · Faculty of Computing & Information Technology",
       "audiences": [
         "master",
         "executive",
         "academic"
       ],
       "bullets": [
-        "Research and teaching across AI, decision intelligence, biomedical informatics, digital health, software engineering and AI-enabled education.",
-        "Develops research programs spanning ranking-update governance and allocation identity, drug-interaction knowledge, neuro-symbolic AI and curriculum systems."
-      ]
+        "Lead Adeeb Lab for Responsible Decision Intelligence. Study how AI updates affect individual decisions."
+      ],
+      "key": "professor",
+      "ar": {
+        "date": "نوفمبر 2024–حتى الآن",
+        "title": "أستاذ علوم البيانات والذكاء الاصطناعي",
+        "org": "جامعة الملك عبدالعزيز · كلية الحاسبات وتقنية المعلومات",
+        "bullets": [
+          "أقود مختبر أديب لذكاء القرار المسؤول وأدرس أثر تحديث أنظمة الذكاء الاصطناعي في القرارات الفردية."
+        ]
+      }
     },
     {
       "date": "Nov 2021–Nov 2024",
-      "title": "Senior Executive Advisor — National Human Capability Development",
-      "org": "Ministry of Education, Office of the Minister, Riyadh, Saudi Arabia",
+      "title": "Senior Executive Advisor, National Human Capability Development",
+      "org": "Ministry of Education · Office of the Minister",
       "audiences": [
         "master",
         "executive"
       ],
       "bullets": [
-        "Designed and oversaw national human-capital and workforce-planning programs for 540,000+ educators across 49 districts.",
-        "Served as the institutional lead/counterpart on commissioned workstreams delivered with major consulting and technology partners including KPMG, BCG, EY, PwC and Devoteam.",
-        "Reported approximately SAR 11.3M in year-one savings through ML-supported workforce analysis."
-      ]
+        "Oversaw program portfolios worth about SAR 190M and designed a career framework for 540,000+ educators across 49 education districts.",
+        "Workforce analysis delivered SAR 11.3M in first-year savings and a 25% productivity improvement.",
+        "Represented the Ministry in commissioned work with KPMG, BCG, EY, PwC and Devoteam."
+      ],
+      "key": "ministry",
+      "ar": {
+        "date": "نوفمبر 2021–نوفمبر 2024",
+        "title": "مستشار تنفيذي أول لتنمية القدرات البشرية الوطنية",
+        "org": "وزارة التعليم · مكتب الوزير",
+        "bullets": [
+          "أشرفت على محافظ برامج بنحو 190 مليون ريال، وصمّمت إطارًا للمسارات المهنية لأكثر من 540 ألف معلم ومعلمة في 49 إدارة تعليمية.",
+          "أسهم تحليل القوى العاملة في توفير 11.3 مليون ريال في السنة الأولى وتحسين الإنتاجية بنسبة 25٪.",
+          "مثّلت الوزارة في مشاريع استشارية مع شركات منها KPMG وBCG وEY وPwC وDevoteam."
+        ]
+      }
     },
     {
       "date": "Feb 2021–Oct 2021",
-      "title": "Executive Director of Advisory & AI Strategy / Head of Advisory Service",
-      "org": "Islamic University of Madinah, Madinah, Saudi Arabia",
+      "title": "Executive Director of Advisory & AI Strategy",
+      "org": "Islamic University of Madinah",
       "audiences": [
         "master",
         "executive"
       ],
       "bullets": [
-        "Established an AI R&D center and built its research value proposition, digital strategy and operating model.",
-        "Designed an IP-licensing model around Arabic and Islamic data assets and responsible AI."
-      ]
+        "Established the AI research and development center and designed its operating model, including a licensing framework for Arabic and Islamic data assets."
+      ],
+      "key": "madinah",
+      "ar": {
+        "date": "فبراير 2021–أكتوبر 2021",
+        "title": "المدير التنفيذي للاستشارات واستراتيجية الذكاء الاصطناعي",
+        "org": "الجامعة الإسلامية بالمدينة المنورة",
+        "bullets": [
+          "أسست مركز أبحاث الذكاء الاصطناعي وتطويره، وصمّمت نموذج تشغيله وآلية لترخيص أصول البيانات العربية والإسلامية."
+        ]
+      }
     },
     {
       "date": "Nov 2019–Jan 2021",
-      "title": "Senior National Advisor — Data Strategy / Data Science Expert",
-      "org": "Ministry of Education, Scholastic Affairs, Riyadh, Saudi Arabia",
+      "title": "Senior National Advisor, Data Strategy",
+      "org": "Ministry of Education · Scholastic Affairs",
       "audiences": [
         "master",
         "executive"
       ],
       "bullets": [
-        "Led data-governance, classification, predictive-analytics and workforce decision-support initiatives for national policy.",
-        "Developed an education-profession classification approach for large-scale supply-and-demand forecasting."
-      ]
+        "Led data governance and built models to forecast workforce demand and guide resource allocation."
+      ],
+      "key": "data",
+      "ar": {
+        "date": "نوفمبر 2019–يناير 2021",
+        "title": "مستشار وطني أول لاستراتيجية البيانات",
+        "org": "وزارة التعليم · الشؤون المدرسية",
+        "bullets": [
+          "قدت حوكمة البيانات وبنيت نماذج للتنبؤ باحتياجات القوى العاملة وتوجيه توزيع الموارد."
+        ]
+      }
     },
     {
       "date": "2020–2024",
@@ -150,30 +193,50 @@
     },
     {
       "date": "2016–Present",
-      "title": "Visiting Professor — Computational Bioscience Research Center",
-      "org": "King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia",
+      "title": "Visiting Professor — Bio-Ontology Research Group, KAUST",
+      "org": "King Abdullah University of Science and Technology",
       "audiences": [
         "master",
         "academic",
         "executive"
       ],
       "bullets": [
-        "Collaborative R&D in bioinformatics and personalized medicine, with translational research and venture-validation activity through the KAUST ecosystem."
-      ]
+        "Collaborate on bioinformatics and personalized medicine. Co-founded GenomeFit through the KAUST Innovation Center."
+      ],
+      "key": "kaust",
+      "ar": {
+        "date": "2016–حتى الآن",
+        "title": "أستاذ زائر — مجموعة أبحاث الأنطولوجيا الحيوية، كاوست",
+        "org": "جامعة الملك عبدالله للعلوم والتقنية",
+        "bullets": [
+          "أشارك في أبحاث المعلوماتية الحيوية والطب الشخصي، وشاركت في تأسيس GenomeFit عبر مركز الابتكار في كاوست."
+        ]
+      }
     },
     {
       "date": "Mar 2016–Mar 2018",
-      "title": "IT Director & Digital Modernization Lead",
-      "org": "King Abdulaziz University Hospital, Jeddah, Saudi Arabia",
+      "title": "IT Director & Digital Transformation Lead",
+      "org": "King Abdulaziz University Hospital",
       "audiences": [
         "master",
         "executive"
       ],
       "bullets": [
-        "Directed a multidisciplinary technology organization of up to 70 staff and an operating budget of approximately SAR 18.8M.",
-        "Led patient-platform, operational-intelligence, enterprise digitization, infrastructure, security and quality initiatives.",
-        "Conceived SHIFAA and developed the Live Emergency Department Dashboard (LEDD)."
-      ]
+        "Directed 70 IT staff and an annual operating budget of SAR 18.8M across clinical systems, infrastructure and security.",
+        "Founded SHIFAA, the patient portal that reached 20,000 registered patients by December 2018 and won the Jeddah Creativity Award.",
+        "Led departmental ISO 9001 certification and the modernization of the hospital’s Tier III data center."
+      ],
+      "key": "hospital",
+      "ar": {
+        "date": "مارس 2016–مارس 2018",
+        "title": "مدير تقنية المعلومات وقائد التحول الرقمي",
+        "org": "مستشفى جامعة الملك عبدالعزيز",
+        "bullets": [
+          "قدت فريقًا من 70 موظفًا بميزانية تشغيلية سنوية بلغت 18.8 مليون ريال، وشملت مسؤوليتي الأنظمة السريرية والبنية التحتية والأمن.",
+          "أسست بوابة «شفاء» التي تجاوز عدد المسجلين فيها 20 ألف مريض بحلول ديسمبر 2018، وفازت بجائزة جدة للإبداع.",
+          "قدت الإدارة للحصول على شهادة ISO 9001 وأشرفت على تحديث مركز بيانات المستشفى المصنّف ضمن الفئة الثالثة (Tier III)."
+        ]
+      }
     },
     {
       "date": "2016–2020",
@@ -193,7 +256,7 @@
       "org": "KAUST, Thuwal, Saudi Arabia",
       "audiences": [
         "master",
-        "executive"
+        "academic"
       ],
       "bullets": [
         "Led entrepreneurial initiatives in AI-enabled healthcare and personalized medicine, including GenomeFit."
@@ -202,14 +265,23 @@
     {
       "date": "2006–2008",
       "title": "Head of Systems Department",
-      "org": "King Abdulaziz University — E-Learning Center, Jeddah, Saudi Arabia",
+      "org": "King Abdulaziz University · E-Learning Center",
       "audiences": [
         "master",
         "executive"
       ],
       "bullets": [
-        "Managed enterprise systems, network infrastructure and 24/7 technical operations supporting university services."
-      ]
+        "Managed university systems and 24-hour technical operations. Trained more than 1,000 faculty members on e-learning platforms."
+      ],
+      "key": "systems",
+      "ar": {
+        "date": "2006–2008",
+        "title": "رئيس قسم الأنظمة",
+        "org": "جامعة الملك عبدالعزيز · مركز التعليم الإلكتروني",
+        "bullets": [
+          "أدرت الأنظمة والعمليات التقنية على مدار الساعة ودرّبت أكثر من ألف عضو هيئة تدريس على منصات التعليم الإلكتروني."
+        ]
+      }
     }
   ],
   "governance": [
@@ -314,5 +386,52 @@
   "languages": [
     "Arabic — Native",
     "English — Fluent"
+  ],
+  "summary_ar": "قيادي تنفيذي وأستاذ علوم البيانات والذكاء الاصطناعي بخبرة تتجاوز 18 عامًا في القطاع الحكومي والصحة والتعليم العالي في السعودية. قدت تخطيط القوى العاملة بوزارة التعليم، وأدرت تقنية المعلومات بمستشفى جامعة الملك عبدالعزيز. أقدّم اليوم المشورة للجامعة في استراتيجية البحث وحوكمة الذكاء الاصطناعي وتحويل الأبحاث إلى تطبيقات تجارية.",
+  "executive_sections": [
+    {
+      "title": {
+        "en": "Executive experience",
+        "ar": "الخبرة القيادية"
+      },
+      "roles": [
+        "kau",
+        "ministry",
+        "madinah",
+        "data",
+        "hospital",
+        "systems"
+      ]
+    },
+    {
+      "title": {
+        "en": "Academic appointments",
+        "ar": "المناصب الأكاديمية"
+      },
+      "roles": [
+        "professor",
+        "kaust"
+      ]
+    },
+    {
+      "title": {
+        "en": "Governance and education",
+        "ar": "اللجان والمؤهلات"
+      },
+      "items": [
+        {
+          "en": "Member of the Ministry of Education’s Council of Experts on Educational Job Classifications and the King Abdulaziz University Hospital Advisory Committee.",
+          "ar": "عضو مجلس خبراء تصنيف الوظائف التعليمية بوزارة التعليم، وعضو اللجنة الاستشارية بمستشفى جامعة الملك عبدالعزيز."
+        },
+        {
+          "en": "Graduate studies at the University of Colorado Boulder · MS in Computer Science (2010) and PhD in Computer Science, Bioinformatics (2015).",
+          "ar": "الدراسات العليا في جامعة كولورادو بولدر · ماجستير علوم الحاسب (2010) ودكتوراه علوم الحاسب في المعلوماتية الحيوية (2015)."
+        },
+        {
+          "en": "BS in Information Technology, Taibah University (2006). Arabic (native) and English (fluent).",
+          "ar": "بكالوريوس تقنية المعلومات، جامعة طيبة (2006). العربية هي اللغة الأم، والإنجليزية بطلاقة."
+        }
+      ]
+    }
   ]
 }

@@ -126,7 +126,7 @@ for lang in ('en', 'ar'):
 
     # The curated CV layout is intentional. Add a single current record instead
     # of rebuilding it with the older generic CV template.
-    for page in ('academic-cv.html','executive-cv.html'):
+    for page in ('academic-cv.html',):
         p=ROOT/(prefix+page); s=p.read_text()
         s=re.sub(r'<!-- current-cv:start -->.*?<!-- current-cv:end -->','',s,flags=re.S)
         # Keep historical job titles; explain the current relationship beneath them.

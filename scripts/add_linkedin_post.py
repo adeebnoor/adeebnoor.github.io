@@ -12,7 +12,7 @@ URL, an ISO date and plain text are kept. Exits non-zero with a message when
 nothing could be added; partial results are reported line by line.
 """
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html import unescape
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
@@ -58,10 +58,10 @@ def post_id(url):
 def date_from_id(number):
     # LinkedIn post ids carry their creation time in the high bits (milliseconds since 1970).
     try:
-        moment = datetime.fromtimestamp((number >> 22) / 1000, timezone.utc)
+        moment = datetime.fromtimestamp((number >> 22) / 1000, timezone(timedelta(hours=3)))
     except (OverflowError, OSError, ValueError):
         return ''
-    return moment.strftime('%Y-%m-%d') if 2003 <= moment.year <= datetime.now(timezone.utc).year else ''
+    return moment.strftime('%Y-%m-%d') if 2003 <= moment.year <= datetime.now(timezone(timedelta(hours=3))).year else ''
 
 
 def on_linkedin(url):
@@ -140,14 +140,15 @@ def main(event_path, fetcher=fetch):
                 report.append(f'- Skipped {link}: LinkedIn does not show this post as written by linkedin.com/in/{OWNER}.')
                 continue
             text = text or page_text
-            date = date or page_date
+            date = date or date_from_id(post_id(canonical) or post_id(link) or 0) or page_date
         if len(text) < 10:
             report.append(f'- Skipped {link}: no post text found. Paste the text in the form to add it.')
             continue
         number = post_id(canonical) or post_id(link)
         date = date or (date_from_id(number) if number else '') or (issue.get('created_at') or datetime.now(timezone.utc).isoformat())[:10]
         url = link
-        same = [p for p in posts if p['url'] in (link, canonical) or key(p.get('text', '')) == key(text)]
+        same = [p for p in posts if p['url'] in (link, canonical) or (number and post_id(p['url']) == number)
+                or (p['date'] == date and key(p.get('text', '')) == key(text))]
         if same:
             url = same[0]['url']      # keep the link already shown on the site
         posts = [p for p in posts if p not in same]
@@ -161,7 +162,7 @@ def main(event_path, fetcher=fetch):
 
     if not added:
         sys.exit('No post was added:\n' + '\n'.join(report))
-    data['posts'] = sorted(posts, key=lambda p: p['date'], reverse=True)[:30]
+    data['posts'] = sorted(posts, key=lambda p: (p['date'], post_id(p['url']) or 0), reverse=True)
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     Path('report.txt').write_text('\n'.join(report) + '\n', encoding='utf-8')
     print('\n'.join(report))

@@ -12,6 +12,8 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from localize_site import PAGES, public_path, finish
+from executive import PROFILE
+from profile_catalog import publications
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://adeebnoor.github.io'
@@ -61,8 +63,8 @@ def proof(lang):
     return '<section class="audit-section" id="institutional-context"><div class="audit-kicker">'+text('Institutional experience','خبرة مؤسسية',lang)+'</div><h2>'+text('Working across advisory and delivery teams.','العمل عبر فرق الاستشارة والتنفيذ.',lang)+'</h2><div class="audit-tags" aria-label="'+text('Organizations named in the professional record','جهات واردة في السجل المهني',lang)+'">'+''.join('<span dir="ltr">'+e(name)+'</span>' for name in DATA['partners'])+'</div><p class="audit-note">'+text('My CV records serving as the Ministry of Education’s institutional counterpart on commissioned work involving these firms. Their names describe that professional context—not personal clients, current partnerships or endorsements.','يسجّل ملفي المهني العمل ممثلًا مؤسسيًا لوزارة التعليم في أعمال مكلّفة شملت هذه الجهات. تُذكر أسماؤها لتوضيح السياق المهني، لا باعتبارها عملاء شخصيين أو شراكات حالية أو جهات مؤيّدة.',lang)+'</p><div class="audit-links">'+link('/engagements.html',text('Selected engagements →','نماذج من العمل ←',lang),lang)+link('/executive-cv.html',text('Executive record','السجل التنفيذي',lang),lang)+'</div></section>'
 
 
-def repositories(lang):
-    return '<section class="audit-section" id="open-source"><div class="audit-kicker">'+text('Open work','عمل مفتوح',lang)+'</div><h2>'+text('Explore the code and research resources.','استكشف الكود والموارد البحثية.',lang)+'</h2><div class="audit-grid">'+''.join('<article class="audit-card"><h3>'+link(item['url'],item['name'],lang)+'</h3><p>'+value(item['body'],lang)+'</p>'+ (link(item['statusUrl'],text('Publisher status notice →','إشعار الناشر ←',lang),lang) if item.get('statusUrl') else '')+'</article>' for item in DATA['repositories'])+'</div><p>'+link(DATA['github'],text('View my GitHub profile →','حسابي على GitHub ←',lang),lang)+'</p></section>'
+def repositories(lang, page):
+    return '<section class="audit-section" id="open-source"><div class="audit-kicker">'+text('Open work','عمل مفتوح',lang)+'</div><h2>'+text('Explore the code and research resources.','استكشف الكود والموارد البحثية.',lang)+'</h2><div class="audit-grid">'+''.join('<article class="audit-card"><h3>'+link(item['url'],item['name'],lang)+'</h3><p>'+value(item['body'],lang)+'</p>'+ (link(item['statusUrl'],text('Publisher status notice →','إشعار الناشر ←',lang),lang) if item.get('statusUrl') else '')+'</article>' for item in DATA['repositories'] if (page == 'research.html' or (item['name'] == 'ANTI-DDI') == (page != 'about.html')))+'</div><p>'+link(DATA['github'],text('View my GitHub profile →','حسابي على GitHub ←',lang),lang)+'</p></section>'
 
 
 def input_field(name, label, lang, type_='text', required=False, max_=160, autocomplete='off', full=False, min_=None):
@@ -151,7 +153,7 @@ def render_inbox(lang):
 
 
 def person(lang):
-    return {'@context':'https://schema.org','@type':'Person','@id':ORIGIN+'/#person','name':'Adeeb Noor','alternateName':['أديب نور','B. Adeeb Noor'],'url':ORIGIN+'/','jobTitle':'Professor','worksFor':{'@type':'CollegeOrUniversity','name':'King Abdulaziz University'},'sameAs':['https://www.linkedin.com/in/adeeb-noor','https://scholar.google.com/citations?user=XUQD1WAAAAAJ&hl=en','https://orcid.org/0000-0002-8251-1853',DATA['github'],'https://x.com/AdeebnooR']}
+    return {'@context':'https://schema.org','@type':'Person','@id':ORIGIN+'/#person','name':'Adeeb Noor','alternateName':['أديب نور','B. Adeeb Noor'],'url':ORIGIN+'/','jobTitle':[PROFILE['role'][lang],PROFILE['faculty'][lang]],'image':ORIGIN+'/assets/adeeb-portrait.jpg','worksFor':{'@type':'CollegeOrUniversity','name':'King Abdulaziz University'},'sameAs':['https://www.linkedin.com/in/adeeb-noor','https://scholar.google.com/citations?user=XUQD1WAAAAAJ&hl=en','https://orcid.org/0000-0002-8251-1853',DATA['github'],'https://x.com/AdeebnooR']}
 
 
 def essay_meta(article,lang):
@@ -219,8 +221,13 @@ def build():
                 source=add_to_main(source,'proof',proof(lang))
             if page in ('ventures.html','impact.html'):
                 source=add_to_main(source,'proof',proof(lang),True)
-            if page in ('about.html','research.html'):
-                source=add_to_main(source,'repositories',repositories(lang))
+            if page in ('about.html','research.html','academic-cv.html','publications.html'):
+                panel = repositories(lang, page)
+                if page in ('academic-cv.html','publications.html'):
+                    panel = panel.replace(text('Explore the code and research resources.','استكشف الكود والموارد البحثية.',lang),text('Publication status and corrections','حالة النشر والتصحيحات',lang))
+                source=add_to_main(source,'repositories',panel)
+            if page=='publications.html':
+                source=add_to_main(source,'public-catalog',publications(lang),True)
             if page=='writing/index.html': source=add_to_main(source,'updates',inquiry_form(lang,True))
             if page=='privacy.html':
                 copy=text('Contact and essay-update requests are separate from anonymous visit analytics. With your permission, the form sends your name, email and the fields you complete to a private Supabase database hosted in Australia. Only the site owner can read requests through the protected inbox. No form content is sent to analytics or placed in public GitHub files. Requests older than 180 days are removed during subsequent submissions or owner access; removal is not an always-running scheduled job. An email-update request is pending review, not an active newsletter subscription. No automated emails are sent. A short-lived, keyed anti-abuse fingerprint is used for rate limiting; the raw IP address is not stored in the inquiry tables. Do not include confidential or health information. To ask for deletion or withdraw an update request, contact the email below.','طلبات التواصل وتحديثات المقالات منفصلة عن إحصاءات الزيارات المجهولة. بعد موافقتك، يرسل النموذج اسمك وبريدك والحقول التي تعبئها إلى قاعدة بيانات Supabase خاصة مستضافة في أستراليا. يطّلع صاحب الموقع فقط على الطلبات عبر الصندوق المحمي. لا يُرسل محتوى النموذج إلى الإحصاءات ولا يُنشر في ملفات GitHub العامة. تُحذف الطلبات الأقدم من 180 يومًا عند استقبال طلبات لاحقة أو فتح الصندوق؛ وليست هذه عملية حذف مجدولة تعمل باستمرار. طلب التحديثات البريدية قيد المراجعة، وليس اشتراكًا مفعّلًا. لا تُرسل رسائل آلية. يُستخدم معرّف قصير الأجل مشتق بمفتاح للحماية من الإساءة وتحديد عدد الطلبات؛ ولا يُحفظ عنوان IP الأصلي في جداول الطلبات. لا تُرسل معلومات صحية أو سرية. لطلب الحذف أو سحب طلب التحديثات، تواصل عبر البريد أدناه.',lang)

@@ -50,20 +50,7 @@ def metric_strip(identity, lang):
         label = evidence['projects_label' if metric['id'] == 'translation' else 'source_label'][lang]
         cards.append(f'<div class="metric" data-identity-metric="{metric["id"]}"><b>{escape(headline)}</b>'
                      f'<span>{escape(metric["scope"][lang])}</span><a class="identity-source-link" href="{target}">{escape(label)}</a></div>')
-    return block('metric-strip', '<section class="metric-strip">' + ''.join(cards) + '</section>'
-                 + f'<p class="evidence-note">{escape(evidence["owner_reported"][lang])}</p>')
-
-
-def evidence_notes(identity, lang):
-    evidence = identity['evidence']
-    notes = [f'<p id="experience-basis"><strong>{escape(identity["experience"]["label"][lang])}.</strong> '
-             f'{escape(identity["experience"]["basis"][lang])}</p>']
-    for metric in evidence['metrics']:
-        if 'note' in metric:
-            notes.append(f'<p id="{metric["source_anchor"]}">{escape(metric["note"][lang])}</p>')
-    return block('evidence-notes', '<section class="cv-section identity-evidence" id="metric-sources">'
-                 f'<h2>{escape(evidence["heading"][lang])}</h2><p>{escape(evidence["owner_reported"][lang])}</p>'
-                 + ''.join(notes) + '</section>')
+    return block('metric-strip', '<section class="metric-strip">' + ''.join(cards) + '</section>')
 
 
 def standardize_contacts(source, identity, lang):
@@ -156,7 +143,13 @@ def synchronize(source, page, lang, identity=None):
         if count != 1:
             raise ValueError(f'{page}: metric insertion target missing')
 
-    if page in ('index.html', 'about.html', 'master-cv.html', 'executive-cv.html', 'academic-cv.html'):
+    if page == 'executive-cv.html':
+        from executive import render_cv
+        body = block('executive', render_cv(lang)) + cv_guidance(identity, lang)
+        source, count = re.subn(r'(<main\b[^>]*>).*?</main>', lambda m: m[1]+body+'</main>', source, count=1, flags=re.S)
+        if count != 1:
+            raise ValueError('Missing executive CV main')
+    if page in ('index.html', 'about.html', 'master-cv.html', 'academic-cv.html'):
         source = re.sub(r'<div class="cv-purpose">.*?</div>', '', source, flags=re.S)
         guide = cv_guidance(identity, lang)
         if page == 'index.html':
@@ -168,15 +161,6 @@ def synchronize(source, page, lang, identity=None):
             source, count = re.subn(r'(<article class="cv-sheet">)', lambda m: guide + m[1], source, count=1)
         if count != 1:
             raise ValueError(f'{page}: CV guide insertion target missing')
-
-    if page == 'executive-cv.html':
-        # A fixed platform total mixed concepts, ventures and live systems.
-        metric = next(x for x in identity['evidence']['metrics'] if x['id'] == 'translation')
-        source = re.sub(r'<div class="cv-box"><b>(?:5 (?:AI )?Platforms|5 منصات|Research Translation|تحويل البحث إلى تطبيق)</b><span>.*?</span></div>',
-                        f'<div class="cv-box"><b>{escape(metric["headline"][lang])}</b><span>{escape(metric["scope"][lang])}</span></div>', source, flags=re.S)
-        source, count = re.subn(r'(</article>\s*</main>)', lambda m: evidence_notes(identity, lang) + m[1], source, count=1)
-        if count != 1:
-            raise ValueError('Executive CV: provenance insertion target missing')
 
     # The available master record aggregates platform reach; do not assign the
     # entire figure to SHIFAA in the Impact narrative.

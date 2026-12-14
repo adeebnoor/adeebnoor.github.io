@@ -1,57 +1,129 @@
 {
-  "projects": ["ridi", "shifaa", "miyar"],
+  "projects": [
+    "ridi",
+    "shifaa",
+    "miyar"
+  ],
   "en": {
     "label": "Selected work",
-    "title": "Research. Delivery. Practical tools.",
+    "title": "Projects in health, education and AI",
     "intro": "Three examples of how I connect evidence, institutional needs and working systems.",
     "all": "Explore all projects",
     "valueLabel": "The value",
     "resultLabel": "What exists today",
     "gatewayTitle": "Ideas and execution",
     "paths": [
-      {"label": "Ideas & positions", "title": "What the score hides", "text": "What changes when an AI system changes, and who signs off.", "url": "/ideas/position.html", "cta": "Read my position"},
-      {"label": "Leadership & implementation", "title": "From evidence to institutional capability", "text": "My executive record across government, healthcare and higher education.", "url": "/impact.html", "cta": "Explore leadership & impact"}
+      {
+        "label": "Research & ideas",
+        "title": "A score is not a decision.",
+        "text": "I study AI ethics as a question of evidence: what changes when an AI system changes, who is affected, and who signs off.",
+        "url": "/research.html#research-lineage",
+        "cta": "Explore my research"
+      },
+      {
+        "label": "Leadership",
+        "title": "From hospital IT to national workforce planning",
+        "text": "How I worked with hospital teams, ministry officials and university leaders on decisions about staffing, technology and research.",
+        "url": "/engagements.html",
+        "cta": "Read the case studies"
+      }
     ],
     "audienceLabel": "Find your next step",
     "audiences": [
-      {"label": "Researchers", "url": "/research.html"},
-      {"label": "Students", "url": "/students.html"},
-      {"label": "Companies & public institutions", "url": "/partnerships.html"}
+      {
+        "label": "Boards & executive search",
+        "url": "/executive-cv.html"
+      },
+      {
+        "label": "Researchers",
+        "url": "/research.html"
+      },
+      {
+        "label": "Students",
+        "url": "/students.html"
+      },
+      {
+        "label": "Companies & public institutions",
+        "url": "/partnerships.html"
+      }
     ],
     "galleryLabel": "Explore the portfolio",
     "galleryTitle": "Projects, at a glance.",
     "galleryIntro": "Open an image to explore the project. Each card states its current stage and links to the work or its background.",
     "work": {
-      "ridi": {"value": "Show which answers or selections change after an AI update. In RIDI's preregistered experiment, five standard retrieval metrics stayed identical while correctness changed in 17.27% of 800 queries.", "result": "A preregistered experiment (five standard retrieval metrics stayed identical; correctness changed in 17.27% of 800 queries), an open audit toolkit, and a submission-ready manuscript not yet peer reviewed."},
-      "shifaa": {"value": "Give patients a digital route to King Abdulaziz University Hospital services.", "result": "An institutional patient portal, founded as part of the hospital’s digital modernization."},
-      "miyar": {"value": "Turn an organizational priority into a role proposal that people can review and approve.", "result": "A bilingual public pilot connecting organization design, job evaluation, workforce planning and compensation."}
+      "ridi": {
+        "value": "Identify whose answers change when an AI system is updated.",
+        "result": "A preregistered experiment (five standard retrieval metrics stayed identical; correctness changed in 17.27% of 800 queries), an open audit toolkit, and a submission-ready manuscript not yet peer reviewed."
+      },
+      "shifaa": {
+        "value": "Give patients a digital route to King Abdulaziz University Hospital services.",
+        "result": "An institutional patient portal, founded as part of the hospital’s digital modernization."
+      },
+      "miyar": {
+        "value": "Turn an organizational priority into a role proposal that people can review and approve.",
+        "result": "A bilingual public pilot connecting organization design, job evaluation, workforce planning and compensation."
+      }
     }
   },
   "ar": {
     "label": "أعمال مختارة",
-    "title": "بحث. تنفيذ. أدوات عملية.",
+    "title": "مشاريع في الصحة والتعليم والذكاء الاصطناعي",
     "intro": "ثلاثة أمثلة على الربط بين الدليل واحتياج المؤسسة وبناء الأنظمة.",
     "all": "استكشف جميع المشاريع",
     "valueLabel": "القيمة",
     "resultLabel": "ما أُنجز حتى الآن",
     "gatewayTitle": "الفكرة والتنفيذ",
     "paths": [
-      {"label": "الأفكار والمواقف", "title": "ما يخفيه الرقم", "text": "ماذا يتغيّر عندما يتغيّر نظام الذكاء الاصطناعي، ومن يوقّع.", "url": "/ideas/position.html", "cta": "اقرأ أطروحتي"},
-      {"label": "القيادة والتنفيذ", "title": "من الدليل إلى القدرة المؤسسية", "text": "سجلي التنفيذي في الحكومة والصحة والتعليم العالي.", "url": "/impact.html", "cta": "استكشف القيادة والأثر"}
+      {
+        "label": "البحث والأفكار",
+        "title": "الدرجة ليست قرارًا.",
+        "text": "أدرس أخلاقيات الذكاء الاصطناعي بوصفها سؤال أدلة: ماذا يتغيّر عندما يتغيّر النظام، ومن يتأثر، ومن يوقّع.",
+        "url": "/research.html#research-lineage",
+        "cta": "استكشف مساري البحثي"
+      },
+      {
+        "label": "القيادة",
+        "title": "من تقنية المستشفيات إلى تخطيط القوى العاملة",
+        "text": "كيف عملت مع فرق المستشفى وقيادات الوزارة والجامعة على قرارات التوظيف والتقنية والبحث.",
+        "url": "/engagements.html",
+        "cta": "اقرأ دراسات الحالة"
+      }
     ],
     "audienceLabel": "اختر خطوتك التالية",
     "audiences": [
-      {"label": "الباحثون", "url": "/research.html"},
-      {"label": "الطلاب", "url": "/students.html"},
-      {"label": "الشركات والجهات الحكومية", "url": "/partnerships.html"}
+      {
+        "label": "مجالس الإدارة والترشيحات التنفيذية",
+        "url": "/executive-cv.html"
+      },
+      {
+        "label": "الباحثون",
+        "url": "/research.html"
+      },
+      {
+        "label": "الطلاب",
+        "url": "/students.html"
+      },
+      {
+        "label": "الشركات والجهات الحكومية",
+        "url": "/partnerships.html"
+      }
     ],
     "galleryLabel": "استكشف الأعمال",
     "galleryTitle": "المشاريع في نظرة واحدة.",
     "galleryIntro": "افتح الصورة لاستكشاف المشروع. توضّح كل بطاقة مرحلة العمل الحالية وتربطك بالمشروع أو بخلفيته.",
     "work": {
-      "ridi": {"value": "كشف الإجابات أو الاختيارات التي تتغيّر بعد تحديث نظام الذكاء الاصطناعي. في تجربة RIDI المسجّلة مسبقًا، بقيت خمسة مقاييس استرجاع معيارية متطابقة بينما تغيّرت صحة الإجابة في 17.27% من 800 سؤال.", "result": "تجربة مسجّلة مسبقًا (بقيت خمسة مقاييس استرجاع معيارية متطابقة، وتغيّرت صحة الإجابة في 17.27% من 800 سؤال)، وأداة تدقيق مفتوحة، ومخطوطة جاهزة للتقديم لم تخضع للتحكيم بعد."},
-      "shifaa": {"value": "إتاحة مسار رقمي للمرضى للوصول إلى خدمات مستشفى جامعة الملك عبدالعزيز.", "result": "بوابة مؤسسية لخدمات المرضى، أُسّست ضمن التحديث الرقمي للمستشفى."},
-      "miyar": {"value": "تحويل أولوية المؤسسة إلى مقترح دور وظيفي قابل للمراجعة والاعتماد البشري.", "result": "تجربة أولية عامة باللغتين تربط التصميم التنظيمي بتقييم الوظائف وتخطيط القوى العاملة والتعويضات."}
+      "ridi": {
+        "value": "تحديد الأشخاص الذين تتغيّر إجابات النظام لهم بعد تحديثه.",
+        "result": "تجربة مسجّلة مسبقًا (بقيت خمسة مقاييس استرجاع معيارية متطابقة، وتغيّرت صحة الإجابة في 17.27% من 800 سؤال)، وأداة تدقيق مفتوحة، ومخطوطة جاهزة للتقديم لم تخضع للتحكيم بعد."
+      },
+      "shifaa": {
+        "value": "إتاحة مسار رقمي للمرضى للوصول إلى خدمات مستشفى جامعة الملك عبدالعزيز.",
+        "result": "بوابة مؤسسية لخدمات المرضى، أُسّست ضمن التحديث الرقمي للمستشفى."
+      },
+      "miyar": {
+        "value": "تحويل أولوية المؤسسة إلى مقترح دور وظيفي قابل للمراجعة والاعتماد البشري.",
+        "result": "تجربة أولية عامة باللغتين تربط التصميم التنظيمي بتقييم الوظائف وتخطيط القوى العاملة والتعويضات."
+      }
     }
   }
 }

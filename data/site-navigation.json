@@ -1,18 +1,13 @@
 [
   {
-    "page": "about.html",
-    "en": "About",
-    "ar": "نبذة"
-  },
-  {
     "page": "impact.html",
     "en": "Leadership",
     "ar": "القيادة والأثر"
   },
   {
-    "page": "ideas/index.html",
-    "en": "Ideas",
-    "ar": "الأفكار"
+    "page": "executive-cv.html",
+    "en": "Executive CV",
+    "ar": "السيرة التنفيذية"
   },
   {
     "page": "research.html",
@@ -20,24 +15,9 @@
     "ar": "الأبحاث والمختبر"
   },
   {
-    "page": "ventures.html",
-    "en": "Projects",
-    "ar": "المشاريع"
-  },
-  {
-    "page": "healthx/index.html",
-    "en": "HEALTHx",
-    "ar": "HEALTHx"
-  },
-  {
-    "page": "advisory.html",
-    "en": "Advisory",
-    "ar": "الاستشارات"
-  },
-  {
-    "page": "partnerships.html",
-    "en": "Partnerships",
-    "ar": "الشراكات"
+    "page": "ideas/index.html",
+    "en": "Ideas",
+    "ar": "الأفكار"
   },
   {
     "page": "contact.html",

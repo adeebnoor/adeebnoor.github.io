@@ -114,34 +114,9 @@ def patch_home(lang):
     path = ROOT / (('ar/' if ar else '') + 'index.html')
     source = strip(strip(strip(path.read_text(), 'head'), 'home'), 'recog')
     h = dict(DATA['home'][lang])
-    research = json.loads((ROOT/'data/research-program.json').read_text())[lang]
-    h.update(eyebrow=research['identity'], title=research['homeTitle'], thesis=research['homeThesis'])
     source = source.replace('</head>', block('head', f'<link rel="stylesheet" href="{CSS}">') + '</head>', 1)
-    old = re.search(r'<title>(.*?)</title>', source, re.S)[1]
-    new = e(h['title'])
-    if old != new:
-        source = source.replace(f'<title>{old}</title>', f'<title>{new}</title>', 1)
-        source = source.replace(f'content="{old}"', f'content="{new}"')
-    hero = re.search(r'<section class="hero">.*?</section>', source, re.S)
-    part = hero[0]
-    part = re.sub(r'<div class="eyebrow">.*?</div>', f'<div class="eyebrow">{e(h["eyebrow"])}</div>', part, count=1, flags=re.S)
-    research_label = "المسار البحثي منذ الدكتوراه ←" if ar else "My research, from PhD to today →"
-    actions = (f'<div class="actions"><a class="button primary" href="{public_path("research.html", ar)}#research-lineage">{research_label}</a>'
-               f'<a class="button" href="{public_path("advisory.html", ar)}">{e(h["cta_roles"])}</a>'
-               f'<a class="button" href="{public_path("partnerships.html", ar)}">{e(h["cta_investors"])}</a></div>')
-    part = re.sub(r'<div class="actions">.*?</div>', actions, part, count=1, flags=re.S)
-    position = public_path('ideas/position.html', ar)
-    part = re.sub(r'(<p class="hero-cv-links">)(.*?)(</p>)',
-                  lambda m: m[1] + re.sub(r'<span aria-hidden="true"> · </span><a href="[^"]*position\.html">.*?</a>', '', m[2]) +
-                  f'<span aria-hidden="true"> · </span><a href="{position}">{e(h["position_link"])}</a>' + m[3], part, count=1, flags=re.S)
-    part = re.sub(r'<p class="hero-thesis">.*?</p>', f'<p class="hero-thesis">{e(h["thesis"])}</p>', part, count=1, flags=re.S)
-    source = source[:hero.start()] + part + source[hero.end():]
     stats = re.search(r'<section class="stats".*?</section>', source, re.S)
     if stats:
-        block_html = stats[0]
-        for before, after in h['stat_labels']:
-            block_html = block_html.replace(f'<p>{before}</p>', f'<p>{e(after)}</p>')
-        source = source[:stats.start()] + block_html + source[stats.end():]
         r = h['recognition']
         items = ''.join(f'<a class="opp-recog-item" href="{e(i["href"])}" target="_blank" rel="noopener noreferrer"><b>{e(i["title"])}</b><span>{e(i["meta"])}</span></a>' for i in r['items'])
         more = ''.join(f'<a href="{e(href)}">{e(text)}</a>' for href, text in r['links'])
@@ -176,7 +151,10 @@ def patch_footers():
         original = source
         source = re.sub(r'<a [^>]*data-opp="1"[^>]*>.*?</a>', '', source)
         f = DATA['footer'][lang]
-        links = (f'<a data-opp="1" href="{public_path("advisory.html", ar)}">{e(f["roles"])}</a>'
+        links = (f'<a data-opp="1" href="{public_path("about.html", ar)}">{"نبذة" if ar else "About"}</a>'
+                 f'<a data-opp="1" href="{public_path("ventures.html", ar)}">{"المشاريع" if ar else "Projects"}</a>'
+                 f'<a data-opp="1" href="{public_path("publications.html", ar)}#catalog" data-analytics-ignore>{"المنشورات" if ar else "Publications"}</a>'
+                 f'<a data-opp="1" href="{public_path("advisory.html", ar)}">{e(f["roles"])}</a>'
                  f'<a data-opp="1" href="{public_path("partnerships.html", ar)}">{e(f["investors"])}</a>')
         source = re.sub(r'(<div class="audit-footer"><nav [^>]*>)', lambda m: m[1] + links, source, count=1)
         mail = f'<a data-opp="1" href="mailto:{EMAIL}" data-contact-owner="site" data-site="opportunities-email">{EMAIL}</a>'

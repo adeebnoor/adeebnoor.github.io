@@ -8,6 +8,7 @@ import hashlib
 import json
 import re
 from html import escape
+from profile_catalog import linkedin, LINKEDIN_BLOCK
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP = ('kinetic-hr/', 'SulTaN/', 'lab/')
@@ -52,19 +53,19 @@ def cta(lang):
 
 TEXT = {
     'en': {'start': 'Start here', 'paths': 'Find the right way in.', 'who': 'Or start from who you are', 'res': 'Profiles and resources',
-           'q_label': 'Recommendations', 'q_title': 'What colleagues say.', 'q_note': 'Public recommendations on LinkedIn. Excerpts are verbatim; omissions are marked “…”.', 'q_more': 'All recommendations on LinkedIn →'},
+           'q_label': 'Recommendations', 'q_title': 'What colleagues say.', 'q_note': 'Excerpts from public LinkedIn recommendations.', 'q_more': 'All recommendations on LinkedIn →'},
     'ar': {'start': 'ابدأ من هنا', 'paths': 'اختر مدخلك إلى عملي.', 'who': 'أو ابدأ بحسب صفتك', 'res': 'الملفات والمصادر',
-           'q_label': 'توصيات', 'q_title': 'ماذا يقول الزملاء.', 'q_note': 'ترجمة لمقتطفات من توصيات منشورة بالإنجليزية على LinkedIn؛ علامة «…» تشير إلى حذف.', 'q_more': 'كل التوصيات على LinkedIn ←'},
+           'q_label': 'توصيات', 'q_title': 'ماذا يقول الزملاء؟', 'q_note': 'مقتطفات مترجمة من توصيات منشورة بالإنجليزية على LinkedIn.', 'q_more': 'كل التوصيات على LinkedIn ←'},
 }
 
 
 def testimonials(lang):
     t = TEXT[lang]
     cards = ''.join(
-        f'<figure class="polish-quote"><blockquote><p>{escape(item["quote"][lang])}</p></blockquote>'
+        f'<figure class="polish-quote"><blockquote><p>{escape(item.get("excerpt",item["quote"])[lang])}</p></blockquote>'
         f'<figcaption><span class="polish-avatar" aria-hidden="true">{escape(item["initials"])}</span><span><b>{escape(item["name"])}</b>'
         f'<small>{escape(item["title"][lang])}</small><small>{escape(item["relation"][lang])}</small></span></figcaption></figure>'
-        for item in TESTIMONIALS['items'])
+        for item in TESTIMONIALS['items'][:2])
     return ('<!-- polish:testimonials:start --><section class="section polish-quotes" id="recommendations" aria-labelledby="recommendations-title"><div class="wrap">'
             f'<div class="section-heading"><div><div class="label">{t["q_label"]}</div><h2 id="recommendations-title">{t["q_title"]}</h2></div>'
             f'<a href="{TESTIMONIALS["source"]}">{t["q_more"]}</a></div><div class="polish-quote-grid" role="region" tabindex="0" aria-label="{t["q_label"]}">{cards}</div>'
@@ -109,38 +110,6 @@ def merge_gateway(source, lang):
     return GATEWAY.sub(lambda m: m[1] + body + m[3], source, count=1)
 
 
-LINKEDIN = json.loads((ROOT/'data'/'linkedin-posts.json').read_text(encoding='utf-8'))
-LINKEDIN_BLOCK = re.compile(r'<!-- polish:linkedin:start -->.*?<!-- polish:linkedin:end -->', re.S)
-MONTHS = {'en': ['January','February','March','April','May','June','July','August','September','October','November','December'],
-          'ar': ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']}
-
-
-def excerpt(text, limit=240):
-    text = ' '.join(text.split())
-    return text if len(text) <= limit else text[:limit].rsplit(' ', 1)[0] + '…'
-
-
-def linkedin(lang):
-    posts = LINKEDIN['posts'][:3]
-    if not posts:
-        return ''
-    ar = lang == 'ar'
-    cards = ''
-    for post in posts:
-        y, m, d = (int(x) for x in post['date'].split('-'))
-        date = f'{d} {MONTHS[lang][m-1]} {y}'
-        direction = 'rtl' if post.get('lang') == 'ar' else 'ltr'
-        cards += (f'<article class="t-post"><time datetime="{post["date"]}">{date}</time>'
-                  f'<p lang="{escape(post.get("lang","en"))}" dir="{direction}">{escape(excerpt(post["text"]))}</p>'
-                  f'<a href="{escape(post["url"], quote=True)}" target="_blank" rel="noopener noreferrer" data-analytics-ignore>'
-                  f'{"اقرأ على LinkedIn" if ar else "Read on LinkedIn"} <span aria-hidden="true">↗</span></a></article>')
-    head = ('<div class="section-heading"><div><div class="label">' + ('من LinkedIn' if ar else 'From LinkedIn') + '</div><h2>'
-            + ('آخر ما كتبت.' if ar else 'Latest writing and updates.') + '</h2></div><a href="' + LINKEDIN['profile'] + '">'
-            + ('تابعني على LinkedIn ←' if ar else 'Follow on LinkedIn →') + '</a></div>')
-    return ('<!-- polish:linkedin:start --><section class="section t-linkedin" id="linkedin" aria-label="LinkedIn"><div class="wrap">'
-            + head + '<div class="t-post-grid">' + cards + '</div></div></section><!-- polish:linkedin:end -->')
-
-
 DOTS_BLOCK = re.compile(r'<!-- polish:dots:start -->.*?<!-- polish:dots:end -->', re.S)
 
 
@@ -161,16 +130,11 @@ def polish_home(source, lang):
     stats = re.search(r'<section class="stats".*?</section>', source, re.S)
     feed = linkedin(lang)
     if stats and feed:
-        # News first: the latest LinkedIn posts follow the hero and key numbers.
+        # The focus pass places the newsletter and featured work around this section.
         source = source[:stats.end()] + feed + source[stats.end():]
-    hero = re.search(r'<section class="hero">.*?</section>', source, re.S)
-    if hero:
-        source = source[:hero.end()] + dots() + source[hero.end():]
     source = QUOTES_BLOCK.sub('', source)
+    source = source.replace('</main>', testimonials(lang)+'</main>', 1)
     source = merge_gateway(source, lang)
-    leadership = re.search(r'<section class="section partners-section" id="leadership">.*?</section>', source, re.S)
-    if leadership:
-        source = source[:leadership.end()] + testimonials(lang) + source[leadership.end():]
     services = SERVICES.search(source)
     anchor = '<!-- expertise-map:end -->'
     if services and anchor in source:
@@ -179,8 +143,8 @@ def polish_home(source, lang):
         source = source.replace(anchor, anchor + services[0], 1)
     source = source.replace('</main>', cta(lang) + '</main>', 1)
     # The hero portrait is the largest above-the-fold image: fetch it first.
-    source = re.sub(r'<link rel="preload" as="image" href="/assets/portfolio-art.webp"[^>]*>', '', source)
-    return source.replace('</head>', '<link rel="preload" as="image" href="/assets/portfolio-art.webp" fetchpriority="high"></head>', 1)
+    source = re.sub(r'<link rel="preload" as="image" href="/assets/(?:portfolio-art\.webp|adeeb-portrait\.jpg)"[^>]*>', '', source)
+    return source.replace('</head>', '<link rel="preload" as="image" href="/assets/adeeb-portrait.jpg" fetchpriority="high"></head>', 1)
 
 
 changed = 0

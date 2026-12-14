@@ -2,13 +2,14 @@
 
 Run after the existing content/localization passes. Those passes provide the
 current stages, links, images and roles; this pass only changes their presentation.
-The hero and research identity are deliberately left intact.
+The executive profile leads into recommendations, research, ideas and projects.
 """
 from pathlib import Path
 from html import escape
 import hashlib
 import json
 import re
+from profile_catalog import research_entry
 
 ROOT = Path(__file__).resolve().parents[1]
 FOCUS = json.loads((ROOT/'data/homepage-focus.json').read_text())
@@ -75,7 +76,12 @@ for lang in ('en', 'ar'):
         source = block(name).sub('', source)
     source = source.replace(full, '', 1)
     stats = required(r'<section class="stats".*?</section>', source)
-    source = source.replace(stats, stats+gateway+projects+latest, 1)
+    # Lead with references, followed by publications, ideas and the project portfolio.
+    reference = required(r'<!-- polish:testimonials:start -->.*?<!-- polish:testimonials:end -->', source)
+    source = block('polish:testimonials').sub('', source)
+    source = re.sub(r'<section class="pubmetric-widget".*?</section>', '', source, flags=re.S)
+    source = block('profile-research').sub('', source)
+    source = source.replace(stats, stats+reference+research_entry(lang)+gateway+projects+latest, 1)
     home.write_text(stylesheet(source))
 
     target = ROOT/(prefix.lstrip('/')+'/' if prefix else '')/'ventures.html'

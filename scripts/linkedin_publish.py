@@ -106,8 +106,8 @@ def record(urn, text):
     # Mixed posts (an English post with an Arabic summary) follow the majority script.
     lang = 'ar' if len(re.findall(r'[؀-ۿ]', text)) > len(re.findall(r'[A-Za-z]', text)) else 'en'
     data['posts'] = [p for p in data['posts'] if p['url'] != url]
-    data['posts'].append({'url': url, 'date': datetime.now(timezone.utc).strftime('%Y-%m-%d'), 'lang': lang, 'text': text, 'source': 'site'})
-    data['posts'] = sorted(data['posts'], key=lambda p: p['date'], reverse=True)[:30]
+    data['posts'].insert(0, {'url': url, 'date': datetime.now(timezone(timedelta(hours=3))).strftime('%Y-%m-%d'), 'lang': lang, 'text': text, 'source': 'site'})
+    data['posts'] = sorted(data['posts'], key=lambda p: p['date'], reverse=True)
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return url
 

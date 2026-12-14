@@ -31,7 +31,7 @@
       "تزيد على 17 عامًا",
       "تزيد على 18 عامًا"
     ],
-    "reviewed_on": "2026-09-13",
+    "reviewed_on": "2026-12-14",
     "basis": {
       "en": "18+ years is my reported cumulative experience in the CV record. The dated career record begins with a university systems role in 2006–2008; this headline is not an automated count of uninterrupted service.",
       "ar": "أكثر من 18 عامًا هي خبرتي التراكمية بحسب سجل سيرتي الذاتية. يبدأ التسلسل المهني الموثق فيها بدور في أنظمة الجامعة خلال 2006–2008؛ ولا يُحسب هذا العنوان آليًا بوصفه مدة خدمة متصلة."
@@ -64,80 +64,151 @@
     }
   },
   "evidence": {
-    "heading": {
-      "en": "How to read the figures",
-      "ar": "كيف تُقرأ الأرقام"
-    },
-    "owner_reported": {
-      "en": "Source: my CV record; these figures are self-reported, without an independent verification report linked here.",
-      "ar": "المصدر: سجل سيرتي الذاتية؛ هذه أرقام أوردها صاحب السيرة، ولا يرفق الموقع بها تقرير تحقق مستقلًا."
-    },
     "source_label": {
-      "en": "Scope & source",
-      "ar": "النطاق والمصدر"
+      "en": "View role",
+      "ar": "تفاصيل الدور"
     },
-    "projects_label": {
-      "en": "Project record & stage",
-      "ar": "سجل المشاريع ومراحلها"
+    "note": {
+      "en": "Figures are rounded. Supporting details are available on request.",
+      "ar": "الأرقام تقريبية، والتفاصيل متاحة عند الطلب."
     },
     "metrics": [
       {
         "id": "experience",
         "scope": {
-          "en": "Experience across academia, government, healthcare and advisory work",
-          "ar": "خبرة في الأوساط الأكاديمية والحكومية والرعاية الصحية والاستشارات"
+          "en": "Across government, healthcare and higher education",
+          "ar": "في الحكومة والصحة والتعليم العالي"
         },
         "source_page": "executive-cv.html",
         "source_anchor": "experience-basis"
       },
       {
         "id": "educators",
+        "scope": {
+          "en": "Educators in 49 education districts · Ministry of Education, 2021–2024",
+          "ar": "معلم ومعلمة في 49 إدارة تعليمية · وزارة التعليم، 2021–2024"
+        },
+        "source_page": "executive-cv.html",
+        "source_anchor": "educator-scope",
         "headline": {
           "en": "540,000+",
-          "ar": "540,000+"
-        },
-        "scope": {
-          "en": "Educators within the reported scope of national programs",
-          "ar": "معلم ومعلمة ضمن النطاق المبلّغ عنه للبرامج الوطنية"
-        },
-        "note": {
-          "en": "540,000+ educators: reported coverage of national human-capital and workforce-planning programs across 49 education districts during my 2021–2024 Ministry of Education role. It describes program scope, not a measured individual outcome for every educator.",
-          "ar": "أكثر من 540,000 معلم ومعلمة: نطاق التغطية المبلّغ عنه لبرامج رأس المال البشري وتخطيط القوى العاملة في 49 إدارة تعليمية خلال دوري بوزارة التعليم بين 2021 و2024. يصف الرقم نطاق البرامج، ولا يقيس أثرًا فرديًا تحقق لكل معلم ومعلمة."
-        },
-        "source_page": "executive-cv.html",
-        "source_anchor": "educator-scope"
+          "ar": "أكثر من 540 ألف"
+        }
       },
       {
-        "id": "platform_users",
-        "headline": {
-          "en": "1,000,000+",
-          "ar": "1,000,000+"
-        },
+        "id": "hospital",
         "scope": {
-          "en": "Users reached by institutional platforms, as reported in my CV",
-          "ar": "مستخدم وصلت إليهم المنصات المؤسسية بحسب سيرتي الذاتية"
-        },
-        "note": {
-          "en": "1,000,000+ users: platform reach reported in my CV. The available record does not specify the measurement period, counting method or treatment of duplicate users. This figure should not be read as a current active-user count or attributed entirely to one product.",
-          "ar": "أكثر من 1,000,000 مستخدم: وصول للمنصات ورد في سيرتي الذاتية. لا يحدد السجل المتاح فترة القياس أو طريقة العد أو معالجة تكرار المستخدمين. لذلك لا يُقرأ الرقم بوصفه عدد المستخدمين النشطين حاليًا، ولا يُنسب كاملًا إلى منتج واحد."
+          "en": "IT staff · King Abdulaziz University Hospital, 2016–2018",
+          "ar": "موظفًا في إدارة تقنية المعلومات · مستشفى جامعة الملك عبدالعزيز، 2016–2018"
         },
         "source_page": "executive-cv.html",
-        "source_anchor": "platform-reach"
+        "source_anchor": "hospital-it",
+        "headline": {
+          "en": "70",
+          "ar": "70"
+        }
       },
       {
-        "id": "translation",
-        "headline": {
-          "en": "Research Translation",
-          "ar": "تحويل البحث إلى تطبيق"
-        },
+        "id": "portfolio",
         "scope": {
-          "en": "Research, prototypes and institutional systems, with each project’s stage stated separately",
-          "ar": "أبحاث ونماذج أولية وأنظمة مؤسسية، مع توضيح مرحلة كل مشروع على حدة"
+          "en": "Program portfolios · Ministry of Education, 2021–2024",
+          "ar": "قيمة محافظ البرامج · وزارة التعليم، 2021–2024"
         },
-        "source_page": "ventures.html",
-        "source_anchor": ""
+        "source_page": "executive-cv.html",
+        "source_anchor": "portfolio-scope",
+        "headline": {
+          "en": "SAR 190M",
+          "ar": "190 مليون ريال"
+        }
       }
     ]
   },
-  "opportunities_email": "adeeb.noor@gmail.com"
+  "opportunities_email": "adeeb.noor@gmail.com",
+  "executive": {
+    "title": {
+      "en": "Adeeb Noor | AI & Digital Transformation Executive · Professor of Data Science & AI",
+      "ar": "أديب نور | قيادي تنفيذي في الذكاء الاصطناعي والتحول الرقمي وأستاذ علوم البيانات والذكاء الاصطناعي"
+    },
+    "description": {
+      "en": "AI and digital transformation executive and professor with 18+ years in Saudi education, healthcare and research. Led workforce programs covering 540,000+ educators.",
+      "ar": "أديب نور، قيادي تنفيذي وأستاذ علوم البيانات والذكاء الاصطناعي بخبرة تتجاوز 18 عامًا في التعليم والصحة والبحث والابتكار. قاد برامج وطنية شملت أكثر من 540 ألف معلم ومعلمة."
+    },
+    "eyebrow": {
+      "en": "AI · Digital transformation · Institutional leadership",
+      "ar": "الذكاء الاصطناعي · التحول الرقمي · القيادة المؤسسية"
+    },
+    "role": {
+      "en": "AI & Digital Transformation Executive",
+      "ar": "قيادي تنفيذي في الذكاء الاصطناعي والتحول الرقمي"
+    },
+    "faculty": {
+      "en": "Professor of Data Science & AI",
+      "ar": "أستاذ علوم البيانات والذكاء الاصطناعي"
+    },
+    "lead": {
+      "en": "Senior executive and Professor of Data Science & AI",
+      "ar": "قيادي تنفيذي وأستاذ علوم البيانات والذكاء الاصطناعي"
+    },
+    "intro": {
+      "en": "In 18+ years in Saudi Arabia, I’ve led national workforce planning in education, directed hospital IT and advised King Abdulaziz University on research and innovation strategy.",
+      "ar": "على مدى أكثر من 18 عامًا، قدت تخطيط القوى العاملة في التعليم على مستوى المملكة، وأدرت التحول الرقمي في المستشفى الجامعي. واليوم أقدّم المشورة لجامعة الملك عبدالعزيز في استراتيجية البحث والابتكار."
+    },
+    "pdf": {
+      "en": "/assets/Adeeb-Noor-Executive-CV.pdf",
+      "ar": "/assets/Adeeb-Noor-Executive-CV-AR.pdf"
+    },
+    "card": {
+      "en": "/assets/adeeb-executive-en.jpg",
+      "ar": "/assets/adeeb-executive-ar.jpg"
+    },
+    "scholar": "https://scholar.google.com/citations?user=XUQD1WAAAAAJ&hl=en",
+    "linkedin": "https://www.linkedin.com/in/adeeb-noor",
+    "stats": [
+      {
+        "value": {
+          "en": "540,000+",
+          "ar": "أكثر من 540 ألف"
+        },
+        "caption": {
+          "en": "Educators across 49 education districts",
+          "ar": "معلم ومعلمة في 49 إدارة تعليمية"
+        },
+        "source": {
+          "en": "Ministry of Education · 2021–2024",
+          "ar": "وزارة التعليم · 2021–2024"
+        },
+        "target": "educator-scope"
+      },
+      {
+        "value": {
+          "en": "70 IT staff",
+          "ar": "70 موظفًا"
+        },
+        "caption": {
+          "en": "SAR 18.8M annual operating budget",
+          "ar": "ميزانية تشغيلية سنوية قدرها 18.8 مليون ريال"
+        },
+        "source": {
+          "en": "KAU Hospital · 2016–2018",
+          "ar": "مستشفى جامعة الملك عبدالعزيز · 2016–2018"
+        },
+        "target": "hospital-it"
+      },
+      {
+        "value": {
+          "en": "SAR 190M",
+          "ar": "190 مليون ريال"
+        },
+        "caption": {
+          "en": "Approximate value of program portfolios overseen",
+          "ar": "القيمة التقريبية لمحافظ البرامج التي أشرفت عليها"
+        },
+        "source": {
+          "en": "Ministry of Education · 2021–2024",
+          "ar": "وزارة التعليم · 2021–2024"
+        },
+        "target": "portfolio-scope"
+      }
+    ]
+  }
 }

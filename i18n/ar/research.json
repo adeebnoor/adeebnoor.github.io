@@ -772,7 +772,10 @@
       "Explore teaching →": "استكشف التدريس ←",
       "Looking for a specific paper, dataset or research thread?": "هل تبحث عن ورقة أو مجموعة بيانات أو مسار بحثي محدد؟",
       "Use Scholar for the full record, or contact me directly if you are exploring collaboration around a particular question.": "استخدم الباحث العلمي للاطّلاع على السجل الكامل، أو تواصل معي مباشرةً إذا كنت تستكشف تعاونًا حول سؤال بعينه.",
-      "Research inquiry →": "استفسار بحثي ←"
+      "Research inquiry →": "استفسار بحثي ←",
+      "Publications and open research": "المنشورات والأبحاث المفتوحة",
+      "Search by title, journal, year or DOI. Open a title to read the publisher’s record, or visit Google Scholar for citations and recent additions.": "ابحث بعنوان العمل أو اسم المجلة أو السنة أو معرّف DOI. اضغط على العنوان لفتح سجل الناشر، أو انتقل إلى الباحث العلمي من Google لمتابعة الاستشهادات والإضافات الحديثة.",
+      "Search publications ↓": "ابحث في المنشورات ↓"
     },
     "attrs": {
       "Adeeb Noor — publications, research profiles and scholarly pathways across decision intelligence, digital health, software systems and education.": "أديب نور — المنشورات والملفات البحثية والمسارات العلمية في ذكاء القرار، والصحة الرقمية، والأنظمة البرمجية، والتعليم.",
@@ -835,7 +838,10 @@
       "Venture portfolio →": "محفظة المشاريع ←",
       "Institutional email is the preferred starting point for formal inquiries.": "البريد المؤسسي هو نقطة البدء المفضلة للاستفسارات الرسمية.",
       "Open inquiry form": "افتح نموذج التواصل",
-      "Email instead": "البريد بديلًا"
+      "Email instead": "البريد بديلًا",
+      "Executive, board and research inquiries": "التواصل بشأن المناصب القيادية والعضويات والبحث العلمي",
+      "For executive search and board appointments, please email me directly.": "للتواصل بشأن الترشيحات التنفيذية وعضوية مجالس الإدارة، يُرجى مراسلتي مباشرة على بريدي الشخصي.",
+      "adeeb.noor@gmail.com": "adeeb.noor@gmail.com"
     },
     "attrs": {
       "Contact Adeeb Noor for research collaboration, advisory work and venture partnerships.": "تواصل مع أديب نور للتعاون البحثي، والاستشارات، وشراكات المشاريع.",

@@ -1,0 +1,865 @@
+{
+  "source": "https://openalex.org/A5052495689",
+  "date": "2026-11-21",
+  "works": [
+    {
+      "id": "W7226028392",
+      "title": "ridi-check: item-level release audit for retrieval-augmented AI assistants",
+      "doi": "10.5281/zenodo.24193754",
+      "year": 2026,
+      "date": "2026-11-13",
+      "type": "software",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7225882372",
+      "title": "RIDI-CONFIRM commercial-model addendum v1.3: transfer of the held-out certification-gap test to three commercial models (preregistration)",
+      "doi": "10.17605/osf.io/anbjd",
+      "year": 2026,
+      "date": "2026-11-12",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7225697440",
+      "title": "RIDI-DDInter commercial closed-model replication: prospectively frozen prompts and downstream warning severity",
+      "doi": "10.17605/osf.io/t9wvh",
+      "year": 2026,
+      "date": "2026-11-10",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7225622959",
+      "title": "RIDI-DDI: Prospective test of drug-interaction warning downgrades under retrieval-proxy equivalence",
+      "doi": "10.17605/osf.io/epk7v",
+      "year": 2026,
+      "date": "2026-11-09",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7225130082",
+      "title": "RIDI-CONFIRM: Do identical retrieval relevance records certify stable answers? A prospective held-out test",
+      "doi": "10.17605/osf.io/794p5",
+      "year": 2026,
+      "date": "2026-11-02",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7224978409",
+      "title": "RIDI-MED-25 data: registered medical replication (MED25) outputs and results",
+      "doi": "",
+      "year": 2026,
+      "date": "2026-10-28",
+      "type": "dataset",
+      "journal": "OSF Preprints (OSF Preprints)"
+    },
+    {
+      "id": "W7224120479",
+      "title": "RIDI-MED-25 — Pre-outcome amendment v2.11",
+      "doi": "10.17605/osf.io/7erh4",
+      "year": 2026,
+      "date": "2026-10-28",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7224114862",
+      "title": "RIDI-MED-25 — Pre-outcome amendment v2.10",
+      "doi": "10.17605/osf.io/jryq2",
+      "year": 2026,
+      "date": "2026-10-27",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7224124584",
+      "title": "RIDI-MED-25: Prospective medical QA regression audit",
+      "doi": "10.17605/osf.io/6ez5t",
+      "year": 2026,
+      "date": "2026-10-26",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7223470173",
+      "title": "RIDI-24: a preregistered test of whether a fragility-based audit finds more update regressions than the naive rule at equal review budget (12 open-weight update pairs, two domains)",
+      "doi": "10.17605/osf.io/7uzv5",
+      "year": 2026,
+      "date": "2026-10-24",
+      "type": "preprint",
+      "journal": "OSF Preprints (OSF Preprints)"
+    },
+    {
+      "id": "W7224045872",
+      "title": "RIDI-24 data and analysis outputs (released with registration 10.17605/OSF.IO/7UZV5)",
+      "doi": "",
+      "year": 2026,
+      "date": "2026-10-24",
+      "type": "dataset",
+      "journal": "OSF Preprints (OSF Preprints)"
+    },
+    {
+      "id": "W7223025124",
+      "title": "RIDI Supplementary Data 2: registered P8 model-update execution and missingness archive",
+      "doi": "10.5281/zenodo.23493381",
+      "year": 2026,
+      "date": "2026-10-20",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7223049205",
+      "title": "RIDI Supplementary Data 1: recovered P7 preregistered decision-margin archive",
+      "doi": "10.5281/zenodo.23493651",
+      "year": 2026,
+      "date": "2026-10-20",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7223041342",
+      "title": "RIDI Supplementary Data 3: frozen primary-panel passage-content audit and source data",
+      "doi": "10.5281/zenodo.23493686",
+      "year": 2026,
+      "date": "2026-10-20",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7222974461",
+      "title": "RIDI-REAL-UPDATES-v1.1: sealed real model-update experiments and registered analysis (Supplementary Data 6)",
+      "doi": "10.5281/zenodo.23483640",
+      "year": 2026,
+      "date": "2026-10-19",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7222822642",
+      "title": "RIDI-REAL-UPDATES-v1.1: Individual correctness change after model updates — QA-corrected prospective fresh start",
+      "doi": "10.17605/osf.io/e35tp",
+      "year": 2026,
+      "date": "2026-10-17",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7221762615",
+      "title": "RIDI-REAL-UPDATES-v1: Individual correctness changes across released model updates and prediction from frozen fragility",
+      "doi": "10.17605/osf.io/pkde5",
+      "year": 2026,
+      "date": "2026-10-14",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7221751834",
+      "title": "RIDI-REAL-UPDATES-v1: Prospective locked protocol for individual correctness changes across released AI model updates",
+      "doi": "10.17605/osf.io/ras42",
+      "year": 2026,
+      "date": "2026-10-14",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7221617870",
+      "title": "RIDI-PREDICT-v1: generation archive and post-run analysis recovery (Supplementary Data 4)",
+      "doi": "10.5281/zenodo.23334076",
+      "year": 2026,
+      "date": "2026-10-13",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7221589083",
+      "title": "RIDI Qwen3 scale curve: amendment A1 execution and analysis results (Supplementary Data 5)",
+      "doi": "10.5281/zenodo.23334220",
+      "year": 2026,
+      "date": "2026-10-13",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7221355301",
+      "title": "Is the blind spot of a fixed evaluation a property of the question? A preregistered transfer test on fresh questions with independent exchanges",
+      "doi": "10.17605/osf.io/xrzp5",
+      "year": 2026,
+      "date": "2026-10-10",
+      "type": "preprint",
+      "journal": "OSF Preprints (OSF Preprints)"
+    },
+    {
+      "id": "W7221175086",
+      "title": "Does scale close the gap between identical retrieval evaluations and the answers they produce? A preregistered scale curve within one model family",
+      "doi": "10.17605/osf.io/whjbs",
+      "year": 2026,
+      "date": "2026-10-09",
+      "type": "preprint",
+      "journal": "OSF Preprints (OSF Preprints)"
+    },
+    {
+      "id": "W7220438753",
+      "title": "An enzyme-resolved dataset linking drug interaction mechanisms to clinical severity grades",
+      "doi": "10.5281/zenodo.23169652",
+      "year": 2026,
+      "date": "2026-10-05",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7219749107",
+      "title": "P13 amended pre-output registration: Grade-preserving fragility and evidence-resampled answering under real AI system updates",
+      "doi": "10.17605/osf.io/pu3mb",
+      "year": 2026,
+      "date": "2026-10-04",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7219741551",
+      "title": "P13R: Correctness fragility and update-loss reduction on unattempted retained P5 queries",
+      "doi": "10.17605/osf.io/jwhuz",
+      "year": 2026,
+      "date": "2026-10-04",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7219592028",
+      "title": "P13 pre-output technical amendment: OSF API version 2.2; unchanged scientific design",
+      "doi": "10.17605/osf.io/2ecnm",
+      "year": 2026,
+      "date": "2026-10-04",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7225001464",
+      "title": "P8: Excess correctness changes across a fixed panel of model updates",
+      "doi": "10.17605/osf.io/qsc5b",
+      "year": 2026,
+      "date": "2026-09-30",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7214948560",
+      "title": "P7: Incumbent token uncertainty and correctness changes under input versus model changes",
+      "doi": "10.17605/osf.io/kdawx",
+      "year": 2026,
+      "date": "2026-09-30",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7214454660",
+      "title": "RIDI source data and reproducibility package for \"Equal evaluation scores do not certify equivalent AI behaviour\"",
+      "doi": "10.5281/zenodo.22974726",
+      "year": 2026,
+      "date": "2026-09-26",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7214278323",
+      "title": "From Answer Production to Defensible Engineering Judgment in AI-Containing Systems: The iSCARB Framework and a Nine-Chapter Software Engineering Implementation",
+      "doi": "10.5281/zenodo.22964247",
+      "year": 2026,
+      "date": "2026-09-25",
+      "type": "preprint",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7214104075",
+      "title": "Evaluation-equivalent retrieval and generation: execution floor, replacement variability, semantic audit, frontier-model transfer, natural prevalence in a prespecified retrieval roster, and a production score update (extensions to OSF txwdv)",
+      "doi": "10.17605/osf.io/ms4w8",
+      "year": 2026,
+      "date": "2026-09-23",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7213429059",
+      "title": "RIDI-CMS-HVBP-TABLE16B-v1 — CMS Hospital VBP Table 16B payment-factor linkage",
+      "doi": "10.17605/osf.io/9guc5",
+      "year": 2026,
+      "date": "2026-09-16",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7206165776",
+      "title": "Prospective Test of Audit Sufficiency and Allocation Identity in Retrieval-Augmented Generation",
+      "doi": "10.17605/osf.io/txwdv",
+      "year": 2026,
+      "date": "2026-09-02",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
+    {
+      "id": "W7204494151",
+      "title": "Context-aware AI assistance reduces diagnostic error in chest X-ray interpretation",
+      "doi": "10.1038/s41598-026-67997-7",
+      "year": 2026,
+      "date": "2026-08-28",
+      "type": "article",
+      "journal": "Scientific Reports",
+      "scholar": "YFjsv_pBGBYC"
+    },
+    {
+      "id": "W7204603600",
+      "title": "RIDI EPSS independent execution package v2",
+      "doi": "10.5281/zenodo.22144247",
+      "year": 2026,
+      "date": "2026-08-28",
+      "type": "software",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7204462923",
+      "title": "Turnover of top-k drug-target priorities across Open Targets Platform releases with a delayed clinical-development outcome",
+      "doi": "10.17605/osf.io/gq4uz",
+      "year": 2026,
+      "date": "2026-08-27",
+      "type": "preprint",
+      "journal": ""
+    },
+    {
+      "id": "W7204185967",
+      "title": "Prospective test of decision-set turnover at the next production release of the Exploit Prediction Scoring System (EPSS)",
+      "doi": "10.17605/osf.io/7cah9",
+      "year": 2026,
+      "date": "2026-08-25",
+      "type": "preprint",
+      "journal": ""
+    },
+    {
+      "id": "W7204187714",
+      "title": "Decision-set turnover across monthly RxNorm releases with a temporally locked external outcome (DDInter 2.0)",
+      "doi": "10.17605/osf.io/mfwcu",
+      "year": 2026,
+      "date": "2026-08-25",
+      "type": "preprint",
+      "journal": ""
+    },
+    {
+      "id": "W7220835027",
+      "title": "SiNFluD: A novel benchmark dataset for sindhi figurative language classification",
+      "doi": "10.1016/j.dib.2026.113294",
+      "year": 2026,
+      "date": "2026-08-01",
+      "type": "data-paper",
+      "journal": "Data in Brief",
+      "scholar": "GnPB-g6toBAC"
+    },
+    {
+      "id": "W7168162983",
+      "title": "SiNFLuD",
+      "doi": "10.17632/9jgx2cvpry",
+      "year": 2026,
+      "date": "2026-07-13",
+      "type": "dataset",
+      "journal": "Mendeley Data"
+    },
+    {
+      "id": "W7167816897",
+      "title": "RRNour/collab-cxr-adaptive-policy: Initial release accompanying manuscript",
+      "doi": "10.5281/zenodo.21280600",
+      "year": 2026,
+      "date": "2026-07-09",
+      "type": "software",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7163190408",
+      "title": "Ontology‐Enhanced Deep Learning for Mechanistic Prediction of Drug–Drug Interactions: A Clinically Interpretable Framework",
+      "doi": "10.1002/jcph.70220",
+      "year": 2026,
+      "date": "2026-06-01",
+      "type": "article",
+      "journal": "The Journal of Clinical Pharmacology",
+      "scholar": "hMod-77fHWUC"
+    },
+    {
+      "id": "W7150810367",
+      "title": "BioUNER: A Benchmark Dataset for Clinical Urdu Named Entity Recognition",
+      "doi": "10.48550/arxiv.2604.02904",
+      "year": 2026,
+      "date": "2026-04-03",
+      "type": "preprint",
+      "journal": "arXiv (Cornell University)",
+      "scholar": "M3NEmzRMIkIC"
+    },
+    {
+      "id": "W7205000109",
+      "title": "Synergistic Effect of Alkali and Alkaline Earth Metal Co‐Doping (Li and Be) in Enhancing Hydrogen Storage Performance of h‐BN Nanosheet: A DFT Approach",
+      "doi": "10.1155/er/4759362",
+      "year": 2026,
+      "date": "2026-01-01",
+      "type": "article",
+      "journal": "International Journal of Energy Research",
+      "scholar": "BqipwSGYUEgC"
+    },
+    {
+      "id": "W4415609274",
+      "title": "Correction: Optimizing electric vehicle energy consumption prediction through machine learning and ensemble approaches",
+      "doi": "10.1038/s41598-025-24611-6",
+      "year": 2025,
+      "date": "2025-10-28",
+      "type": "erratum",
+      "journal": "Scientific Reports"
+    },
+    {
+      "id": "W4413054416",
+      "title": "Optimizing electric vehicle energy consumption prediction through machine learning and ensemble approaches",
+      "doi": "10.1038/s41598-025-14129-2",
+      "year": 2025,
+      "date": "2025-08-08",
+      "type": "article",
+      "journal": "Scientific Reports",
+      "scholar": "TFP_iSt0sucC"
+    },
+    {
+      "id": "W4408500669",
+      "title": "AI-based testing of urine containing penta hybrid nanoparticles within a charged bioactive rotational channel under strong magnetic fields: Implications for bioengineering",
+      "doi": "10.1016/j.icheatmasstransfer.2025.108852",
+      "year": 2025,
+      "date": "2025-03-17",
+      "type": "article",
+      "journal": "International Communications in Heat and Mass Transfer",
+      "scholar": "bEWYMUwI8FkC"
+    },
+    {
+      "id": "W4408475635",
+      "title": "Advanced data association technique using integrated track splitting filter for multi-target tracking in clutter and occlusion",
+      "doi": "10.1016/j.eswa.2025.127193",
+      "year": 2025,
+      "date": "2025-03-15",
+      "type": "article",
+      "journal": "Expert Systems with Applications",
+      "scholar": "e5wmG9Sq2KIC"
+    },
+    {
+      "id": "W4406610497",
+      "title": "Handwriting-Based Detection of Schizophrenia and Bipolar Disorder Using Machine Learning",
+      "doi": "10.1109/jsen.2025.3529638",
+      "year": 2025,
+      "date": "2025-01-20",
+      "type": "article",
+      "journal": "IEEE Sensors Journal",
+      "scholar": "r0BpntZqJG4C"
+    },
+    {
+      "id": "W4403250371",
+      "title": "Author Correction: Parkinson’s disease detection based on features refinement through L1 regularized SVM and deep neural network",
+      "doi": "10.1038/s41598-024-74500-7",
+      "year": 2024,
+      "date": "2024-10-09",
+      "type": "erratum",
+      "journal": "Scientific Reports"
+    },
+    {
+      "id": "W4392852863",
+      "title": "SASAN: ground truth for the effective segmentation and classification of skin cancer using biopsy images",
+      "doi": "10.1515/dx-2024-0012",
+      "year": 2024,
+      "date": "2024-03-18",
+      "type": "article",
+      "journal": "Diagnosis",
+      "scholar": "hFOr9nPyWt4C"
+    },
+    {
+      "id": "W4391559563",
+      "title": "Corrigendum to “An integrated decision support system for heart failure prediction based on feature transformation using grid of stacked autoencoders”. [Measurement 205 (2022) 112166]",
+      "doi": "10.1016/j.measurement.2024.114267",
+      "year": 2024,
+      "date": "2024-02-06",
+      "type": "erratum",
+      "journal": "Measurement"
+    },
+    {
+      "id": "W4391481650",
+      "title": "CNN-GRU-FF: a double-layer feature fusion-based network intrusion detection system using convolutional neural network and gated recurrent units",
+      "doi": "10.1007/s40747-023-01313-y",
+      "year": 2024,
+      "date": "2024-02-02",
+      "type": "article",
+      "journal": "Complex & Intelligent Systems",
+      "scholar": "hC7cP41nSMkC"
+    },
+    {
+      "id": "W4390917993",
+      "title": "Parkinson’s disease detection based on features refinement through L1 regularized SVM and deep neural network",
+      "doi": "10.1038/s41598-024-51600-y",
+      "year": 2024,
+      "date": "2024-01-16",
+      "type": "article",
+      "journal": "Scientific Reports",
+      "scholar": "qUcmZB5y_30C"
+    },
+    {
+      "id": "W4390666174",
+      "title": "Breaking barriers: a statistical and machine learning-based hybrid system for predicting dementia",
+      "doi": "10.3389/fbioe.2023.1336255",
+      "year": 2024,
+      "date": "2024-01-08",
+      "type": "article",
+      "journal": "Frontiers in Bioengineering and Biotechnology",
+      "scholar": "IWHjjKOFINEC"
+    },
+    {
+      "id": "W4404787914",
+      "title": "Enhancing Sindhi Word Segmentation Using Subword Representation Learning and Position-Aware Self-Attention",
+      "doi": "10.1109/access.2024.3507382",
+      "year": 2024,
+      "date": "2024-01-01",
+      "type": "article",
+      "journal": "IEEE Access",
+      "scholar": "j3f4tGmQtD8C"
+    },
+    {
+      "id": "W4388138811",
+      "title": "Deep Learning-Based Noise Type Classification and Removal for Drone Image Restoration",
+      "doi": "10.1007/s13369-023-08376-6",
+      "year": 2023,
+      "date": "2023-11-01",
+      "type": "article",
+      "journal": "Arabian Journal for Science and Engineering",
+      "scholar": "ZeXyd9-uunAC"
+    },
+    {
+      "id": "W4386330463",
+      "title": "Performance of variable characteristics on MHD Jeffery nanofluid over spinning disk with Cattaneo‐Christov heat flux and microswimmers",
+      "doi": "10.1002/zamm.202200247",
+      "year": 2023,
+      "date": "2023-08-30",
+      "type": "article",
+      "journal": "ZAMM ‐ Journal of Applied Mathematics and Mechanics / Zeitschrift für Angewandte Mathematik und Mechanik",
+      "scholar": "L8Ckcad2t8MC"
+    },
+    {
+      "id": "W4385308133",
+      "title": "Analytical and Computational Analysis of Fractional Stochastic Models Using Iterated Itô Integrals",
+      "doi": "10.3390/fractalfract7080575",
+      "year": 2023,
+      "date": "2023-07-26",
+      "type": "article",
+      "journal": "Fractal and Fractional",
+      "scholar": "7PzlFSSx8tAC"
+    },
+    {
+      "id": "W4384525329",
+      "title": "Coupled Fixed Point and Hybrid Generalized Integral Transform Approach to Analyze Fractal Fractional Nonlinear Coupled Burgers Equation",
+      "doi": "10.3390/fractalfract7070551",
+      "year": 2023,
+      "date": "2023-07-16",
+      "type": "article",
+      "journal": "Fractal and Fractional",
+      "scholar": "dhFuZR0502QC"
+    },
+    {
+      "id": "W4362449297",
+      "title": "Lumps and interactions, fission and fusion phenomena in multi solitons of extended Shallow Water Wave Equation of (2+1)-dimensions",
+      "doi": "10.1016/j.chaos.2023.113410",
+      "year": 2023,
+      "date": "2023-04-01",
+      "type": "article",
+      "journal": "Chaos Solitons & Fractals",
+      "scholar": "mVmsd5A6BfQC"
+    },
+    {
+      "id": "W4319027370",
+      "title": "A Study of The Stochastic Burgers’ Equation Using The Dynamical Orthogonal Method",
+      "doi": "10.3390/axioms12020152",
+      "year": 2023,
+      "date": "2023-02-01",
+      "type": "article",
+      "journal": "Axioms",
+      "scholar": "aqlVkmm33-oC"
+    },
+    {
+      "id": "W4309711134",
+      "title": "Adoption of Blockchain Technology Facilitates a Competitive Edge for Logistic Service Providers",
+      "doi": "10.3390/su142315543",
+      "year": 2022,
+      "date": "2022-11-22",
+      "type": "article",
+      "journal": "Sustainability",
+      "scholar": "_kc_bZDykSQC"
+    },
+    {
+      "id": "W4308308208",
+      "title": "An integrated decision support system for heart failure prediction based on feature transformation using grid of stacked autoencoders",
+      "doi": "10.1016/j.measurement.2022.112166",
+      "year": 2022,
+      "date": "2022-11-05",
+      "type": "article",
+      "journal": "Measurement",
+      "scholar": "YOwf2qJgpHMC"
+    },
+    {
+      "id": "W4297903151",
+      "title": "A comprehensive review on landmine detection using deep learning techniques in 5G environment: open issues and challenges",
+      "doi": "10.1007/s00521-022-07819-9",
+      "year": 2022,
+      "date": "2022-09-20",
+      "type": "article",
+      "journal": "Neural Computing and Applications",
+      "scholar": "Zph67rFs4hoC"
+    },
+    {
+      "id": "W4292425860",
+      "title": "A Rule-Based Inference Framework to Explore and Explain the Biological Related Mechanisms of Potential Drug-Drug Interactions",
+      "doi": "10.1155/2022/9093262",
+      "year": 2022,
+      "date": "2022-08-17",
+      "type": "article",
+      "journal": "Computational and Mathematical Methods in Medicine",
+      "scholar": "KlAtU1dfN6UC"
+    },
+    {
+      "id": "W4283211301",
+      "title": "Integrating Mechanistic Information to Predict Drug-Drug Interactions and Associated Relevance for Decision Support",
+      "doi": "10.1109/iemtronics55184.2022.9795783",
+      "year": 2022,
+      "date": "2022-06-01",
+      "type": "conference-paper",
+      "journal": "IEEE International IOT, Electronics and Mechatronics Conference (IEMTRONICS)",
+      "scholar": "kNdYIx-mwKoC"
+    },
+    {
+      "id": "W4214856970",
+      "title": "COVID-19 Identification System Using Transfer Learning Technique With Mobile-NetV2 and Chest X-Ray Images",
+      "doi": "10.3389/fpubh.2022.819156",
+      "year": 2022,
+      "date": "2022-03-03",
+      "type": "article",
+      "journal": "Frontiers in Public Health",
+      "scholar": "5nxA0vEk-isC"
+    },
+    {
+      "id": "W4205835805",
+      "title": "Improving bioinformatics software quality through incorporation of software engineering practices",
+      "doi": "10.7717/peerj-cs.839",
+      "year": 2022,
+      "date": "2022-01-05",
+      "type": "article",
+      "journal": "PeerJ Computer Science",
+      "scholar": "0EnyYjriUFMC"
+    },
+    {
+      "id": "W3198241409",
+      "title": "COVID-19 related treatment and outcomes among COVID-19 ICU patients: A retrospective cohort study",
+      "doi": "10.1016/j.jiph.2021.08.030",
+      "year": 2021,
+      "date": "2021-08-28",
+      "type": "article",
+      "journal": "Journal of Infection and Public Health",
+      "scholar": "UebtZRa9Y70C"
+    },
+    {
+      "id": "W3148084387",
+      "title": "A novel computational drug repurposing approach for Systemic Lupus Erythematosus (SLE) treatment using Semantic Web technologies",
+      "doi": "10.1016/j.sjbs.2021.03.068",
+      "year": 2021,
+      "date": "2021-04-02",
+      "type": "article",
+      "journal": "Saudi Journal of Biological Sciences",
+      "scholar": "roLk4NBRz8UC"
+    },
+    {
+      "id": "W3091351500",
+      "title": "A computational approach to predict multi-pathway drug-drug interactions: A case study of irinotecan, a colon cancer medication",
+      "doi": "10.1016/j.jsps.2020.09.017",
+      "year": 2020,
+      "date": "2020-09-29",
+      "type": "article",
+      "journal": "Saudi Pharmaceutical Journal",
+      "scholar": "_FxGoFyzp5QC"
+    },
+    {
+      "id": "W3042449232",
+      "title": "A Novel Approach to Ensemble Classifiers: FsBoost-Based Subspace Method",
+      "doi": "10.1155/2020/8571712",
+      "year": 2020,
+      "date": "2020-07-15",
+      "type": "article",
+      "journal": "Mathematical Problems in Engineering",
+      "scholar": "ufrVoPGSRksC"
+    },
+    {
+      "id": "W3025122083",
+      "title": "Analysis of the Stochastic Population Model with Random Parameters",
+      "doi": "10.3390/e22050562",
+      "year": 2020,
+      "date": "2020-05-18",
+      "type": "article",
+      "journal": "Entropy",
+      "scholar": "WF5omc3nYNoC"
+    },
+    {
+      "id": "W3015266304",
+      "title": "D4: Deep Drug-drug interaction Discovery and Demystification",
+      "doi": "10.1101/2020.04.08.032011",
+      "year": 2020,
+      "date": "2020-04-09",
+      "type": "preprint",
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)"
+    },
+    {
+      "id": "W2991479679",
+      "title": "Ontology-based prediction of cancer driver genes",
+      "doi": "10.1038/s41598-019-53454-1",
+      "year": 2019,
+      "date": "2019-11-22",
+      "type": "article",
+      "journal": "Scientific Reports",
+      "scholar": "d1gkVwhDpl0C"
+    },
+    {
+      "id": "W2990252557",
+      "title": "A Feature-Driven Decision Support System for Heart Failure Prediction Based on χ2 Statistical Model and Gaussian Naive Bayes",
+      "doi": "10.1155/2019/6314328",
+      "year": 2019,
+      "date": "2019-11-20",
+      "type": "article",
+      "journal": "Computational and Mathematical Methods in Medicine",
+      "scholar": "Tyk-4Ss8FVUC"
+    },
+    {
+      "id": "W2981730156",
+      "title": "Agent-enabled task offloading in UAV-aided mobile edge computing",
+      "doi": "10.1016/j.comcom.2019.10.021",
+      "year": 2019,
+      "date": "2019-10-25",
+      "type": "article",
+      "journal": "Computer Communications",
+      "scholar": "IjCSPb-OGe4C"
+    },
+    {
+      "id": "W2952670734",
+      "title": "Analysis of the stochastic point reactor using Wiener-Hermite expansion",
+      "doi": "10.1016/j.anucene.2019.06.022",
+      "year": 2019,
+      "date": "2019-06-17",
+      "type": "article",
+      "journal": "Annals of Nuclear Energy",
+      "scholar": "qjMakFHDy7sC"
+    },
+    {
+      "id": "W2943511409",
+      "title": "An Optimized Stacked Support Vector Machines Based Expert System for the Effective Prediction of Heart Failure",
+      "doi": "10.1109/access.2019.2909969",
+      "year": 2019,
+      "date": "2019-01-01",
+      "type": "article",
+      "journal": "IEEE Access",
+      "scholar": "2osOgNQ5qMEC"
+    },
+    {
+      "id": "W2982980439",
+      "title": "An Intelligent Learning System Based on Random Search Algorithm and Optimized Random Forest Model for Improved Heart Disease Detection",
+      "doi": "10.1109/access.2019.2952107",
+      "year": 2019,
+      "date": "2019-01-01",
+      "type": "article",
+      "journal": "IEEE Access",
+      "scholar": "ULOm3_A8WrAC"
+    },
+    {
+      "id": "W2982344807",
+      "title": "Discovering Gaps in Saudi Education for Digital Health Transformation",
+      "doi": "10.14569/ijacsa.2019.0101015",
+      "year": 2019,
+      "date": "2019-01-01",
+      "type": "article",
+      "journal": "International Journal of Advanced Computer Science and Applications",
+      "scholar": "W7OEmFMy1HYC"
+    },
+    {
+      "id": "W2790707778",
+      "title": "P300 Predicting long-term outcome of ulcerative colitis using a validated histologic index of severity",
+      "doi": "10.1093/ecco-jcc/jjx180.427",
+      "year": 2018,
+      "date": "2018-01-16",
+      "type": "conference-abstract",
+      "journal": "Journal of Crohn s and Colitis"
+    },
+    {
+      "id": "W2765533978",
+      "title": "Quality of Life Among Patients with Diabetes Mellitus at King Abdulaziz University Hospital in Saudi Arabia",
+      "doi": "10.1016/j.jval.2017.08.480",
+      "year": 2017,
+      "date": "2017-10-01",
+      "type": "article",
+      "journal": "Value in Health"
+    },
+    {
+      "id": "W2562549758",
+      "title": "Drug-drug interaction discovery and demystification using Semantic Web technologies",
+      "doi": "10.1093/jamia/ocw128",
+      "year": 2016,
+      "date": "2016-12-23",
+      "type": "article",
+      "journal": "Journal of the American Medical Informatics Association",
+      "scholar": "u-x6o8ySG0sC"
+    },
+    {
+      "id": "W2624941336",
+      "title": "The D3 Pharmacovigilance System: Characterization of Drug-Drug Interactions by Statistical Inference Based on Big Data Mining and Semantic Web Technologies",
+      "doi": "",
+      "year": 2015,
+      "date": "2015-01-01",
+      "type": "dissertation",
+      "journal": "CU Scholar (University of Colorado Boulder)",
+      "scholar": "u5HHmVD_uO8C"
+    },
+    {
+      "id": "SJV2RwH3_ST0C",
+      "title": "SiNFluD: Creating and Evaluating Figurative Language Dataset for Sindhi",
+      "doi": "",
+      "year": 2026,
+      "date": "2026-05-02",
+      "type": "preprint",
+      "journal": "arXiv",
+      "source_url": "https://arxiv.org/abs/2605.01323",
+      "scholar": "JV2RwH3_ST0C"
+    },
+    {
+      "id": "SeQOLeE2rZwMC",
+      "title": "Seeking standards of health informatics education in Saudi Arabia",
+      "doi": "",
+      "year": 2019,
+      "date": "2019",
+      "type": "article",
+      "journal": "International Journal of Innovative Technology and Exploring Engineering",
+      "source_url": "https://www.ijitee.org/wp-content/uploads/papers/v9i1/A9238119119.pdf",
+      "scholar": "eQOLeE2rZwMC"
+    },
+    {
+      "id": "SUeHWp8X0CEIC",
+      "title": "The Utilization of E-Health in the Kingdom of Saudi Arabia",
+      "doi": "",
+      "year": 2019,
+      "date": "2019-09",
+      "type": "article",
+      "journal": "International Research Journal of Engineering and Technology",
+      "source_url": "https://www.irjet.net/archives/V6/i9/IRJET-V6I9187.pdf",
+      "scholar": "UeHWp8X0CEIC"
+    },
+    {
+      "id": "SMXK_kJrjxJIC",
+      "title": "DETECTME: An IOT approach for Tracking Wheelchair Positioning in Indoor and Outdoor Environments for Enhancing Healthcare",
+      "doi": "",
+      "year": null,
+      "date": "",
+      "type": "scholar-record",
+      "journal": "Google Scholar",
+      "scholar": "MXK_kJrjxJIC"
+    }
+  ],
+  "scholar_checked": "2026-12-14"
+}

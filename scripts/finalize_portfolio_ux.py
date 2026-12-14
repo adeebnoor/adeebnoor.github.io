@@ -144,26 +144,12 @@ def normalize_contact(source, arabic=False):
         raise ValueError('Missing inquiry form')
     return source
 
-HOME = {
-    'en': {
-        'path':'index.html',
-        'description':'Prof. Adeeb Noor — Saudi professor and builder working across AI and decision intelligence, strategy and governance, workforce intelligence, digital health, research and institutional transformation.',
-        'image':ORIGIN+'/assets/adeeb-noor-card-en.jpg',
-        'locale':'en_US',
-        'twitter':'Prof. Adeeb Noor — AI, Decisions & Institutional Transformation',
-    },
-    'ar': {
-        'path':'ar/index.html',
-        'description':'الأستاذ الدكتور أديب نور — أستاذ وباحث ومطوّر أنظمة يعمل عبر الذكاء الاصطناعي وذكاء القرار، الاستراتيجية والحوكمة، ذكاء القوى العاملة، الصحة الرقمية، والبحث والتحول المؤسسي.',
-        'image':ORIGIN+'/assets/adeeb-noor-card-ar.jpg',
-        'locale':'ar_SA',
-        'twitter':'الأستاذ الدكتور أديب نور — الذكاء الاصطناعي والقرار والتحول المؤسسي',
-    }
-}
-RESEARCH_PROGRAM = json.loads((ROOT/'data/research-program.json').read_text())
+from executive import PROFILE
+HOME = {'en': {'path':'index.html', 'locale':'en_US'}, 'ar': {'path':'ar/index.html', 'locale':'ar_SA'}}
 for lang,cfg in HOME.items():
-    cfg['description'] = RESEARCH_PROGRAM[lang]['description']
-    cfg['twitter'] = RESEARCH_PROGRAM[lang]['homeTitle']
+    cfg['description'] = PROFILE['description'][lang]
+    cfg['twitter'] = PROFILE['title'][lang]
+    cfg['image'] = ORIGIN + PROFILE['card'][lang]
     p=ROOT/cfg['path']; source=p.read_text()
     source=normalize_home(source,lang=='ar')
     source=social_meta(source,description=cfg['description'],image=cfg['image'],locale=cfg['locale'],twitter_title=cfg['twitter'])
