@@ -175,6 +175,12 @@ def linkedin(lang):
 
 
 
+def link_icons(doc):
+    """Use vector arrows even on systems that lack a northeast-arrow glyph."""
+    icon = '<svg width="0.82em" height="0.82em" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" style="display:inline-block;vertical-align:baseline"><path d="M2 14 14 2M3 2h11v11"/></svg>'
+    return doc.replace('↗</a>',icon+'</a>').replace('↗</span>',icon+'</span>')
+
+
 def build_archive(lang):
     """Preserve the whole archive separately from the three editorial picks."""
     ar = lang == 'ar'
@@ -227,6 +233,7 @@ def refresh_catalogs():
                 raise ValueError(f'Check {marker} in {file}')
             files[file] = block.sub(lambda _: replacement, doc)
     for path, doc in files.items():
+        doc = link_icons(doc)
         if not path.exists() or doc != path.read_text(encoding='utf-8'):
             path.write_text(doc, encoding='utf-8')
             print('Updated', path.relative_to(ROOT))

@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from executive import ROOT, PROFILE, IDENTITY
 from localize_site import PAGES, public_path
 from build_thought_leadership import put_meta, put_title, profile_schema, ORIGIN, TODAY
-from profile_catalog import build_archive
+from profile_catalog import build_archive, link_icons
 from routes import REDIRECTS
 
 SKIP = {'404.html','collaborate.html','analytics/index.html','inquiries/index.html'}
@@ -152,8 +152,8 @@ def build():
             doc=merge(page,file.read_text(),lang,base)
             doc=identity(page,doc,lang)
             doc=re.sub(r'(<a\b[^>]*\bhref=")([^"]+)("[^>]*>)',relink,doc)
-            file.write_text(doc)
-        (base/'linkedin.html').write_text(build_archive(lang))
+            file.write_text(link_icons(doc))
+        (base/'linkedin.html').write_text(link_icons(build_archive(lang)))
         for name in REDIRECTS:
             (base/name).write_text(redirect(name,lang))
     path=ROOT/'sitemap.xml'

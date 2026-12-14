@@ -12,7 +12,8 @@ const focusIds=json('data/homepage-focus.json').projects;
 const homeProjects=focusIds.map(id=>projects.find(p=>p.id===id));
 const articles=json('data/ideas-content.json').articles;
 const dates=json('data/essay-dates.json');
-const paths=['/','/index.html','/ar/','/ar/index.html','/ventures.html','/ar/ventures.html','/contact.html','/ar/contact.html','/writing/','/ar/writing/','/ideas/','/ar/ideas/','/healthx/','/ar/healthx/'];
+const paths=['/','/index.html','/ar/','/ar/index.html','/ventures.html','/ar/ventures.html','/contact.html','/ar/contact.html','/writing/','/ar/writing/','/ideas/','/ar/ideas/','/healthx/','/ar/healthx/',
+ ...['linkedin.html','publications.html','impact.html','research.html','academic-cv.html','executive-cv.html'].flatMap(file=>['/'+file,'/ar/'+file])];
 const filename=path=>(path.endsWith('/')?path+'index.html':path).slice(1);
 const publicPath=(page,ar)=>(ar?'/ar/':'/')+page.replace(/index\.html$/,'');
 mkdirSync('live-critical',{recursive:true});
@@ -36,14 +37,19 @@ try{
   await context.addInitScript(()=>Object.defineProperty(navigator,'doNotTrack',{value:'1',configurable:true}));
   const page=await context.newPage();page.on('pageerror',error=>evidence.errors.push(error.message));
   for(const path of paths){
-   const response=await page.goto(origin+path+(mode==='fresh'?'?audit_check='+process.env.GITHUB_SHA:''),{waitUntil:'domcontentloaded',timeout:30000});
+   const url=origin+path+(mode==='fresh'?'?audit_check='+process.env.GITHUB_SHA:'');
+   // A browser discards the original response body when a client-side redirect fires.
+   // Check the original payload separately, then exercise the redirect in the page.
+   const original=path.endsWith('/writing/') ? await context.request.get(url) : null;
+   const response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:30000});
    if (path.endsWith('/writing/')) {
      const destination = path.replace('/writing/', '/ideas/');
      await page.waitForURL(url=>url.pathname===destination && url.hash==='#essays');
      await page.waitForLoadState('domcontentloaded');
    }
    await page.evaluate(()=>document.fonts.ready);
-   const html=await response.text();
+   const html=await (original||response).text();
+   if(original) assert.equal(original.status(),200,path+' redirect source');
    const ar=path.startsWith('/ar/'),lang=ar?'ar':'en';
    const view=await page.evaluate(()=>({
     nav:[...document.querySelectorAll('.site-links a:not(.site-language)')].map(a=>({label:a.textContent.trim(),path:new URL(a.href).pathname})),
@@ -62,6 +68,21 @@ try{
    assert.equal(view.overflow,false,path+' overflow');assert.equal(view.oldDatingPromise,false,path+' obsolete dating promise');
    if(['/','/index.html','/ar/','/ar/index.html'].includes(path)){
     assert.ok(view.gateway,path+' two entry paths');
+    assert.equal(await page.locator('.polish-quote').count(),4,path+' leadership references');
+    assert.equal(await page.locator('.t-post').count(),3,path+' curated posts');
+    assert.equal(await page.locator('#posts-archive').count(),0,path+' no archive on home');
+    assert.equal(await page.locator('.field-paper').count(),3,path+' research highlights');
+   }
+   if (path.endsWith('/linkedin.html') || path.endsWith('/publications.html')) {
+    const isWriting=path.endsWith('/linkedin.html');
+    const expected=isWriting?json('data/linkedin-posts.json').posts.length:json('data/public-works.json').works.length;
+    assert.equal(await page.locator('[data-catalog] [data-entry]').count(),expected,path+' complete records');
+    if(mode!=='no-js'){
+      const query=page.locator('[data-catalog] input[type=search]');
+      await query.fill(isWriting?'الأسبوع الأول':'10.1038/s41598-026-67997-7');
+      assert.ok(await page.locator('[data-catalog] [data-entry]:visible').count()>0,path+' search match');
+      await query.fill('');
+    }
    }
    if(['/','/index.html','/ar/','/ar/index.html','/ventures.html','/ar/ventures.html'].includes(path)){
     const expectedProjects=path.endsWith('/ventures.html')?projects:homeProjects;
@@ -108,6 +129,7 @@ try{
     assert.equal(await page.locator('#participate a.hx-text-link').getAttribute('href'),(ar?'/ar':'')+'/contact.html#inquiry-form',path+' contribution form');
    }
    if(path.endsWith('/contact.html')){
+    for(const option of ['executive_search','search_firm']) assert.equal(await page.locator('option[value="'+option+'"]').count(),1,path+' '+option);
     assert.equal(view.heroAction,'#inquiry-form',path+' primary action');
     assert.equal(view.forms.length,1);assert.equal(view.forms[0].kind,'inquiry');assert.ok(view.forms[0].visible);
     for(const field of ['name','email','audience','engagement','timeline','authority','problem','consent'])assert.ok(view.forms[0].fields.includes(field),path+' '+field);
