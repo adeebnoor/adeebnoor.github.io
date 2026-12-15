@@ -1,7 +1,52 @@
 {
   "source": "https://openalex.org/A5052495689",
-  "date": "2026-11-21",
+  "date": "2026-12-10",
   "works": [
+    {
+      "id": "W7250243263",
+      "title": "Data and code for: Update Performance Prediction for Retrieval-Augmented Generation: Forecasting Which Answers Will Flip Before a Retriever or Generator Update Is Deployed",
+      "doi": "10.5281/zenodo.25011964",
+      "year": 2026,
+      "date": "2026-12-10",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7250248720",
+      "title": "Data and code for: Reviewing Model Updates Without Reference Answers: Panel Disagreement Prioritizes Expert Review of Regressions in Biomedical Question Answering",
+      "doi": "10.5281/zenodo.25011968",
+      "year": 2026,
+      "date": "2026-12-10",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7250067132",
+      "title": "Data and code for: Score Replay Is Not Decision Replay: Batch Composition Reverses Near-Threshold Significance Conclusions in LLM-Judged Retrieval Evaluation",
+      "doi": "10.5281/zenodo.25011960",
+      "year": 2026,
+      "date": "2026-12-09",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7240241055",
+      "title": "Gate-level clearance envelopes for learned and human UAV racing pilots: code, derived data and released envelope",
+      "doi": "10.5281/zenodo.24598120",
+      "year": 2026,
+      "date": "2026-11-27",
+      "type": "software",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7240034552",
+      "title": "Gate-Level Empirical Clearance Envelopes for Learned, Classical and Human UAV Racing Pilots: A Reproducible Secondary Analysis of the Swift (Kaufmann et al., 2023) and TII Race Against the Machine Datasets",
+      "doi": "10.17605/osf.io/gsfdh",
+      "year": 2026,
+      "date": "2026-11-26",
+      "type": "study-registration",
+      "journal": "Open Science Framework"
+    },
     {
       "id": "W7226028392",
       "title": "ridi-check: item-level release audit for retrieval-augmented AI assistants",
