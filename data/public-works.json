@@ -1,6 +1,6 @@
 {
   "source": "https://openalex.org/A5052495689",
-  "date": "2026-12-10",
+  "date": "2026-12-18",
   "works": [
     {
       "id": "W7250243263",
@@ -447,6 +447,15 @@
       "type": "article",
       "journal": "International Journal of Energy Research",
       "scholar": "BqipwSGYUEgC"
+    },
+    {
+      "id": "W7252691182",
+      "title": "Reliable Solar Energy Forecasting Based on Solar Plant Raw Dataset in Tropical Regions Using Stacked Meta-Learners and Hybrid Architectures",
+      "doi": "10.1109/tce.2026.3764668",
+      "year": 2026,
+      "date": "2026",
+      "type": "article",
+      "journal": "IEEE Transactions on Consumer Electronics"
     },
     {
       "id": "W4415609274",
@@ -908,3 +917,4 @@
   ],
   "scholar_checked": "2026-12-14"
 }
+
