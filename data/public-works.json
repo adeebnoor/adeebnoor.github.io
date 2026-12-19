@@ -1,7 +1,16 @@
 {
   "source": "https://openalex.org/A5052495689",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "works": [
+    {
+      "id": "W7252936311",
+      "title": "STET: controlling turnover in embedding-based suggestions across bio-ontology releases — software and evaluation data",
+      "doi": "10.5281/zenodo.25383689",
+      "year": 2026,
+      "date": "2026-12-18",
+      "type": "software",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
     {
       "id": "W7250243263",
       "title": "Data and code for: Update Performance Prediction for Retrieval-Augmented Generation: Forecasting Which Answers Will Flip Before a Retriever or Generator Update Is Deployed",
@@ -917,4 +926,5 @@
   ],
   "scholar_checked": "2026-12-14"
 }
+
 
