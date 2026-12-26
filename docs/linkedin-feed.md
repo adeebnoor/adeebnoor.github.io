@@ -24,3 +24,11 @@ The website renders the public excerpts and original links from `data/linkedin-p
 `.github/workflows/linkedin-post.yml` runs only for issues opened by the repository owner with the `linkedin-post` label. `scripts/add_linkedin_post.py` validates each URL, including a country host such as `ae.linkedin.com`, reads the text and publish date from the public post page, and adds the post only when that page names `linkedin.com/in/adeeb-noor` as the author. A post already shown (same link or same text) is updated, not duplicated. The workflow rebuilds and validates the site, pushes to `main`, comments a line per link on the issue and closes it; on failure it explains why and the issue can be reopened to retry. The homepage "From LinkedIn" section (EN/AR) shows the three newest posts and is hidden while the list is empty. A post's direction (RTL/LTR) follows the majority script of its text.
 
 The cards are plain text with a link; no LinkedIn script or iframe loads on the site, and post links carry `data-analytics-ignore`, so no collector change is needed. To remove a post, delete it from `data/linkedin-posts.json` and run `python scripts/build_site.py`.
+
+## Automatic updates
+
+`sync-publications.yml` runs every morning. It adds newly indexed works from OpenAlex to the catalog,
+the homepage (three newest journal articles), the latest research section and the RSS feed, then publishes.
+It only adds records whose authorship is confirmed; the run summary lists anything left out.
+The homepage shows the three newest posts in `data/linkedin-posts.json`. LinkedIn has no API that lets a
+personal site read its owner's posts or recommendations, so those enter through the two issue forms.
