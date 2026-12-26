@@ -64,8 +64,8 @@ def proof(lang):
     return '<section class="audit-section" id="institutional-context"><div class="audit-kicker">'+text('Institutional experience','خبرة مؤسسية',lang)+'</div><h2>'+text('Working across advisory and delivery teams.','العمل عبر فرق الاستشارة والتنفيذ.',lang)+'</h2><div class="audit-tags" aria-label="'+text('Organizations named in the professional record','جهات واردة في السجل المهني',lang)+'">'+''.join('<span dir="ltr">'+e(name)+'</span>' for name in DATA['partners'])+'</div><p class="audit-note">'+text('My CV records serving as the Ministry of Education’s institutional counterpart on commissioned work involving these firms. Their names describe that professional context—not personal clients, current partnerships or endorsements.','يسجّل ملفي المهني العمل ممثلًا مؤسسيًا لوزارة التعليم في أعمال مكلّفة شملت هذه الجهات. تُذكر أسماؤها لتوضيح السياق المهني، لا باعتبارها عملاء شخصيين أو شراكات حالية أو جهات مؤيّدة.',lang)+'</p><div class="audit-links">'+link('/engagements.html',text('Selected engagements →','نماذج من العمل ←',lang),lang)+link('/executive-cv.html',text('Executive record','السجل التنفيذي',lang),lang)+'</div></section>'
 
 
-def repositories(lang, page):
-    return '<section class="audit-section" id="open-source"><div class="audit-kicker">'+text('Open work','عمل مفتوح',lang)+'</div><h2>'+text('Explore the code and research resources.','استكشف الكود والموارد البحثية.',lang)+'</h2><div class="audit-grid">'+''.join('<article class="audit-card"><h3>'+link(item['url'],item['name'],lang)+'</h3><p>'+value(item['body'],lang)+'</p>'+ (link(item['statusUrl'],text('Publisher status notice →','إشعار الناشر ←',lang),lang) if item.get('statusUrl') else '')+'</article>' for item in DATA['repositories'] if (page == 'research.html' or (item['name'] == 'ANTI-DDI') == (page != 'about.html')))+'</div><p>'+link(DATA['github'],text('View my GitHub profile →','حسابي على GitHub ←',lang),lang)+'</p></section>'
+def repositories(lang):
+    return '<section class="audit-section" id="open-source"><div class="audit-kicker">'+text('Open work','عمل مفتوح',lang)+'</div><h2>'+text('Explore the code and research resources.','استكشف الكود والموارد البحثية.',lang)+'</h2><div class="audit-grid">'+''.join('<article class="audit-card"><h3>'+link(item['url'],item['name'],lang)+'</h3><p>'+value(item['body'],lang)+'</p>'+ (link(item['statusUrl'],text('Publisher status notice →','إشعار الناشر ←',lang),lang) if item.get('statusUrl') else '')+'</article>' for item in DATA['repositories'])+'</div><p>'+link(DATA['github'],text('View my GitHub profile →','حسابي على GitHub ←',lang),lang)+'</p></section>'
 
 
 def input_field(name, label, lang, type_='text', required=False, max_=160, autocomplete='off', full=False, min_=None):
@@ -225,11 +225,8 @@ def build():
                 source=add_to_main(source,'proof',proof(lang))
             if page in ('ventures.html','impact.html'):
                 source=add_to_main(source,'proof',proof(lang),True)
-            if page in ('about.html','research.html','academic-cv.html','publications.html'):
-                panel = repositories(lang, page)
-                if page in ('academic-cv.html','publications.html'):
-                    panel = panel.replace(text('Explore the code and research resources.','استكشف الكود والموارد البحثية.',lang),text('Publication status and corrections','حالة النشر والتصحيحات',lang))
-                source=add_to_main(source,'repositories',panel)
+            if page in ('about.html','research.html'):
+                source=add_to_main(source,'repositories',repositories(lang))
             if page=='publications.html':
                 source=add_to_main(source,'public-catalog',publications(lang),True)
             if page=='ideas/index.html': source=add_to_main(source,'updates',inquiry_form(lang,True))
