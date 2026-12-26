@@ -123,12 +123,12 @@
       "cta_cv": "Executive CV",
       "cta_second": "Selected engagements",
       "cta_second_link": "/engagements.html",
-      "roles_h2": "Areas of service",
-      "roles_intro": "Five areas in which I serve, each with a record that can be examined.",
+      "roles_h2": "Leadership experience by area",
+      "roles_intro": "Four areas, each linked to its record.",
       "roles": [
         {
           "title": "Institutional leadership",
-          "text": "Leading technology, data and strategy functions in government, a university hospital and a university research office.",
+          "text": "Senior technology, data and strategy roles in government, a university hospital and a university research office.",
           "fit": [
             "Chief Strategy Advisor, Office of the Vice President for Research and Innovation",
             "Senior Executive Advisor — Ministry of Education",
@@ -149,26 +149,15 @@
           "link_text": "Selected engagements →"
         },
         {
-          "title": "AI update accountability",
-          "text": "Review before sign-off: what changed when the system changed, against a repeat-execution baseline, and what the acceptance criterion must record.",
-          "fit": [
-            "Pre-specified acceptance criteria for AI updates (FDA change-control plans, EU AI Act Art. 43(4))",
-            "Paired case-level change against an execution baseline, not aggregate scores alone",
-            "An update report: the changes, the baseline, and the evidence the model actually read"
-          ],
-          "link": "https://adeebnoor.github.io/ridi/",
-          "link_text": "RIDI toolkit →"
-        },
-        {
           "title": "Boards & expert committees",
           "text": "Service on national and institutional expert bodies in education, research and healthcare.",
           "fit": [
-            "National Council of Experts — Educational Job Classifications (MoE)",
+            "Council of Experts on Educational Job Classifications, Ministry of Education",
             "KAU Research & Innovation Strategy Committees",
             "Healthcare Advisory Committee — KAU Hospital"
           ],
-          "link": "/impact.html",
-          "link_text": "Leadership record →"
+          "link": "/about.html",
+          "link_text": "About & governance →"
         },
         {
           "title": "Academic leadership",
@@ -267,12 +256,12 @@
       "cta_cv": "السيرة التنفيذية",
       "cta_second": "نماذج من العمل",
       "cta_second_link": "/ar/engagements.html",
-      "roles_h2": "مجالات الإسهام",
-      "roles_intro": "خمسة مجالات أخدم فيها، ولكل منها سجل يمكن الرجوع إليه.",
+      "roles_h2": "الخبرة القيادية بحسب المجال",
+      "roles_intro": "أربعة مجالات، ولكل منها سجل يمكن الرجوع إليه.",
       "roles": [
         {
           "title": "القيادة المؤسسية",
-          "text": "قيادة وظائف التقنية والبيانات والاستراتيجية في جهة حكومية ومستشفى جامعي ومكتب البحث والابتكار بالجامعة.",
+          "text": "أدوار عليا في التقنية والبيانات والاستراتيجية في جهة حكومية ومستشفى جامعي ومكتب البحث والابتكار بالجامعة.",
           "fit": [
             "كبير مستشاري الاستراتيجية لوكيل الجامعة للبحث والابتكار",
             "مستشار تنفيذي أول — وزارة التعليم",
@@ -293,26 +282,15 @@
           "link_text": "نماذج من العمل ←"
         },
         {
-          "title": "مساءلة تحديثات الذكاء الاصطناعي",
-          "text": "مراجعة قبل التوقيع: ماذا تغيّر عندما تغيّر النظام، مقارنةً بحد التشغيل المتكرر، وما الذي يجب أن يسجّله معيار القبول.",
-          "fit": [
-            "معايير قبول محددة مسبقًا لتحديثات الذكاء الاصطناعي (خطط التحكم في التغيير لدى FDA، والمادة 43(4) من قانون الذكاء الاصطناعي الأوروبي)",
-            "التغيّر المزدوج على مستوى الحالة مقابل حد التشغيل، لا الدرجة الإجمالية وحدها",
-            "تقرير التحديث: التغيّرات، وحد الأساس، والأدلة التي قرأها النموذج فعلًا"
-          ],
-          "link": "https://adeebnoor.github.io/ridi/",
-          "link_text": "أداة RIDI ←"
-        },
-        {
           "title": "المجالس ولجان الخبراء",
           "text": "العضوية في هيئات خبراء وطنية ومؤسسية في التعليم والبحث والرعاية الصحية.",
           "fit": [
-            "المجلس الوطني للخبراء — التصنيفات الوظيفية التعليمية (وزارة التعليم)",
+            "مجلس خبراء تصنيف الوظائف التعليمية — وزارة التعليم",
             "لجان استراتيجية البحث والابتكار — جامعة الملك عبدالعزيز",
             "اللجنة الاستشارية للرعاية الصحية — مستشفى جامعة الملك عبدالعزيز"
           ],
-          "link": "/ar/impact.html",
-          "link_text": "السجل القيادي ←"
+          "link": "/ar/about.html",
+          "link_text": "النبذة والحوكمة ←"
         },
         {
           "title": "القيادة الأكاديمية",

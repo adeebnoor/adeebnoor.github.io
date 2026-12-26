@@ -77,12 +77,12 @@ for lang in ('en', 'ar'):
         source = block(name).sub('', source)
     source = source.replace(full, '', 1)
     stats = required(r'<section class="stats".*?</section>', source)
-    # Lead with references, followed by publications, ideas and the project portfolio.
+    # Lead with roles held, then references, publications, ideas and the project portfolio.
     reference = required(r'<!-- polish:testimonials:start -->.*?<!-- polish:testimonials:end -->', source)
     source = block('polish:testimonials').sub('', source)
     source = re.sub(r'<section class="pubmetric-widget".*?</section>', '', source, flags=re.S)
     source = block('profile-research').sub('', source)
-    source = source.replace(stats, stats+reference+leadership+research_entry(lang)+gateway+projects, 1)
+    source = source.replace(stats, stats+leadership+reference+research_entry(lang)+gateway+projects, 1)
     home.write_text(stylesheet(source))
 
     target = ROOT/(prefix.lstrip('/')+'/' if prefix else '')/'ventures.html'
