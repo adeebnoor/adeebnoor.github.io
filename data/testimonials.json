@@ -1,6 +1,6 @@
 {
   "_note": "Excerpts from LinkedIn recommendations. Arabic translations accompany the original text.",
-  "source": "https://www.linkedin.com/in/adeeb-noor",
+  "source": "https://www.linkedin.com/in/adeeb-noor/details/recommendations/",
   "items": [
     {
       "name": "Hussam Al-Baz",
@@ -63,6 +63,35 @@
       }
     },
     {
+      "name": "Prof. Michel Dumontier",
+      "initials": "MD",
+      "title": {
+        "en": "Distinguished University Professor, Maastricht University",
+        "ar": "أستاذ جامعي متميز، جامعة ماستريخت"
+      },
+      "relation": {
+        "en": "November 2026",
+        "ar": "نوفمبر 2026"
+      },
+      "excerpt": {
+        "en": "… a valuable combination of research depth, practical understanding of healthcare institutions, and a collaborative spirit …",
+        "ar": "… مزيج قيّم من العمق البحثي والفهم العملي للمؤسسات الصحية وروح التعاون …"
+      }
+    }
+  ],
+  "research": {
+    "name": "Prof. Michel Dumontier",
+    "title": {
+      "en": "Distinguished University Professor, Maastricht University · November 2026",
+      "ar": "أستاذ جامعي متميز، جامعة ماستريخت · نوفمبر 2026"
+    },
+    "excerpt": {
+      "en": "… a valuable combination of research depth, practical understanding of healthcare institutions, and a collaborative spirit …",
+      "ar": "… مزيج قيّم من العمق البحثي والفهم العملي للمؤسسات الصحية وروح التعاون …"
+    }
+  },
+  "archive": [
+    {
       "name": "Stela Lupushor",
       "initials": "SL",
       "title": {
@@ -82,16 +111,5 @@
         "ar": "تتميّز قدرته على تحليل أثر الذكاء الاصطناعي وتحويله إلى رؤى يمكن تطبيقها في الأعمال."
       }
     }
-  ],
-  "research": {
-    "name": "Prof. Michel Dumontier",
-    "title": {
-      "en": "Distinguished University Professor, Maastricht University · November 2026",
-      "ar": "أستاذ جامعي متميز، جامعة ماستريخت · نوفمبر 2026"
-    },
-    "excerpt": {
-      "en": "… a valuable combination of research depth, practical understanding of healthcare institutions, and a collaborative spirit …",
-      "ar": "… مزيج قيّم من العمق البحثي والفهم العملي للمؤسسات الصحية وروح التعاون …"
-    }
-  }
+  ]
 }

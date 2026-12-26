@@ -39,13 +39,15 @@ def card(item,lang,compact=False):
     url=escape(item.get(f'url_{lang}',item['url']),quote=True)
     ongoing=item.get('record_type')=='work_in_progress'
     cta=('استكشف البحث ←' if ar else 'Explore research →') if ongoing else ('افتح المصدر ←' if ar else 'Open source →')
+    # New DOI links are not in the collector's fixed inventory, as in the catalog.
+    ignore=' data-analytics-ignore' if url.startswith('https://doi.org/') else ''
     if compact:
         return (f'<article class="latest-row"><div class="latest-row-date"><time>{date}</time><span>{kind}</span></div>'
                 f'<div class="latest-row-main"><h3>{title}</h3><p>{venue}</p></div>'
                 f'<a class="latest-row-link" href="{url}" aria-label="{cta} {title}">↗</a></article>')
     return (f'<article class="latest-card"><div class="latest-meta"><span>{kind}</span><time>{date}</time></div>'
             f'<h3>{title}</h3><p class="latest-venue">{venue}</p><p>{summary}</p>'
-            f'<a class="latest-source" href="{url}">{cta} <small>{source}</small></a></article>')
+            f'<a class="latest-source" href="{url}"{ignore}>{cta} <small>{source}</small></a></article>')
 
 def publications_section(lang):
     ar=lang=='ar'
