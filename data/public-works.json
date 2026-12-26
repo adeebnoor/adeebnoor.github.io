@@ -1,7 +1,25 @@
 {
   "source": "https://openalex.org/A5052495689",
-  "date": "2026-12-19",
+  "date": "2026-12-26",
   "works": [
+    {
+      "id": "W7254497651",
+      "title": "NullDDI: documented drug non-interactions from US drug labels (reference, representation examples and analysis code)",
+      "doi": "10.5281/zenodo.25629323",
+      "year": 2026,
+      "date": "2026-12-25",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7254623711",
+      "title": "Designing for Curriculum Currency: The CIMT Framework for Trend-Responsive Software Engineering Education",
+      "doi": "10.1145/3877615",
+      "year": 2026,
+      "date": "2026-12-24",
+      "type": "article",
+      "journal": "ACM Transactions on Computing Education"
+    },
     {
       "id": "W7252936311",
       "title": "STET: controlling turnover in embedding-based suggestions across bio-ontology releases — software and evaluation data",
