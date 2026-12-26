@@ -57,7 +57,6 @@ const DESTINATIONS = new Set([
   'https://github.com/adeebnoor/ridi',
   'https://adeebnoor.github.io/ridi/',
   'https://github.com/adeebnoor/Miyar',
-  'https://github.com/adeebnoor/BioBenchShift',
   'https://github.com/adeebnoor/ANTI-DDI',
   'https://github.com/adeebnoor/CPIT',
   'https://adeebnoor.github.io/CPIT/',
