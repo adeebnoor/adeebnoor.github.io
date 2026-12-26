@@ -156,9 +156,8 @@ def excerpt(text, limit=240):
 
 
 def linkedin(lang):
-    selected = LINKEDIN['featured']
-    by_url = {p['url']:p for p in LINKEDIN['posts']}
-    posts = [by_url[url] for url in selected if url in by_url][:3]
+    # Newest first; very short posts say little on their own.
+    posts = sorted((p for p in LINKEDIN['posts'] if len(p['text']) >= 80), key=lambda p: p['date'], reverse=True)[:3]
     if not posts:
         return ''
     ar = lang == 'ar'
@@ -172,7 +171,7 @@ def linkedin(lang):
                   f'<a href="{e(post["url"], quote=True)}" target="_blank" rel="noopener noreferrer" data-analytics-ignore>'
                   f'{"اقرأ على LinkedIn" if ar else "Read on LinkedIn"} <span aria-hidden="true">↗</span></a></article>')
     head = ('<div class="section-heading"><div><div class="label">' + ('من LinkedIn' if ar else 'From LinkedIn') + '</div><h2>'
-            + ('مختارات من كتاباتي' if ar else 'Selected writing on leadership and AI') + '</h2></div><a href="' + LINKEDIN['profile'] + '">'
+            + ('أحدث ما كتبت' if ar else 'My latest posts') + '</h2></div><a href="' + LINKEDIN['profile'] + '">'
             + ('تابعني على LinkedIn ←' if ar else 'Follow on LinkedIn →') + '</a></div>')
     return ('<!-- polish:linkedin:start --><section class="section t-linkedin" id="linkedin" aria-label="LinkedIn"><div class="wrap">'
             + head + '<div class="t-post-grid">' + cards + '</div>' + '</div></section><!-- polish:linkedin:end -->')
@@ -186,7 +185,7 @@ def link_icons(doc):
 
 
 def build_archive(lang):
-    """Preserve the whole archive separately from the three editorial picks."""
+    """Preserve the whole archive separately from the three newest posts."""
     ar = lang == 'ar'
     base = ROOT/('ar' if ar else '')
     home = (base/'index.html').read_text()
