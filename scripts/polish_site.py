@@ -51,22 +51,22 @@ def cta(lang, partnerships=False):
 
 TEXT = {
     'en': {'start': 'Start here', 'paths': 'Find the right way in.', 'who': 'Or start from who you are', 'res': 'Profiles and resources',
-           'q_label': 'Recommendations', 'q_title': 'What colleagues say.', 'q_note': 'Excerpts from LinkedIn recommendations.', 'q_more': 'LinkedIn profile →'},
+           'q_label': 'Recommendations', 'q_title': 'What colleagues say.', 'q_note': 'Excerpts from LinkedIn recommendations.', 'q_more': 'Read them on LinkedIn →'},
     'ar': {'start': 'ابدأ من هنا', 'paths': 'اختر مدخلك إلى عملي.', 'who': 'أو ابدأ بحسب صفتك', 'res': 'الملفات والمصادر',
-           'q_label': 'توصيات', 'q_title': 'ماذا يقول الزملاء؟', 'q_note': 'مقتطفات مترجمة من توصيات منشورة بالإنجليزية على LinkedIn.', 'q_more': 'الملف الشخصي على LinkedIn ←'},
+           'q_label': 'توصيات', 'q_title': 'ماذا يقول الزملاء؟', 'q_note': 'مقتطفات مترجمة من توصيات منشورة بالإنجليزية على LinkedIn.', 'q_more': 'اقرأ التوصيات على LinkedIn ←'},
 }
 
 
 def testimonials(lang):
     t = TEXT[lang]
     cards = ''.join(
-        f'<figure class="polish-quote"><blockquote><p>{escape(item.get("excerpt",item["quote"])[lang])}</p></blockquote>'
+        f'<figure class="polish-quote"><blockquote><p>{escape((item.get("excerpt") or item["quote"])[lang])}</p></blockquote>'
         f'<figcaption><span class="polish-avatar" aria-hidden="true">{escape(item["initials"])}</span><span><b>{escape(item["name"])}</b>'
         f'<small>{escape(item["title"][lang])}</small><small>{escape(item["relation"][lang])}</small></span></figcaption></figure>'
         for item in TESTIMONIALS['items'])
     return ('<!-- polish:testimonials:start --><section class="section polish-quotes" id="recommendations" aria-labelledby="recommendations-title"><div class="wrap">'
             f'<div class="section-heading"><div><div class="label">{t["q_label"]}</div><h2 id="recommendations-title">{t["q_title"]}</h2></div>'
-            f'<a href="{TESTIMONIALS["source"]}">{t["q_more"]}</a></div><div class="polish-quote-grid" role="region" tabindex="0" aria-label="{t["q_label"]}">{cards}</div>'
+            f'<a href="{TESTIMONIALS["source"]}" data-analytics-ignore>{t["q_more"]}</a></div><div class="polish-quote-grid" role="region" tabindex="0" aria-label="{t["q_label"]}">{cards}</div>'
             f'<p class="polish-quote-note">{t["q_note"]}</p></div></section><!-- polish:testimonials:end -->')
 
 

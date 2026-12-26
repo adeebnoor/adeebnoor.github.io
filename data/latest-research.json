@@ -1,6 +1,46 @@
 {
-  "updated": "2026-10-03",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "id": "cimt-toce-2026",
+      "date": "2026-12-24",
+      "kind": {
+        "en": "Journal article",
+        "ar": "مقالة علمية"
+      },
+      "title": "Designing for Curriculum Currency: The CIMT Framework for Trend-Responsive Software Engineering Education",
+      "venue": "ACM Transactions on Computing Education",
+      "url": "https://doi.org/10.1145/3877615",
+      "source": {
+        "en": "ACM · DOI 10.1145/3877615",
+        "ar": "ACM · DOI 10.1145/3877615"
+      },
+      "summary": {
+        "en": "Introduces CIMT (Concept, Implementation, Measurement, Trend), a four-phase framework for evaluating emerging industry practice in software engineering classes, and documents its use across nine lecture decks.",
+        "ar": "يقدّم إطار CIMT (المفهوم، والتطبيق، والقياس، والتوجه) من أربع مراحل لتقييم ممارسات الصناعة الناشئة داخل مقررات هندسة البرمجيات، ويوثّق تطبيقه في تسع محاضرات."
+      },
+      "featured": true
+    },
+    {
+      "id": "solar-forecasting-tce-2026",
+      "date": "2026-12",
+      "kind": {
+        "en": "Journal article",
+        "ar": "مقالة علمية"
+      },
+      "title": "Reliable Solar Energy Forecasting Based on Solar Plant Raw Dataset in Tropical Regions Using Stacked Meta-Learners and Hybrid Architectures",
+      "venue": "IEEE Transactions on Consumer Electronics",
+      "url": "https://doi.org/10.1109/tce.2026.3764668",
+      "source": {
+        "en": "IEEE · DOI 10.1109/TCE.2026.3764668",
+        "ar": "IEEE · DOI 10.1109/TCE.2026.3764668"
+      },
+      "summary": {
+        "en": "Co-authored study on forecasting solar energy from raw plant data in tropical regions, using stacked meta-learners and hybrid architectures.",
+        "ar": "دراسة مشتركة عن التنبؤ بالطاقة الشمسية من البيانات الخام لمحطة في المناطق المدارية، باستخدام نماذج مكدّسة وبنى هجينة."
+      },
+      "featured": false
+    },
     {
       "id": "ridi-reproducibility-2026",
       "date": "2026-09-26",

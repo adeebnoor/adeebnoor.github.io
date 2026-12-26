@@ -83,14 +83,18 @@ def more(lang):
     return '<button type="button" class="more-records" hidden>'+('عرض المزيد' if lang=='ar' else 'Show more')+'</button>'
 
 
+def latest_articles(count=3):
+    return [w for w in WORKS if w['type']=='article' and w['doi']][:count]
+
+
 def research_entry(lang):
     ar = lang=='ar'
     p = '/ar' if ar else ''
-    label = 'منشورات مختارة' if ar else 'Selected publications'
-    title = 'من الأبحاث إلى القرارات السريرية' if ar else 'Research behind clinical decisions'
+    label = 'المنشورات' if ar else 'Publications'
+    title = 'أحدث أبحاثي المنشورة' if ar else 'My latest published research'
     all_pubs = 'كل الأعمال العلمية' if ar else 'All research outputs'
-    selected = ['10.1038/s41598-026-67997-7', '10.1002/jcph.70220', '10.1093/jamia/ocw128']
-    cards = ''.join(record(next(w for w in WORKS if w['type']=='article' and w['doi'].lower().startswith(doi)), lang, True) for doi in selected)
+    # WORKS lists journal articles newest first, so this follows every catalog sync.
+    cards = ''.join(record(w, lang, True) for w in latest_articles())
     return ('<!-- profile-research:start --><section class="section field-research" id="research-metrics"><div class="wrap" id="latest-research">'
             f'<div class="section-heading"><div><div class="label">{label}</div><h2>{title}</h2></div>'
             f'<a href="{p}/publications.html#catalog" data-analytics-ignore>{all_pubs} ({len(WORKS)}) {"←" if ar else "→"}</a></div>'

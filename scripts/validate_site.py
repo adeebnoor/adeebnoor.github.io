@@ -96,6 +96,7 @@ for item in site.findall(ns+'url'):
         assert 'arnoor@kau.edu.sa' not in doc and 'mailto:adeeb.noor@gmail.com' in doc,path
 posts=json.loads((ROOT/'data/linkedin-posts.json').read_text())
 works=json.loads((ROOT/'data/public-works.json').read_text())
+newest=sorted((w for w in works['works'] if w['type']=='article' and w['doi']),key=lambda w:w['date'].replace('-','').ljust(8,'0'),reverse=True)[:3]
 for ar in (False,True):
     base = ROOT/('ar' if ar else '')
     for name,(page,anchor) in REDIRECTS.items():
@@ -105,11 +106,11 @@ for ar in (False,True):
         assert f'rel="canonical" href="https://adeebnoor.github.io{dest}"' in doc
         assert f'http-equiv="refresh" content="0;url={dest}'+('#'+anchor if anchor else '')+'"' in doc
     home=(base/'index.html').read_text()
-    assert home.count('class="polish-quote"')==4 and home.index('Hussam Al-Baz')<home.index('Stela Lupushor')
+    assert home.count('class="polish-quote"')==4 and home.index('Hussam Al-Baz')<home.index('Michel Dumontier')
     assert 'Michel Dumontier' in (base/'research.html').read_text()
     assert 'Hussam Al-Baz' in (base/'impact.html').read_text()
     assert 'id="posts-archive"' not in home and home.count('class="t-post"')==3
-    assert home.count('class="field-paper"')==3 and home.count('s41598-026-67997-7')==1
+    assert home.count('class="field-paper"')==3 and all(home.count(escape(w['doi']))==1 for w in newest)
     archive=(base/'linkedin.html').read_text()
     assert archive.count('data-entry=')==len(posts['posts']) and 'noindex,follow' in archive
     assert all(escape(p['url']) in archive for p in posts['posts'])
