@@ -149,6 +149,42 @@ def validate():
     # The KAU research-office advisory title and the HEALTHx founder line are canonical.
     kau_title = 'Chief Strategy Advisor, Office of the Vice President for Research and Innovation'
     kau_ar = 'كبير مستشاري الاستراتيجية لوكيل الجامعة للبحث والابتكار'
+    # The role is closed (Dec 2024–Dec 2026). Do not let an open date or
+    # present-tense wording return on the public pages or their sources.
+    kau_dates = {'en': 'Dec 2024–Dec 2026', 'ar': 'ديسمبر 2024–ديسمبر 2026'}
+    kau_present = (
+        'DEC 2024–PRESENT',
+        'ديسمبر ٢٠٢٤–الآن',
+        'Now advises the university',
+        'I now advise the university',
+        'At the university, I advise on',
+        'At King Abdulaziz University, I help researchers',
+        'Advise the Vice President',
+        'أقدّم المشورة لوكيل الجامعة',
+        'أقدّم اليوم المشورة',
+        'واليوم أقدّم المشورة',
+        'أقدّم في الجامعة المشورة',
+        'أساعد الباحثين',
+    )
+    for lang, prefix in (('en', ''), ('ar', 'ar/')):
+        for page in ('about.html', 'executive-cv.html', 'impact.html'):
+            source = (ROOT / (prefix + page)).read_text()
+            open_date = 'Dec 2024–Present' if lang == 'en' else 'ديسمبر 2024–حتى الآن'
+            if kau_dates[lang] not in source or open_date in source:
+                errors.append(f'{prefix}{page}: KAU advisory role must be dated {kau_dates[lang]}')
+    for name, phrase in (('index.html', 'DEC 2024–DEC 2026'), ('ar/index.html', 'ديسمبر ٢٠٢٤–ديسمبر ٢٠٢٦')):
+        if phrase not in (ROOT / name).read_text():
+            errors.append(f'{name}: KAU advisory role must be dated {phrase}')
+    kau_role = next(item for item in master['experience'] if item.get('key') == 'kau')
+    if kau_role['date'] != kau_dates['en'] or kau_role['ar']['date'] != kau_dates['ar']:
+        errors.append('data/master_cv.json: KAU advisory role must be closed (Dec 2024–Dec 2026)')
+    for path in scan_files:
+        if path.suffix.lower() == '.md':
+            continue
+        text = path.read_text(encoding='utf-8')
+        for phrase in kau_present:
+            if phrase in text:
+                errors.append(f'{path.relative_to(ROOT)}: KAU advisory role is described as current ({phrase})')
     healthx_line = 'framework for documenting and tracing health solutions'
     for name in ('executive-cv.html', 'about.html', 'impact.html'):
         if kau_title not in unescape((ROOT / name).read_text()):

@@ -21,10 +21,12 @@ The KAUST visiting professorship is current (2016–present), matching the publi
 KAUST profile. Do not describe that role as former. `validate_identity.py` checks
 the public pages, CV source, and Arabic dictionary for that wording.
 
-The King Abdulaziz University research-and-innovation advisory title is exactly
-“Chief Strategy Advisor, Office of the Vice President for Research and Innovation, King Abdulaziz University (2025–Present)”.
+The King Abdulaziz University research-and-innovation advisory role is closed: it ran
+Dec 2024 to Dec 2026. Show it as a past role, in the past tense. Its title is exactly
+“Chief Strategy Advisor, Office of the Vice President for Research and Innovation, King Abdulaziz University (Dec 2024–Dec 2026)”.
 Where Arabic is published, use “كبير مستشاري الاستراتيجية لوكيل الجامعة للبحث والابتكار”.
 Do not revert that role to Senior Strategy Advisor, Chief Transformation Advisor, or “Office of the VP”.
+`validate_identity.py` checks the closed dates and rejects present-tense wording for it.
 
 HEALTHx is a framework he founded, in research and development. Identity lines use “Founder, HEALTHx” and
 “framework for documenting and tracing health solutions; invention disclosure under review”. Do not add revenue or funding figures for it.
