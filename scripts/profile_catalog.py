@@ -7,6 +7,7 @@ from executive import PROFILE, ROOT
 
 CATALOG = json.loads((ROOT/'data/public-works.json').read_text())
 WORKS = sorted(CATALOG['works'], key=lambda w: (w['type'] not in ('article','data-paper'), -int(w['date'].replace('-','').ljust(8, '0'))))
+STORIES = json.loads((ROOT/'data/paper-stories.json').read_text())
 TYPES = {
     'scholar-record': ('Scholar record','سجل في الباحث العلمي'),
     'article': ('Journal article','مقالة دورية'), 'data-paper': ('Data paper','ورقة بيانات'),
@@ -58,8 +59,13 @@ def record(w, lang, summary=False):
     year = str(int(w['year'])) if w.get('year') else ('دون تاريخ' if ar else 'Undated')
     line = f'<bdi>{source}</bdi> · {year}'
     title = f'<a href="{e(url)}" target="_blank" rel="noopener noreferrer" data-analytics-ignore><bdi>{e(w["title"])}</bdi> ↗</a>'
+    told = STORIES.get(w['id'])
     if summary:
-        return f'<article class="field-paper"><small>{line}</small><h3>{title}</h3></article>'
+        link = (f'<p class="paper-question"><a href="{"/ar" if ar else ""}/publications.html#work-{w["id"]}" data-analytics-ignore>'
+                f'{e(told["question"][lang])}</a></p>') if told else ''
+        return f'<article class="field-paper"><small>{line}</small><h3>{title}</h3>{link}</article>'
+    story = (f'<details class="paper-story"><summary>{e(told["question"][lang])}</summary>'
+             f'<p>{e(told["story"][lang])}</p></details>') if told else ''
     meta = [f'<bdi>{source}</bdi>']
     if info and info!=source:
         meta.append(f'<bdi>{e(info)}</bdi>')
@@ -67,7 +73,7 @@ def record(w, lang, summary=False):
         meta.append(f'<a href="{e(scholar_url)}" target="_blank" rel="noopener noreferrer" data-analytics-ignore>Google Scholar ↗</a>')
     return (f'<article class="record" data-entry="{group}" id="work-{w["id"]}">'
             f'<div class="record-label">{year}<span>{TYPES[kind][ar]}</span></div>'
-            f'<div><h3>{title}</h3><p>{" · ".join(meta)}</p></div></article>')
+            f'<div><h3>{title}</h3><p>{" · ".join(meta)}</p>{story}</div></article>')
 
 
 def tools(lang,types):

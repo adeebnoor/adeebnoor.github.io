@@ -36,6 +36,7 @@
       filter.value = input.value = '';
       limit = Math.max(pos + 1, size);
       update();
+      target.querySelector('details')?.setAttribute('open', '');
       target.scrollIntoView();
     }
     controls.hidden = false;

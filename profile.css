@@ -137,3 +137,8 @@
 html[lang=ar] .exec-stat[href$="#hospital-it"] b,html[lang=ar] [data-identity-metric="hospital"] b{font-size:clamp(21px,2.05vw,31px)!important;white-space:normal;line-height:1.45!important;text-wrap:balance}
 html[lang=ar] .exec-stat[href$="#hospital-it"] b{min-width:0}
 @media(max-width:640px){html[lang=ar] .exec-stat[href$="#hospital-it"] b{font-size:18px!important}}
+.paper-story{margin-block-start:10px;max-width:68ch}
+.paper-story summary{cursor:pointer;color:var(--t-green);font-size:16px;line-height:1.6;font-weight:500;padding-block:4px}
+.catalog .record .paper-story p{font-size:16px;line-height:1.75;color:var(--t-ink);padding-block:6px 4px}
+.paper-question{margin:0;font-size:15px;line-height:1.6}
+.paper-question a{color:var(--t-green);text-decoration:underline;text-underline-offset:3px}
