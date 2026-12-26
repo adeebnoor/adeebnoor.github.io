@@ -1,0 +1,455 @@
+{
+  "W7254623711": {
+    "question": {
+      "en": "How do you keep a course current when the field moves faster than the syllabus?",
+      "ar": "كيف يبقى المقرر حديثًا والمجال يتغير أسرع من الخطة الدراسية؟"
+    },
+    "story": {
+      "en": "Software changes faster than university courses can. This article presents CIMT, a way to plan each class in four parts: Concept, Implementation, Measurement and Trend. Students learn a lasting idea, apply it, judge the result against clear criteria, then examine a new industry practice in the same light. A six-step check helps the teacher decide which trends deserve class time. I used CIMT in nine lecture decks of a Software Engineering II course in Spring 2025, with the approved syllabus, textbook and grading unchanged.",
+      "ar": "تتغير البرمجيات أسرع مما تستطيع المقررات الجامعية. تقدّم هذه المقالة إطار CIMT لتخطيط كل محاضرة في أربعة أجزاء: المفهوم والتطبيق والقياس والتوجه. يتعلم الطلاب فكرة باقية، ويطبقونها، ويحكمون على النتيجة بمعايير واضحة، ثم يفحصون ممارسة جديدة في الصناعة بالطريقة نفسها. ويساعد فحص من ست خطوات المعلم على اختيار ما يستحق وقت المحاضرة. استخدمت الإطار في تسع محاضرات من مقرر هندسة البرمجيات 2 في ربيع 2025، دون تغيير الخطة المعتمدة أو الكتاب أو الدرجات."
+    },
+    "why": {
+      "en": "Teachers often have to choose between solid foundations and current practice. CIMT gives new topics, such as AI security risks, a regular place in class and teaches students to question a trend before adopting it. In a small survey of 46 students in two sections, the CIMT section's ratings differed on six of seven questions. The sections had different teachers and learning was not tested, so this shows how students saw the course, not that they learned more.",
+      "ar": "يضطر المعلم كثيرًا إلى الاختيار بين الأسس المتينة والممارسة الحديثة. يمنح CIMT الموضوعات الجديدة، مثل المخاطر الأمنية للذكاء الاصطناعي، مكانًا ثابتًا في المحاضرة، ويعلّم الطلاب أن يسألوا عن التوجه قبل تبنيه. في استطلاع صغير شمل 46 طالبًا في شعبتين، اختلفت تقييمات شعبة CIMT في ستة أسئلة من سبعة. اختلف المدرّسان ولم يُختبر التعلّم، فالنتيجة تبيّن رأي الطلاب في المقرر ولا تثبت أنهم تعلموا أكثر."
+    },
+    "perspective": {
+      "en": "I wanted my students to meet new technology with questions, not just excitement. A trend earns its place in class when it sharpens a concept that will outlast it. I hope other teachers try CIMT, adapt it and tell me where it falls short.",
+      "ar": "أردت أن يستقبل طلابي التقنية الجديدة بالأسئلة، وليس بالحماس وحده. يستحق التوجه مكانه في المحاضرة حين يوضّح مفهومًا سيبقى بعده. آمل أن يجرّب معلمون آخرون CIMT ويطوّروه ويخبروني أين يقصّر."
+    },
+    "kudos": "https://www.growkudos.com/publications/10.1145%25252F3877615/reader"
+  },
+  "W7252691182": {
+    "question": {
+      "en": "How do you predict solar power where the sky keeps changing?",
+      "ar": "كيف تتوقع الطاقة الشمسية تحت سماء لا تستقر؟"
+    },
+    "story": {
+      "en": "In the tropics, clouds and humidity can change a solar plant's output quickly. Using data from a plant in Malaysia, we compared ten forecasting methods. An untuned neural network did poorly. Combining several tuned models gave the best forecasts, while simply averaging models made things worse. The results come from one site, so other climates still need testing.",
+      "ar": "في المناطق المدارية تغيّر الغيوم والرطوبة إنتاج المحطة الشمسية بسرعة. قارنّا عشر طرق للتنبؤ ببيانات محطة في ماليزيا. كان أداء الشبكة العصبية غير المضبوطة ضعيفًا، وأعطى الجمع بين عدة نماذج مضبوطة أفضل النتائج، أما أخذ متوسطها فقط فأضعفها. البيانات من موقع واحد، ويبقى اختبارها في مناخات أخرى."
+    },
+    "why": {
+      "en": "Grid operators plan around forecasts. Better ones make it easier to rely on solar power.",
+      "ar": "يخطط مشغّلو الشبكات بناءً على التوقعات. وكلما تحسّنت، سهل الاعتماد على الطاقة الشمسية."
+    }
+  },
+  "W7204494151": {
+    "question": {
+      "en": "Should a radiologist always see what the AI thinks?",
+      "ar": "هل يجب أن يرى طبيب الأشعة رأي الذكاء الاصطناعي دائمًا؟"
+    },
+    "story": {
+      "en": "We studied 20,960 chest X-ray reads by 326 radiologists. On average, showing the AI made almost no difference to diagnostic error. The average was hiding variation between cases. A policy that chose when to show the AI had about 2.5% less error than always showing it. The gain is modest and was tested offline, so it still needs a prospective trial.",
+      "ar": "درسنا 20,960 قراءة لأشعة الصدر أجراها 326 طبيب أشعة. في المتوسط، لم يغيّر عرض رأي الذكاء الاصطناعي خطأ التشخيص تقريبًا. لكن المتوسط كان يخفي اختلافًا بين الحالات. السياسة التي تختار متى تعرضه خفّضت الخطأ بنحو 2.5% مقارنة بعرضه دائمًا. المكسب محدود واختُبر على بيانات سابقة، ويحتاج إلى تجربة مستقبلية."
+    },
+    "why": {
+      "en": "Leaders often ask whether an AI tool is accurate. When to use it is a separate decision, and it needs its own evidence.",
+      "ar": "يسأل القادة غالبًا عن دقة أداة الذكاء الاصطناعي. أما متى تُستخدم فقرار آخر يحتاج إلى دليله الخاص."
+    }
+  },
+  "W7220835027": {
+    "question": {
+      "en": "Can AI tell when a Sindhi phrase does not mean what it says?",
+      "ar": "هل يفهم الذكاء الاصطناعي العبارة السندية حين لا تعني ظاهرها؟"
+    },
+    "story": {
+      "en": "Idioms and proverbs are hard for machines, and harder in languages with little data. We built SiNFluD: 4,451 Sindhi examples labelled by two native speakers as literal, idiom, proverb, metaphor or simile. The best model we tested reached 92.27% accuracy. The dataset gives other researchers a starting point for Sindhi and similar languages.",
+      "ar": "الأمثال والتعابير صعبة على الآلة، وأصعب في اللغات قليلة البيانات. بنينا SiNFluD: مجموعة من 4,451 مثالًا سنديًا صنّفها متحدثان أصليان إلى حرفي وتعبير ومثل واستعارة وتشبيه. بلغت دقة أفضل نموذج اختبرناه 92.27%. وتمنح المجموعة الباحثين نقطة بداية للغة السندية واللغات المشابهة."
+    },
+    "why": {
+      "en": "Languages without data are left out of AI. Open resources are the first step to including them.",
+      "ar": "اللغات التي لا بيانات لها تبقى خارج الذكاء الاصطناعي. والموارد المفتوحة أول خطوة لإدخالها."
+    }
+  },
+  "W7163190408": {
+    "question": {
+      "en": "It is not enough to know that two drugs interact. Why do they?",
+      "ar": "لا يكفي أن نعرف أن دواءين يتداخلان. لماذا يتداخلان؟"
+    },
+    "story": {
+      "en": "A warning without a reason is hard for a clinician to act on. This work feeds a neural network with structured knowledge about side effects, drug targets and gene functions. It predicts interactions across 11 mechanisms, with an area under the curve of up to 0.94 in external validation. The aim is a prediction that comes with a likely explanation.",
+      "ar": "يصعب على الطبيب أن يتصرف بناءً على تحذير بلا سبب. تغذّي هذه الدراسة شبكة عصبية بمعرفة منظمة عن الآثار الجانبية وأهداف الأدوية ووظائف الجينات. ويتنبأ النموذج بالتداخلات عبر 11 آلية، وبلغت المساحة تحت المنحنى 0.94 كحد أقصى في التحقق الخارجي. الهدف تنبؤ يأتي معه تفسير محتمل."
+    },
+    "why": {
+      "en": "A clinician can check a reason. A bare score has to be taken on trust.",
+      "ar": "يستطيع الطبيب أن يراجع السبب، أما الرقم وحده فلا يملك إلا أن يثق به."
+    }
+  },
+  "W7205000109": {
+    "question": {
+      "en": "Hydrogen is a clean fuel. Where do you store it?",
+      "ar": "الهيدروجين وقود نظيف. فأين نخزنه؟"
+    },
+    "story": {
+      "en": "Storage gets less attention than production. We used quantum-level computer simulations to study a very thin sheet of boron nitride with lithium and beryllium added. In the model, the surface held up to 19 hydrogen molecules, with a theoretical capacity of up to 11.22% by weight. These are calculations; making and testing the material comes next.",
+      "ar": "ينال التخزين اهتمامًا أقل من الإنتاج. استخدمنا محاكاة حاسوبية على المستوى الكمي لدراسة صفيحة رقيقة جدًا من نتريد البورون أضيف إليها الليثيوم والبريليوم. في النموذج حمل السطح حتى 19 جزيء هيدروجين، بسعة نظرية تصل إلى 11.22% من الوزن. هذه حسابات، والخطوة التالية تصنيع المادة واختبارها."
+    },
+    "why": {
+      "en": "Simulation narrows the list of materials worth the cost of a laboratory test.",
+      "ar": "تختصر المحاكاة قائمة المواد التي تستحق كلفة الاختبار في المختبر."
+    }
+  },
+  "W4413054416": {
+    "question": {
+      "en": "How much energy will the next charge need?",
+      "ar": "كم من الطاقة ستحتاج عملية الشحن القادمة؟"
+    },
+    "story": {
+      "en": "Planning charging networks depends on good estimates, and electric vehicle use varies widely. Using real-world data from Colorado, we compared four ways of tuning a simple model, then combined it with others. The combined model performed best, explaining about 96% of the variation in the data. Adding time-based features helped.",
+      "ar": "يعتمد تخطيط شبكات الشحن على تقديرات جيدة، واستخدام المركبات الكهربائية يتفاوت كثيرًا. ببيانات فعلية من كولورادو قارنّا أربع طرق لضبط نموذج بسيط، ثم جمعناه مع نماذج أخرى. كان النموذج المجمّع الأفضل، وفسّر نحو 96% من التباين في البيانات. وأفادت إضافة الخصائص الزمنية."
+    },
+    "why": {
+      "en": "Good estimates help planners decide where charging stations are needed and how much power they should supply.",
+      "ar": "تساعد التقديرات الجيدة المخططين على تحديد مواقع محطات الشحن والطاقة اللازمة لها."
+    }
+  },
+  "W4406610497": {
+    "question": {
+      "en": "Can handwriting carry signs of a mental health condition?",
+      "ar": "هل يحمل خط اليد علامات على حالة نفسية؟"
+    },
+    "story": {
+      "en": "Brain scans are costly and hard for some patients. Handwriting is simple to collect, and studies have linked it to schizophrenia and bipolar disorder. We selected the features that differed most, balanced the data, and trained a neural network. It reached 96% accuracy on one handwriting dataset. It is a research result, and not a diagnostic test.",
+      "ar": "فحوص الدماغ مكلفة وصعبة على بعض المرضى. أما خط اليد فجمعه سهل، وقد ربطته دراسات بالفصام والاضطراب ثنائي القطب. اخترنا الخصائص الأكثر اختلافًا، ووازنّا البيانات، ودرّبنا شبكة عصبية بلغت دقتها 96% على مجموعة بيانات واحدة. هذه نتيجة بحثية وليست أداة تشخيص."
+    },
+    "why": {
+      "en": "Many countries are short of mental health specialists. A simple, low-cost signal could one day help decide who should be seen first.",
+      "ar": "تعاني دول كثيرة نقص المختصين في الصحة النفسية. وقد تساعد إشارة بسيطة قليلة الكلفة يومًا ما على تحديد من يُعاين أولًا."
+    }
+  },
+  "W4392852863": {
+    "question": {
+      "en": "What if the AI is looking at the wrong part of the picture?",
+      "ar": "ماذا لو كان الذكاء الاصطناعي ينظر إلى الجزء الخطأ من الصورة؟"
+    },
+    "story": {
+      "en": "Many skin cancer datasets show flat, clear skin. Real cases are messier. We created SASAN, a dataset that marks the region that matters, so a model can ignore the noise around it. Models that focused on that region first classified the images significantly better.",
+      "ar": "تعرض كثير من بيانات سرطان الجلد صورًا واضحة لجلد مستوٍ، والحالات الحقيقية أعقد. أنشأنا SASAN، وهي مجموعة بيانات تحدد المنطقة المهمة في الصورة ليتجاهل النموذج ما حولها. النماذج التي ركزت على هذه المنطقة أولًا صنّفت الصور بأداء أفضل بوضوح."
+    },
+    "why": {
+      "en": "Before asking for a bigger model, check what the model is looking at.",
+      "ar": "قبل طلب نموذج أكبر، تحقق مما ينظر إليه النموذج."
+    }
+  },
+  "W4391481650": {
+    "question": {
+      "en": "How do you spot an attack that hides among normal traffic?",
+      "ar": "كيف تكتشف هجومًا يختبئ بين الاتصالات العادية؟"
+    },
+    "story": {
+      "en": "Attacks are rare compared with ordinary network activity, so models tend to miss them. We combined two kinds of neural network and changed how the model learns from rare cases. It detected 98.22% and 99.68% of attacks on two public benchmarks, with few false alarms.",
+      "ar": "الهجمات نادرة مقارنة بحركة الشبكة المعتادة، فتغفل عنها النماذج. جمعنا بين نوعين من الشبكات العصبية، وغيّرنا طريقة تعلّم النموذج من الحالات النادرة. اكتشف 98.22% و99.68% من الهجمات في مجموعتي بيانات عامتين، مع إنذارات كاذبة قليلة."
+    },
+    "why": {
+      "en": "Security teams have limited time. Fewer false alarms leave more of it for real threats.",
+      "ar": "وقت فرق الأمن محدود، وقلة الإنذارات الكاذبة تترك لها وقتًا أكبر للتهديدات الحقيقية."
+    }
+  },
+  "W4390917993": {
+    "question": {
+      "en": "Can a voice recording help detect Parkinson's disease?",
+      "ar": "هل يساعد تسجيل صوتي على كشف مرض باركنسون؟"
+    },
+    "story": {
+      "en": "Several earlier studies tested their models in ways that made results look better than they were. We examined that problem first, then built a two-stage system and tested it on people it had not seen. It performed strongly on two voice datasets. The main lesson is about method: how you test a medical model matters as much as its score.",
+      "ar": "اختبرت دراسات سابقة نماذجها بطرق تُظهر النتائج أفضل من حقيقتها. بدأنا بدراسة هذه المشكلة، ثم بنينا نظامًا من مرحلتين واختبرناه على أشخاص لم يرهم من قبل، فكان أداؤه قويًا على مجموعتي تسجيلات صوتية. الدرس الأهم في المنهج: طريقة اختبار النموذج الطبي لا تقل أهمية عن درجته."
+    },
+    "why": {
+      "en": "A weak test can make a weak model look ready for patients. Buyers of medical AI should ask how it was tested.",
+      "ar": "قد يُظهر الاختبار الضعيف نموذجًا ضعيفًا كأنه جاهز للمرضى. لذلك على من يشتري ذكاءً اصطناعيًا طبيًا أن يسأل كيف اختُبر."
+    }
+  },
+  "W4390666174": {
+    "question": {
+      "en": "Could routine health records give an early sign of dementia?",
+      "ar": "هل تعطي السجلات الصحية المعتادة إشارة مبكرة إلى الخرف؟"
+    },
+    "story": {
+      "en": "Dementia assessment takes time and money. We worked with records from the Swedish National Study on Aging and Care, chose the most useful items, and let five models vote. The combined system reached 98.25% accuracy. Accuracy can flatter a model when a condition is uncommon, so we also reported stricter measures.",
+      "ar": "يستغرق تقييم الخرف وقتًا ومالًا. عملنا على سجلات من الدراسة الوطنية السويدية للشيخوخة والرعاية، واخترنا أنفع البيانات، وجعلنا خمسة نماذج تصوّت على النتيجة. بلغت دقة النظام 98.25%. وقد تجمّل الدقة صورة النموذج حين تكون الحالة قليلة، لذلك عرضنا مقاييس أشد صرامة أيضًا."
+    },
+    "why": {
+      "en": "Earlier warning gives patients and families more time to plan and seek care.",
+      "ar": "يمنح التنبيه المبكر المرضى وعائلاتهم وقتًا أطول للتخطيط وطلب الرعاية."
+    }
+  },
+  "W4404787914": {
+    "question": {
+      "en": "Where does one word end and the next begin?",
+      "ar": "أين تنتهي الكلمة وتبدأ التي تليها؟"
+    },
+    "story": {
+      "en": "In written Sindhi, spaces are often missing or misplaced, so a computer cannot rely on them. Older methods used hand-written rules. We trained a neural model to learn word boundaries from parts of words and their positions. It gave the best reported results at the time on six datasets.",
+      "ar": "في الكتابة السندية تغيب المسافات كثيرًا أو تأتي في غير مكانها، فلا يستطيع الحاسوب الاعتماد عليها. اعتمدت الطرق القديمة على قواعد يدوية. درّبنا نموذجًا عصبيًا يتعلم حدود الكلمات من أجزائها ومواقعها، وحقق أفضل النتائج المنشورة في حينه على ست مجموعات بيانات."
+    },
+    "why": {
+      "en": "Search, translation and speech tools all depend on finding the words first.",
+      "ar": "يعتمد البحث والترجمة وأدوات الصوت كلها على تحديد الكلمات أولًا."
+    }
+  },
+  "W4386330463": {
+    "question": {
+      "en": "What happens to heat in a fluid on a spinning disk?",
+      "ar": "ماذا يحدث للحرارة في سائل فوق قرص دوّار؟"
+    },
+    "story": {
+      "en": "Rotating disks appear in many machines, and heat has to go somewhere. We modelled a fluid carrying nanoparticles and swimming microorganisms over a disk of varying thickness, with a magnetic field and thermal radiation. The equations were solved analytically to show how each factor changes the flow and the temperature.",
+      "ar": "تظهر الأقراص الدوّارة في آلات كثيرة، ولا بد للحرارة من مسار. وضعنا نموذجًا لسائل يحمل جسيمات نانوية وكائنات دقيقة سابحة فوق قرص متغير السماكة، مع مجال مغناطيسي وإشعاع حراري. حُلّت المعادلات تحليليًا لبيان أثر كل عامل في الحركة والحرارة."
+    },
+    "why": {
+      "en": "Knowing which factor controls the heat helps engineers design better cooling.",
+      "ar": "معرفة العامل الذي يتحكم في الحرارة تساعد المهندسين على تصميم تبريد أفضل."
+    }
+  },
+  "W4385308133": {
+    "question": {
+      "en": "How do you model a system that is random but remembers its past?",
+      "ar": "كيف تنمذج نظامًا عشوائيًا يتذكر ماضيه؟"
+    },
+    "story": {
+      "en": "Markets and living populations are both noisy and shaped by history. We extended a mathematical technique that turns such a random problem into an ordinary one that known tools can solve. We proved that it converges, then applied it to the Black–Scholes model from finance and to a population model.",
+      "ar": "الأسواق والمجتمعات الحية فيها عشوائية، ويشكّلها ماضيها أيضًا. وسّعنا أسلوبًا رياضيًا يحوّل هذه المسألة العشوائية إلى مسألة عادية تحلها الأدوات المعروفة. أثبتنا تقارب الطريقة، ثم طبقناها على نموذج بلاك-شولز المالي وعلى نموذج سكاني."
+    },
+    "why": {
+      "en": "A reliable method lets researchers study realistic models that were too hard to solve before.",
+      "ar": "تتيح الطريقة الموثوقة للباحثين دراسة نماذج أقرب إلى الواقع كان حلها صعبًا."
+    }
+  },
+  "W4384525329": {
+    "question": {
+      "en": "Does this equation have only one answer?",
+      "ar": "هل لهذه المعادلة حل واحد فقط؟"
+    },
+    "story": {
+      "en": "Burgers equations describe how waves and flows evolve. We studied a coupled version that includes memory and fractal effects. First we examined the conditions under which the solution is unique. Then we computed it, and checked the accuracy through error analysis.",
+      "ar": "تصف معادلات برغرز تطور الموجات والتدفقات. درسنا صيغة مزدوجة منها تشمل أثر الذاكرة والبنية الكسرية. بحثنا أولًا شروط وحدانية الحل، ثم حسبناه، وتحققنا من الدقة بتحليل الخطأ."
+    },
+    "why": {
+      "en": "If an equation could have several answers, a computed result means little. Uniqueness comes first.",
+      "ar": "إن كان للمعادلة أكثر من حل، فقدت النتيجة المحسوبة كثيرًا من معناها. لذلك تأتي وحدانية الحل أولًا."
+    }
+  },
+  "W4319027370": {
+    "question": {
+      "en": "Can we track randomness without a huge computing bill?",
+      "ar": "هل نستطيع تتبّع العشوائية دون كلفة حسابية ضخمة؟"
+    },
+    "story": {
+      "en": "Simulating a flow with random inputs quickly becomes expensive. We tested a method that adapts its own description as the flow changes, and compared it with a widely used alternative. At the same accuracy it was more efficient, especially with many random inputs. We also proposed a hybrid for cases where it breaks down at the start.",
+      "ar": "تصبح محاكاة التدفق ذي المدخلات العشوائية مكلفة بسرعة. اختبرنا طريقة تكيّف وصفها مع تغيّر التدفق، وقارناها ببديل شائع. عند الدقة نفسها كانت أكثر كفاءة، خصوصًا مع كثرة المدخلات العشوائية. واقترحنا طريقة هجينة للحالات التي تتعثر فيها عند البداية."
+    },
+    "why": {
+      "en": "Cheaper calculations let scientists test more scenarios with the same computers.",
+      "ar": "تتيح الحسابات الأقل كلفة للعلماء اختبار سيناريوهات أكثر بالأجهزة نفسها."
+    }
+  },
+  "W4309711134": {
+    "question": {
+      "en": "Does blockchain give a logistics company a real advantage?",
+      "ar": "هل تمنح سلسلة الكتل شركة الخدمات اللوجستية ميزة حقيقية؟"
+    },
+    "story": {
+      "en": "Blockchain gets plenty of attention, and much less evidence, outside finance. I reviewed the research and studied a global transportation company to see how adoption could affect performance. The results support a link between adoption, stronger capabilities and a competitive edge. It is one company, so the finding is a starting point.",
+      "ar": "تنال سلسلة الكتل اهتمامًا كبيرًا، وأدلتها خارج القطاع المالي أقل بكثير. راجعت الأبحاث ودرست شركة نقل عالمية لمعرفة أثر تبنيها في الأداء. تدعم النتائج وجود صلة بين التبني وقدرات أقوى وميزة تنافسية. الدراسة على شركة واحدة، فنتيجتها نقطة بداية."
+    },
+    "why": {
+      "en": "Executives should ask what a new technology will improve before they ask how to adopt it.",
+      "ar": "على القيادات أن تسأل ماذا ستحسّن التقنية الجديدة قبل أن تسأل كيف تتبناها."
+    }
+  },
+  "W4292425860": {
+    "question": {
+      "en": "Can a computer explain a drug interaction step by step?",
+      "ar": "هل يستطيع الحاسوب أن يشرح تداخل دواءين خطوة بخطوة؟"
+    },
+    "story": {
+      "en": "As patients take more medicines, some interactions go unnoticed. We built a framework that starts with two drugs and works backwards through linked biomedical knowledge to find facts that support and explain an interaction. We tested it on a cancer drug, irinotecan, and a common antibiotic, levofloxacin. Clinical relevance still has to be judged by experts.",
+      "ar": "كلما زادت أدوية المريض، زادت فرصة أن يمر تداخل دون ملاحظة. بنينا إطارًا يبدأ بدواءين ويعود خطوة بعد خطوة في معرفة طبية مترابطة، ليجد حقائق تدعم التداخل وتفسره. اختبرناه على دواء السرطان إرينوتيكان والمضاد الحيوي ليفوفلوكساسين. ويبقى الحكم على الأهمية السريرية للمختصين."
+    },
+    "why": {
+      "en": "An explanation that shows its steps can be checked, challenged and corrected.",
+      "ar": "التفسير الذي يعرض خطواته يمكن فحصه ومناقشته وتصحيحه."
+    }
+  },
+  "W4283211301": {
+    "question": {
+      "en": "A list of possible interactions is long. Which ones matter?",
+      "ar": "قائمة التداخلات المحتملة طويلة. فأيها مهم؟"
+    },
+    "story": {
+      "en": "Computers can predict many drug interactions, but clinicians need to know which to take seriously. This algorithm searches connected evidence, from enzymes to genetic variants, for reasons behind a suspected interaction. A case with levofloxacin and irinotecan showed that it can find supporting features. I see it as a first step towards judging relevance.",
+      "ar": "يستطيع الحاسوب التنبؤ بتداخلات دوائية كثيرة، لكن الطبيب يحتاج إلى معرفة ما يستحق الاهتمام منها. تبحث هذه الخوارزمية في أدلة مترابطة، من الإنزيمات إلى الاختلافات الجينية، عن أسباب التداخل المشتبه به. أظهرت حالة ليفوفلوكساسين وإرينوتيكان أنها تجد ما يدعمه. وأراها خطوة أولى نحو تقدير الأهمية."
+    },
+    "why": {
+      "en": "Too many alerts get ignored. Evidence behind each one helps experts focus.",
+      "ar": "كثرة التنبيهات تدفع إلى تجاهلها. ووجود الدليل خلف كل تنبيه يساعد المختصين على التركيز."
+    }
+  },
+  "W4214856970": {
+    "question": {
+      "en": "Could a light AI model help read COVID-19 X-rays?",
+      "ar": "هل يساعد نموذج خفيف على قراءة أشعة كوفيد-19؟"
+    },
+    "story": {
+      "en": "During the pandemic, speed mattered. We adapted MobileNetV2, a network small enough for mobile devices, to separate COVID-19 chest X-rays from normal ones. It reached 95.8% accuracy or higher in our tests. The two datasets were small, 309 and 516 images, so the result shows promise and would need wider validation.",
+      "ar": "في الجائحة كانت السرعة مهمة. كيّفنا MobileNetV2، وهي شبكة خفيفة تعمل على الأجهزة المحمولة، لتمييز أشعة مرضى كوفيد-19 من الأشعة السليمة. بلغت الدقة 95.8% أو أكثر في اختباراتنا. كانت المجموعتان صغيرتين، 309 و516 صورة، فالنتيجة واعدة وتحتاج إلى تحقق أوسع."
+    },
+    "why": {
+      "en": "Lighter models can run where powerful computers are not available.",
+      "ar": "تعمل النماذج الخفيفة حيث لا تتوفر أجهزة قوية."
+    }
+  },
+  "W4205835805": {
+    "question": {
+      "en": "Good science can run on fragile software. How do we fix that?",
+      "ar": "قد يعتمد العلم الجيد على برمجيات هشة. كيف نعالج ذلك؟"
+    },
+    "story": {
+      "en": "Much of modern biology depends on software written by people who were never trained to build it. I reviewed the research on requirements, documentation, testing and integration in bioinformatics. The answer is partly technical and partly cultural: teach software engineering to bioinformaticians, and have them work with software engineers.",
+      "ar": "يعتمد جزء كبير من علم الأحياء الحديث على برمجيات كتبها من لم يتدربوا على بنائها. راجعت الأبحاث عن المتطلبات والتوثيق والاختبار والتكامل في المعلوماتية الحيوية. الحل تقني في جزء منه وثقافي في جزء آخر: تعليم هندسة البرمجيات للمختصين، وعملهم مع مهندسي البرمجيات."
+    },
+    "why": {
+      "en": "If the software is wrong, the scientific finding may be wrong too.",
+      "ar": "إذا أخطأ البرنامج، فقد يخطئ الاكتشاف العلمي معه."
+    }
+  },
+  "W3198241409": {
+    "question": {
+      "en": "What did one intensive care unit learn early in the pandemic?",
+      "ar": "ماذا تعلّمت وحدة عناية مركزة في بداية الجائحة؟"
+    },
+    "story": {
+      "en": "In June 2020 no treatment for COVID-19 had been settled. We looked back at 118 intensive care patients at Asir Central Hospital. Enoxaparin was associated with shorter stays, and with lower mortality at ages 50 to 75. Two other treatments were associated with longer stays. This was one hospital in one month, and it shows association, not cause.",
+      "ar": "في يونيو 2020 لم يكن علاج كوفيد-19 قد استقر. راجعنا بيانات 118 مريضًا في العناية المركزة بمستشفى عسير المركزي. ارتبط الإينوكسابارين بإقامة أقصر، وبوفيات أقل بين عمر 50 و75 عامًا، وارتبط علاجان آخران بإقامة أطول. الدراسة من مستشفى واحد في شهر واحد، وتُظهر ارتباطًا لا سببًا."
+    },
+    "why": {
+      "en": "Local evidence, gathered quickly, helps hospitals question their own protocols while larger trials are under way.",
+      "ar": "تساعد الأدلة المحلية السريعة المستشفيات على مراجعة بروتوكولاتها ريثما تكتمل التجارب الأكبر."
+    }
+  },
+  "W3091351500": {
+    "question": {
+      "en": "What if two drugs interact in more than one way?",
+      "ar": "ماذا لو تداخل دواءان بأكثر من طريقة؟"
+    },
+    "story": {
+      "en": "Most research checks one pathway at a time. We built rules that look at two together: how the body breaks a drug down, and how it moves the drug around. Using irinotecan, a colon cancer medicine, we predicted interactions, including some through mechanisms not identified before. We also found that drug interaction resources disagree widely.",
+      "ar": "تفحص معظم الأبحاث مسارًا واحدًا في كل مرة. بنينا قواعد تنظر إلى مسارين معًا: كيف يكسّر الجسم الدواء، وكيف ينقله. وباستخدام إرينوتيكان، وهو دواء لسرطان القولون، تنبأنا بتداخلات منها ما يحدث بآليات لم تُحدد من قبل. ووجدنا أيضًا أن مصادر التداخلات الدوائية تختلف كثيرًا فيما بينها."
+    },
+    "why": {
+      "en": "If the resources disagree, two clinics could give different warnings for the same pair of drugs.",
+      "ar": "إذا اختلفت المصادر، فقد تعطي عيادتان تحذيرين مختلفين للدواءين نفسيهما."
+    }
+  },
+  "W3042449232": {
+    "question": {
+      "en": "Can several simple models beat one complex one?",
+      "ar": "هل تتفوق عدة نماذج بسيطة على نموذج معقد؟"
+    },
+    "story": {
+      "en": "We proposed FsBoost, a method that picks the most useful features, gives them to several classifiers, and combines the answers. It takes few steps, so it runs fast. In our tests it was more accurate than many of the published algorithms we compared it with.",
+      "ar": "اقترحنا طريقة FsBoost التي تختار أنفع الخصائص، وتعطيها لعدة مصنّفات، ثم تجمع إجاباتها. خطواتها قليلة، فهي سريعة. وفي اختباراتنا كانت أدق من كثير من الخوارزميات المنشورة التي قارناها بها."
+    },
+    "why": {
+      "en": "Simple, fast methods are easier to run, explain and maintain.",
+      "ar": "الطرق البسيطة السريعة أسهل في التشغيل والشرح والصيانة."
+    }
+  },
+  "W3025122083": {
+    "question": {
+      "en": "When a population changes, which uncertainty matters most?",
+      "ar": "حين يتغير عدد السكان، أي مصدر لعدم اليقين أهم؟"
+    },
+    "story": {
+      "en": "Population models help with conservation and invasive species, but nature is noisy and the inputs are never exact. We used a technique that handles both kinds of uncertainty and keeps their effects separate. That makes it possible to see how much each uncertain input contributes to the result.",
+      "ar": "تفيد النماذج السكانية في حماية البيئة ودراسة الأنواع الغازية، لكن الطبيعة متقلبة والمدخلات ليست دقيقة تمامًا. استخدمنا أسلوبًا يعالج نوعي عدم اليقين ويفصل أثر كل منهما، فيمكن معرفة مقدار ما يضيفه كل مدخل غير مؤكد إلى النتيجة."
+    },
+    "why": {
+      "en": "Knowing which unknown matters most tells you what to measure next.",
+      "ar": "معرفة أكثر المجاهيل تأثيرًا تخبرك بما ينبغي قياسه بعد ذلك."
+    }
+  },
+  "W2991479679": {
+    "question": {
+      "en": "Among thousands of mutations, which genes drive a cancer?",
+      "ar": "بين آلاف الطفرات، أي الجينات يقود السرطان؟"
+    },
+    "story": {
+      "en": "Many mutations in a tumour are passengers. Finding the drivers matters for treating each patient. We combined structured knowledge about what genes do, where they act, and what happens when they fail. The method recognised known driver genes and suggested new candidates, which we examined in sequencing data from nasopharyngeal and colorectal cancer.",
+      "ar": "كثير من طفرات الورم لا يقوده، ومعرفة الجينات القائدة مهمة لعلاج كل مريض. جمعنا معرفة منظمة عن وظائف الجينات ومواقع عملها وما يحدث حين تتعطل. تعرّفت الطريقة إلى جينات قائدة معروفة، واقترحت مرشحات جديدة فحصناها في بيانات تسلسل لسرطان البلعوم الأنفي وسرطان القولون والمستقيم."
+    },
+    "why": {
+      "en": "Knowing which genes drive a tumour is a step towards treatment that fits the patient.",
+      "ar": "معرفة الجينات التي تقود الورم خطوة نحو علاج يناسب المريض."
+    }
+  },
+  "W2990252557": {
+    "question": {
+      "en": "Which signs of heart failure matter most to a model?",
+      "ar": "أي علامات فشل القلب أهم للنموذج؟"
+    },
+    "story": {
+      "en": "More data does not always mean a better answer. We ranked 13 common clinical features, kept the most useful, and passed them to a simple classifier. Accuracy reached 93.33%, which is 3.33% better than the same classifier with no selection. The test used a public dataset of 297 people.",
+      "ar": "كثرة البيانات لا تعني دائمًا إجابة أفضل. رتبنا 13 خاصية سريرية شائعة، وأبقينا أنفعها، ثم أعطيناها لمصنّف بسيط. بلغت الدقة 93.33%، أي أفضل بنسبة 3.33% من المصنّف نفسه دون اختيار. أُجري الاختبار على بيانات عامة لـ297 شخصًا."
+    },
+    "why": {
+      "en": "A model built on fewer, better signs is easier for clinicians to understand and question.",
+      "ar": "النموذج المبني على علامات أقل وأنفع أسهل على الأطباء فهمًا ومناقشة."
+    }
+  },
+  "W2943511409": {
+    "question": {
+      "en": "Can one model clean the data for another?",
+      "ar": "هل يمكن لنموذج أن ينقّي البيانات لنموذج آخر؟"
+    },
+    "story": {
+      "en": "We stacked two models to predict heart failure. The first removes features that do not help. The second makes the prediction. Tuning them together improved a conventional model by 3.3%, and beat ten earlier methods we compared it with. The work supports clinicians' decisions and does not replace them.",
+      "ar": "وضعنا نموذجين متتاليين للتنبؤ بفشل القلب. يزيل الأول الخصائص غير المفيدة، ويقدّم الثاني التنبؤ. ضبطهما معًا حسّن النموذج التقليدي بنسبة 3.3%، وتفوّق على عشر طرق سابقة قارناه بها. يدعم هذا العمل قرار الطبيب ولا يحل محله."
+    },
+    "why": {
+      "en": "Improving a model often starts with removing what it does not need.",
+      "ar": "يبدأ تحسين النموذج كثيرًا بإزالة ما لا يحتاج إليه."
+    }
+  },
+  "W2982980439": {
+    "question": {
+      "en": "Why do some medical models shine in the lab and fail on new patients?",
+      "ar": "لماذا تنجح نماذج طبية في التدريب وتتعثر مع مرضى جدد؟"
+    },
+    "story": {
+      "en": "Often the model has memorised its training data. We addressed this in heart failure detection by searching for a small set of features and tuning the model around them. With only seven features it reached 93.33% accuracy, 3.3% above the conventional version, on the public Cleveland dataset.",
+      "ar": "السبب غالبًا أن النموذج حفظ بيانات التدريب. عالجنا ذلك في كشف فشل القلب بالبحث عن مجموعة صغيرة من الخصائص وضبط النموذج عليها. بسبع خصائص فقط بلغت الدقة 93.33%، بزيادة 3.3% على النموذج التقليدي، على بيانات كليفلاند العامة."
+    },
+    "why": {
+      "en": "A hospital needs a model that works on its next patient, as well as on past records.",
+      "ar": "يحتاج المستشفى إلى نموذج ينجح مع المريض القادم، وليس مع السجلات السابقة وحدها."
+    }
+  },
+  "W2982344807": {
+    "question": {
+      "en": "Is Saudi education ready for digital health?",
+      "ar": "هل التعليم السعودي جاهز للصحة الرقمية؟"
+    },
+    "story": {
+      "en": "Digital health needs people trained for it. In this 2019 study I looked at 109 Saudi institutions and compared their courses with international guidelines. Only a handful offered dedicated health informatics programmes, and most did not match the recommended content. The way forward I proposed is partnership between medical and technology educators, hospitals, companies and government.",
+      "ar": "تحتاج الصحة الرقمية إلى كفاءات مؤهلة. في هذه الدراسة المنشورة عام 2019 راجعت 109 مؤسسات سعودية، وقارنت مقرراتها بالإرشادات الدولية. كان عدد قليل منها يقدّم برامج متخصصة في المعلوماتية الصحية، ولم يطابق معظمها المحتوى الموصى به. واقترحت شراكة بين التعليم الطبي والتقني والمستشفيات والشركات والحكومة."
+    },
+    "why": {
+      "en": "Buying systems is the easy part of transformation. Preparing people to use them takes planning.",
+      "ar": "شراء الأنظمة هو الجزء السهل من التحول. أما إعداد من يستخدمها فيحتاج إلى تخطيط."
+    }
+  },
+  "W2562549758": {
+    "question": {
+      "en": "How do you find a drug interaction nobody has reported yet?",
+      "ar": "كيف تجد تداخلًا دوائيًا لم يُبلّغ عنه أحد بعد؟"
+    },
+    "story": {
+      "en": "This is where my work on explaining drug interactions took shape. We joined scattered knowledge about drugs, genes and pathways, and wrote nine rules to reason over it. The system, D3, inferred an explanation for 85% of the interactions in its knowledge base. Precision on a mixed set of drug pairs was 61%, so it is an early-warning tool for experts to check.",
+      "ar": "هنا تشكّل عملي في تفسير التداخلات الدوائية. ربطنا معرفة متفرقة عن الأدوية والجينات والمسارات، وكتبنا تسع قواعد للاستدلال منها. استنتج نظام D3 تفسيرًا لـ85% من التداخلات في قاعدته. وبلغ الإحكام 61% على مجموعة مختلطة من أزواج الأدوية، فهو أداة إنذار مبكر يراجعها المختصون."
+    },
+    "why": {
+      "en": "Trials cannot test every pair of drugs. Reasoning over what is known helps decide where to look.",
+      "ar": "لا تستطيع التجارب اختبار كل دواءين معًا. والاستدلال من المعرفة المتاحة يساعد على تحديد أين نبحث."
+    }
+  }
+}

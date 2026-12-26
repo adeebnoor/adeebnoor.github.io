@@ -115,4 +115,7 @@ for ar in (False,True):
     assert archive.count('data-entry=')==len(posts['posts']) and 'noindex,follow' in archive
     assert all(escape(p['url']) in archive for p in posts['posts'])
     assert (base/'publications.html').read_text().count('data-entry=')==len(works['works'])
+    stories=json.loads((ROOT/'data/paper-stories.json').read_text())
+    assert set(stories)<={w['id'] for w in works['works']}
+    assert (base/'publications.html').read_text().count('class="paper-story"')==len(stories)
 print('Checked',len(locs),'canonical URLs, bilingual redirects, selected work, recommendations and both complete archives.')

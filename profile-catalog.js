@@ -6,6 +6,23 @@
     return;
   }
   const normalize = text => text.normalize('NFKD').replace(/[\u0640\u064b-\u065f\u0300-\u036f]/gu, '').toLowerCase();
+  // Share the direct link to one story; copy it where the device has no share sheet.
+  for (const button of document.querySelectorAll('.story-share')) {
+    const label = button.textContent;
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      const url = location.origin + location.pathname + '#' + button.dataset.story;
+      const title = button.closest('details').querySelector('summary').textContent;
+      try {
+        if (navigator.share) return await navigator.share({title, url});
+        await navigator.clipboard.writeText(url);
+        button.textContent = ar ? 'نُسخ الرابط' : 'Link copied';
+        setTimeout(() => { button.textContent = label; }, 2500);
+      } catch (error) {
+        if (error.name !== 'AbortError') window.prompt(ar ? 'انسخ الرابط' : 'Copy the link', url);
+      }
+    });
+  }
   for (const section of document.querySelectorAll('[data-catalog]')) {
     const controls = section.querySelector('.catalog-filter');
     const more = section.querySelector('.more-records');
@@ -36,6 +53,7 @@
       filter.value = input.value = '';
       limit = Math.max(pos + 1, size);
       update();
+      target.querySelector('details')?.setAttribute('open', '');
       target.scrollIntoView();
     }
     controls.hidden = false;

@@ -7,6 +7,7 @@ from executive import PROFILE, ROOT
 
 CATALOG = json.loads((ROOT/'data/public-works.json').read_text())
 WORKS = sorted(CATALOG['works'], key=lambda w: (w['type'] not in ('article','data-paper'), -int(w['date'].replace('-','').ljust(8, '0'))))
+STORIES = json.loads((ROOT/'data/paper-stories.json').read_text())
 TYPES = {
     'scholar-record': ('Scholar record','سجل في الباحث العلمي'),
     'article': ('Journal article','مقالة دورية'), 'data-paper': ('Data paper','ورقة بيانات'),
@@ -22,6 +23,20 @@ GROUPS = {
     'study-registration': ('Registrations','تسجيلات الدراسات'), 'erratum': ('Corrections','تصحيحات'),
     'dissertation': ('Dissertations','رسائل علمية')
 }
+
+
+def paper_story(work_id, told, lang):
+    ar = lang=='ar'
+    parts = [('عمّ يتحدث البحث؟' if ar else 'What is it about?', 'story'), ('لماذا يهم؟' if ar else 'Why does it matter?', 'why')]
+    body = ''.join(f'<h4>{label}</h4><p>{e(told[key][lang])}</p>' for label,key in parts)
+    if told.get('perspective'):
+        body += f'<h4>{"من وجهة نظري" if ar else "In my words"}</h4><blockquote><p>{e(told["perspective"][lang])}</p></blockquote>'
+    kudos = (f'<a href="{e(told["kudos"])}" target="_blank" rel="noopener noreferrer" data-analytics-ignore>'
+             f'{"الملخص على Kudos" if ar else "Summary on Kudos"} ↗</a>') if told.get('kudos') else ''
+    share = (f'<button type="button" class="story-share" data-story="work-{work_id}" hidden>'
+             f'{"شارك القصة" if ar else "Share this story"}</button>')
+    return (f'<details class="paper-story"><summary>{e(told["question"][lang])}</summary>{body}'
+            f'<div class="story-actions">{share}{kudos}</div></details>')
 
 
 def record(w, lang, summary=False):
@@ -58,8 +73,12 @@ def record(w, lang, summary=False):
     year = str(int(w['year'])) if w.get('year') else ('دون تاريخ' if ar else 'Undated')
     line = f'<bdi>{source}</bdi> · {year}'
     title = f'<a href="{e(url)}" target="_blank" rel="noopener noreferrer" data-analytics-ignore><bdi>{e(w["title"])}</bdi> ↗</a>'
+    told = STORIES.get(w['id'])
     if summary:
-        return f'<article class="field-paper"><small>{line}</small><h3>{title}</h3></article>'
+        link = (f'<p class="paper-question"><a href="{"/ar" if ar else ""}/publications.html#work-{w["id"]}" data-analytics-ignore>'
+                f'{e(told["question"][lang])}</a></p>') if told else ''
+        return f'<article class="field-paper"><small>{line}</small><h3>{title}</h3>{link}</article>'
+    story = paper_story(w['id'], told, lang) if told else ''
     meta = [f'<bdi>{source}</bdi>']
     if info and info!=source:
         meta.append(f'<bdi>{e(info)}</bdi>')
@@ -67,7 +86,7 @@ def record(w, lang, summary=False):
         meta.append(f'<a href="{e(scholar_url)}" target="_blank" rel="noopener noreferrer" data-analytics-ignore>Google Scholar ↗</a>')
     return (f'<article class="record" data-entry="{group}" id="work-{w["id"]}">'
             f'<div class="record-label">{year}<span>{TYPES[kind][ar]}</span></div>'
-            f'<div><h3>{title}</h3><p>{" · ".join(meta)}</p></div></article>')
+            f'<div><h3>{title}</h3><p>{" · ".join(meta)}</p>{story}</div></article>')
 
 
 def tools(lang,types):
