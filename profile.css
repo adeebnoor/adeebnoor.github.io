@@ -72,6 +72,8 @@
 .executive-sheet .cv-role h3{line-height:1.45}
 .executive-sheet .cv-role :is(p,li),.executive-sheet .cv-bullets,.executive-sheet .cv-evidence{font-size:15px;line-height:1.6;color:#33413b}
 .executive-sheet ul{padding-inline-start:20px}
+.executive-sheet .cv-section{border:0!important;border-block-end:1px solid var(--t-line)!important;border-radius:0!important}
+.executive-sheet .cv-section:last-of-type{border-block-end:0!important}
 [lang=ar] .executive-sheet li,[lang=ar] .catalog h2{line-height:1.8!important}
 @media(max-width:920px){
   .hero .executive-hero{grid-template-columns:minmax(0,1fr) 27%;column-gap:28px}

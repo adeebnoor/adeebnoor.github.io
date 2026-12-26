@@ -39,15 +39,15 @@ def merge(page,doc,lang,base):
     if page in ('impact.html','ventures.html'):
         impact = page=='impact.html'
         old=(base/('advisory.html' if impact else 'partnerships.html')).read_text()
-        contents=''.join(section(old,s) for s in (('roles','career') if impact else ('bring','track-record')))
-        contents='<div class="opp-page merged-opportunities"><div class="opp-wrap">'+contents+'</div></div>'
-        style='<link rel="stylesheet" href="/opportunities.css?v=20261214">'
+        def panel(*anchors):
+            return block('<div class="opp-page merged-opportunities"><div class="opp-wrap">'+''.join(section(old,s) for s in anchors)+'</div></div>')
+        style='<link rel="stylesheet" href="/opportunities.css?v=20261226">'
         doc=doc.replace('</head>',block(style)+'</head>')
         if impact:
-            doc=doc.replace('<!-- site-audit:proof:start -->',testimonial(QUOTES['items'][0],lang)+'<!-- site-audit:proof:start -->')
-            doc=doc.replace('<!-- polish:cta:start -->',block(contents)+'<!-- polish:cta:start -->')
+            doc=doc.replace('<!-- site-audit:proof:start -->',panel('career')+testimonial(QUOTES['items'][0],lang)+'<!-- site-audit:proof:start -->')
+            doc=doc.replace('<!-- polish:cta:start -->',panel('roles')+'<!-- polish:cta:start -->')
         else:
-            doc=doc.replace('<section class="cta-band">',block(contents)+'<section class="cta-band">',1)
+            doc=doc.replace('<section class="cta-band">',panel('bring','track-record')+'<section class="cta-band">',1)
     elif page=='academic-cv.html':
         old=(base/'academic.html').read_text()
         body=re.search(r'<main\b[^>]*>(.*?)</main>',old,re.S)[1]

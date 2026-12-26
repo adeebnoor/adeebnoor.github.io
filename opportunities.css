@@ -72,3 +72,4 @@ html[lang=ar] .opp-recog h2{font-family:Cairo,Tahoma,Arial,sans-serif;line-heigh
 .merged-opportunities .opp-wrap{width:100%}
 .merged-opportunities .opp-section{scroll-margin-block-start:7rem}
 .merged-opportunities .opp-card{background:white;min-width:0}
+@media(min-width:741px){.opp-timeline li{grid-template-columns:200px minmax(0,1fr)!important}.opp-timeline time{white-space:nowrap}}
