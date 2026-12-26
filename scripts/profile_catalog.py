@@ -25,6 +25,20 @@ GROUPS = {
 }
 
 
+def paper_story(work_id, told, lang):
+    ar = lang=='ar'
+    parts = [('عمّ يتحدث البحث؟' if ar else 'What is it about?', 'story'), ('لماذا يهم؟' if ar else 'Why does it matter?', 'why')]
+    body = ''.join(f'<h4>{label}</h4><p>{e(told[key][lang])}</p>' for label,key in parts)
+    if told.get('perspective'):
+        body += f'<h4>{"من وجهة نظري" if ar else "In my words"}</h4><blockquote><p>{e(told["perspective"][lang])}</p></blockquote>'
+    kudos = (f'<a href="{e(told["kudos"])}" target="_blank" rel="noopener noreferrer" data-analytics-ignore>'
+             f'{"الملخص على Kudos" if ar else "Summary on Kudos"} ↗</a>') if told.get('kudos') else ''
+    share = (f'<button type="button" class="story-share" data-story="work-{work_id}" hidden>'
+             f'{"شارك القصة" if ar else "Share this story"}</button>')
+    return (f'<details class="paper-story"><summary>{e(told["question"][lang])}</summary>{body}'
+            f'<div class="story-actions">{share}{kudos}</div></details>')
+
+
 def record(w, lang, summary=False):
     ar = lang=='ar'
     kind = w['type']
@@ -64,8 +78,7 @@ def record(w, lang, summary=False):
         link = (f'<p class="paper-question"><a href="{"/ar" if ar else ""}/publications.html#work-{w["id"]}" data-analytics-ignore>'
                 f'{e(told["question"][lang])}</a></p>') if told else ''
         return f'<article class="field-paper"><small>{line}</small><h3>{title}</h3>{link}</article>'
-    story = (f'<details class="paper-story"><summary>{e(told["question"][lang])}</summary>'
-             f'<p>{e(told["story"][lang])}</p></details>') if told else ''
+    story = paper_story(w['id'], told, lang) if told else ''
     meta = [f'<bdi>{source}</bdi>']
     if info and info!=source:
         meta.append(f'<bdi>{e(info)}</bdi>')

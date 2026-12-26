@@ -142,3 +142,10 @@ html[lang=ar] .exec-stat[href$="#hospital-it"] b{min-width:0}
 .catalog .record .paper-story p{font-size:16px;line-height:1.75;color:var(--t-ink);padding-block:6px 4px}
 .paper-question{margin:0;font-size:15px;line-height:1.6}
 .paper-question a{color:var(--t-green);text-decoration:underline;text-underline-offset:3px}
+.paper-story h4{font-size:15px;line-height:1.5;margin:14px 0 0;font-weight:600;color:var(--t-ink)}
+.paper-story blockquote{margin:4px 0 0;padding:0;border:0;background:none;font-style:normal}
+.story-actions{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-block:12px 4px;font-size:14px}
+.catalog .paper-story .story-share{width:auto;margin:0;font:inherit;color:var(--t-green);background:transparent;border:1px solid var(--t-green);border-radius:999px;padding:8px 16px;cursor:pointer;min-height:40px}
+.catalog .paper-story .story-share:hover{background:var(--t-green);color:#fff}
+.catalog .paper-story .story-share[hidden]{display:none}
+.story-actions a{color:var(--t-green)}
