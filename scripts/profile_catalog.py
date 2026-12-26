@@ -134,8 +134,7 @@ def publications(lang):
     cards = ''.join(record(w,lang) for w in WORKS)
     return (f'<section class="catalog" id="catalog" data-catalog><div class="label">{count} {label}</div><h2>{title}</h2>'
             f'<p>{note}</p><p class="field-links"><a href="{e(PROFILE["scholar"])}">Google Scholar · <bdi>{scholar_date}</bdi> ↗</a>'
-            f'<a data-analytics-ignore href="{e(CATALOG["source"])}">{source} <bdi>{date}</bdi> ↗</a>'
-            f'<a href="#open-source">{"حالة النشر والتصحيحات" if ar else "Publication status"}</a></p>'
+            f'<a data-analytics-ignore href="{e(CATALOG["source"])}">{source} <bdi>{date}</bdi> ↗</a></p>'
             +tools(lang,GROUPS)+f'<div class="entry-list">{cards}</div>'+more(lang)+'</section>')
 
 
