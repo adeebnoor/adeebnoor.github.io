@@ -167,7 +167,8 @@
         "executive"
       ],
       "bullets": [
-        "Led data governance and built models to forecast workforce demand and guide resource allocation."
+        "Led data governance and built models to forecast workforce demand and guide resource allocation.",
+        "Helped build the national education data strategy with SDAIA and took part in school health data governance with the Ministry of Health."
       ],
       "key": "data",
       "ar": {
@@ -175,7 +176,8 @@
         "title": "مستشار وطني أول لاستراتيجية البيانات",
         "org": "وزارة التعليم · الشؤون المدرسية",
         "bullets": [
-          "قدت حوكمة البيانات وبنيت نماذج للتنبؤ باحتياجات القوى العاملة وتوجيه توزيع الموارد."
+          "قدت حوكمة البيانات وبنيت نماذج للتنبؤ باحتياجات القوى العاملة وتوجيه توزيع الموارد.",
+          "شاركت في بناء الاستراتيجية الوطنية لبيانات التعليم بالتعاون مع سدايا، وفي حوكمة بيانات الصحة المدرسية بالتعاون مع وزارة الصحة."
         ]
       }
     },
@@ -224,7 +226,8 @@
       "bullets": [
         "Led a 70-person technology organization with a SAR 18.8M annual operating budget for clinical systems, infrastructure and security.",
         "Founded SHIFAA, the patient portal that reached 20,000 registered patients by December 2018 and won the Jeddah Creativity Award.",
-        "Led departmental ISO 9001 certification and the modernization of the hospital’s Tier III data center."
+        "Led departmental ISO 9001 certification and the modernization of the hospital’s Tier III data center.",
+        "Oversaw the build of the full IT infrastructure, application operations and systems integration, including AWS cloud services."
       ],
       "key": "hospital",
       "ar": {
@@ -234,7 +237,8 @@
         "bullets": [
           "قدت إدارة تقنية من 70 موظفًا بميزانية تشغيلية سنوية بلغت 18.8 مليون ريال، وشملت مسؤوليتي الأنظمة السريرية والبنية التحتية والأمن.",
           "أسست بوابة «شفاء» التي تجاوز عدد المسجلين فيها 20 ألف مريض بحلول ديسمبر 2018، وفازت بجائزة جدة للإبداع.",
-          "قدت الإدارة للحصول على شهادة ISO 9001 وأشرفت على تحديث مركز بيانات المستشفى المصنّف ضمن الفئة الثالثة (Tier III)."
+          "قدت الإدارة للحصول على شهادة ISO 9001 وأشرفت على تحديث مركز بيانات المستشفى المصنّف ضمن الفئة الثالثة (Tier III).",
+          "أشرفت على بناء البنية التحتية التقنية كاملة وتشغيل التطبيقات والربط بين الأنظمة، بما في ذلك خدمات AWS السحابية."
         ]
       }
     },
