@@ -37,7 +37,10 @@ The 540,000 figure describes national program coverage during 2021–2024. The
 1,000,000 figure is aggregated platform reach from the CV, without a published
 counting method or measurement period. It must not be described as current active
 users, unique people, audited performance or SHIFAA-only reach without further
-evidence. The former platform count mixes operating systems, prototypes and
+evidence. On 27 December 2026 Adeeb Noor confirmed that SHIFAA serves more than
+1,000,000 users, and the executive CV states this in his own account. It is
+self-reported: no hospital report is on file yet. The 20,000 figure is the hospital's
+December 2018 announcement and stays dated wherever it appears. The former platform count mixes operating systems, prototypes and
 ventures, so the public heading describes research translation instead.
 
 The two CVs describe one career for distinct audiences: executive leadership and
