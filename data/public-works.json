@@ -1,7 +1,16 @@
 {
   "source": "https://openalex.org/A5052495689",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "works": [
+    {
+      "id": "W7254844059",
+      "title": "Code and results for: An auditable rule for reusing drug interaction measurements across regimens, and where it should defer to review",
+      "doi": "10.5281/zenodo.25681747",
+      "year": 2026,
+      "date": "2026-12-27",
+      "type": "software",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
     {
       "id": "W7254497651",
       "title": "NullDDI: documented drug non-interactions from US drug labels (reference, representation examples and analysis code)",
@@ -28,6 +37,15 @@
       "date": "2026-12-18",
       "type": "software",
       "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "id": "W7252691182",
+      "title": "Reliable Solar Energy Forecasting Based on Solar Plant Raw Dataset in Tropical Regions Using Stacked Meta-Learners and Hybrid Architectures",
+      "doi": "10.1109/tce.2026.3764668",
+      "year": 2026,
+      "date": "2026-12-17",
+      "type": "article",
+      "journal": "IEEE Transactions on Consumer Electronics"
     },
     {
       "id": "W7250243263",
@@ -456,6 +474,17 @@
       "scholar": "hMod-77fHWUC"
     },
     {
+      "id": "SJV2RwH3_ST0C",
+      "title": "SiNFluD: Creating and Evaluating Figurative Language Dataset for Sindhi",
+      "doi": "",
+      "year": 2026,
+      "date": "2026-05-02",
+      "type": "preprint",
+      "journal": "arXiv",
+      "source_url": "https://arxiv.org/abs/2605.01323",
+      "scholar": "JV2RwH3_ST0C"
+    },
+    {
       "id": "W7150810367",
       "title": "BioUNER: A Benchmark Dataset for Clinical Urdu Named Entity Recognition",
       "doi": "10.48550/arxiv.2604.02904",
@@ -474,15 +503,6 @@
       "type": "article",
       "journal": "International Journal of Energy Research",
       "scholar": "BqipwSGYUEgC"
-    },
-    {
-      "id": "W7252691182",
-      "title": "Reliable Solar Energy Forecasting Based on Solar Plant Raw Dataset in Tropical Regions Using Stacked Meta-Learners and Hybrid Architectures",
-      "doi": "10.1109/tce.2026.3764668",
-      "year": 2026,
-      "date": "2026-12-17",
-      "type": "article",
-      "journal": "IEEE Transactions on Consumer Electronics"
     },
     {
       "id": "W4415609274",
@@ -821,6 +841,17 @@
       "scholar": "IjCSPb-OGe4C"
     },
     {
+      "id": "SUeHWp8X0CEIC",
+      "title": "The Utilization of E-Health in the Kingdom of Saudi Arabia",
+      "doi": "",
+      "year": 2019,
+      "date": "2019-09",
+      "type": "article",
+      "journal": "International Research Journal of Engineering and Technology",
+      "source_url": "https://www.irjet.net/archives/V6/i9/IRJET-V6I9187.pdf",
+      "scholar": "UeHWp8X0CEIC"
+    },
+    {
       "id": "W2952670734",
       "title": "Analysis of the stochastic point reactor using Wiener-Hermite expansion",
       "doi": "10.1016/j.anucene.2019.06.022",
@@ -861,6 +892,17 @@
       "scholar": "W7OEmFMy1HYC"
     },
     {
+      "id": "SeQOLeE2rZwMC",
+      "title": "Seeking standards of health informatics education in Saudi Arabia",
+      "doi": "",
+      "year": 2019,
+      "date": "2019",
+      "type": "article",
+      "journal": "International Journal of Innovative Technology and Exploring Engineering",
+      "source_url": "https://www.ijitee.org/wp-content/uploads/papers/v9i1/A9238119119.pdf",
+      "scholar": "eQOLeE2rZwMC"
+    },
+    {
       "id": "W2790707778",
       "title": "P300 Predicting long-term outcome of ulcerative colitis using a validated histologic index of severity",
       "doi": "10.1093/ecco-jcc/jjx180.427",
@@ -897,39 +939,6 @@
       "type": "dissertation",
       "journal": "CU Scholar (University of Colorado Boulder)",
       "scholar": "u5HHmVD_uO8C"
-    },
-    {
-      "id": "SJV2RwH3_ST0C",
-      "title": "SiNFluD: Creating and Evaluating Figurative Language Dataset for Sindhi",
-      "doi": "",
-      "year": 2026,
-      "date": "2026-05-02",
-      "type": "preprint",
-      "journal": "arXiv",
-      "source_url": "https://arxiv.org/abs/2605.01323",
-      "scholar": "JV2RwH3_ST0C"
-    },
-    {
-      "id": "SeQOLeE2rZwMC",
-      "title": "Seeking standards of health informatics education in Saudi Arabia",
-      "doi": "",
-      "year": 2019,
-      "date": "2019",
-      "type": "article",
-      "journal": "International Journal of Innovative Technology and Exploring Engineering",
-      "source_url": "https://www.ijitee.org/wp-content/uploads/papers/v9i1/A9238119119.pdf",
-      "scholar": "eQOLeE2rZwMC"
-    },
-    {
-      "id": "SUeHWp8X0CEIC",
-      "title": "The Utilization of E-Health in the Kingdom of Saudi Arabia",
-      "doi": "",
-      "year": 2019,
-      "date": "2019-09",
-      "type": "article",
-      "journal": "International Research Journal of Engineering and Technology",
-      "source_url": "https://www.irjet.net/archives/V6/i9/IRJET-V6I9187.pdf",
-      "scholar": "UeHWp8X0CEIC"
     },
     {
       "id": "SMXK_kJrjxJIC",
