@@ -1,7 +1,16 @@
 {
   "source": "https://openalex.org/A5052495689",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "works": [
+    {
+      "id": "W7254889559",
+      "title": "Data and code for: Designing for Curriculum Currency: The CIMT Framework for Trend-Responsive Software Engineering Education",
+      "doi": "10.5281/zenodo.25724049",
+      "year": 2026,
+      "date": "2026-12-28",
+      "type": "dataset",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
     {
       "id": "W7254844059",
       "title": "Code and results for: An auditable rule for reusing drug interaction measurements across regimens, and where it should defer to review",
