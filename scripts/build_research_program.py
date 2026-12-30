@@ -101,6 +101,7 @@ def build(lang):
     body = (f'<section class="rp-vision" id="vision"><div class="kicker">{e(lab["visionKicker"])}</div>'
             f'<p class="rp-vision-label">{e(lab["visionLabel"])}</p><p class="rp-vision-text">{e(lab["vision"])}</p>'
             f'<p class="rp-vision-question">{e(lab["question"])}</p>'
+            f'<p class="rp-vision-question">{e(lab["questionNote"])}</p>'
             f'<p><strong>{e(lab["missionLabel"])}</strong> {e(lab["mission"])}</p></section>')
 
     # 2. Projects: two flagships (RIDI, the method; HEALTHx, the framework), then the supporting projects, then MIYAR as another testing ground
@@ -140,6 +141,7 @@ def build(lang):
     steps = ''.join(f'<li><b>{e(s)}</b> {e(b)}</li>' for s, b in lab['steps'])
     principles = ' · '.join(f'<strong>{e(a)}</strong> {e(b)}' for a, b in lab['principles'])
     body += heading('work', lab['workKicker'], lab['workHeading'], lab['workNote'])
+    body += f'<p class="rp-note"><strong>{e(lab["pilotLabel"])}.</strong> {e(lab["pilot"])}</p>'
     body += (f'<ul class="rp-forms">{forms}</ul>'
              f'<h3 class="rp-subhead">{e(lab["stepsHeading"])}</h3><ol class="rp-steps">{steps}</ol>'
              f'<p class="rp-note rp-how"><strong>{e(lab["howWeWork"])}:</strong> {principles}</p>'
@@ -194,14 +196,13 @@ def build(lang):
     description = lab['lead']
     css_version = hashlib.sha256((ROOT/'research.css').read_bytes()).hexdigest()[:10]
     origin = 'https://adeebnoor.github.io'
-    actions = (link('#projects', lab['heroProjects'], 'primary') + link('#join', lab['heroStudents'])
-               + link('#funders', lab['heroFunders']) + link('#work', lab['heroPartners']))
+    actions = link('#work', lab['heroPartners'], 'primary') + link('#join', lab['heroStudents'])
     doc = f'''<!doctype html><html lang="{lang}"{' dir="rtl"' if ar else ''}><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(description,quote=True)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/inner.css"><link rel="stylesheet" href="/research.css?v={css_version}">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title,quote=True)}"><meta property="og:description" content="{e(description,quote=True)}"><meta property="og:url" content="{origin+prefix}/research.html"><meta property="og:image" content="{origin}/assets/adeeb-lab-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(lab['kicker'],quote=True)}"><meta property="og:locale" content="{'ar_SA' if ar else 'en_US'}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{origin}/assets/adeeb-lab-card.jpg">
-</head><body class="research-program"><section class="page-hero"><div class="wrap"><div class="crumb">{e(lab['kicker'])}</div><h1>{e(lab['heading'])}</h1><p>{e(lab['lead'])}</p><div class="hero-actions">{actions}</div></div></section><main class="wrap content">{body}</main><script>(function(){{function open(){{var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);if(el&&el.classList.contains('rp-project')){{var d=el.querySelector('details');if(d)d.open=true;}}}}addEventListener('hashchange',open);open();}})();</script></body></html>'''
+</head><body class="research-program"><section class="page-hero"><div class="wrap"><div class="crumb">{e(lab['kicker'])}</div><h1>{e(lab['heading'])}</h1><p>{e(lab['lead'])}</p><p>{e(lab['origin'])}</p><div class="hero-actions">{actions}</div></div></section><main class="wrap content">{body}</main><script>(function(){{function open(){{var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);if(el&&el.classList.contains('rp-project')){{var d=el.querySelector('details');if(d)d.open=true;}}}}addEventListener('hashchange',open);open();}})();</script></body></html>'''
     target = ROOT/('ar/research.html' if ar else 'research.html')
     target.write_text(finish(doc, 'research.html', ar))
 
