@@ -282,6 +282,16 @@
       "ar": "ماجستير أو دكتوراه"
      },
      "text": {
+      "en": "Which drug interaction alerts change after an AI model update, and how severe are they?",
+      "ar": "أي تنبيهات التداخلات الدوائية يتغيّر بعد تحديث النموذج، وما شدّتها؟"
+     }
+    },
+    {
+     "level": {
+      "en": "MSc or PhD",
+      "ar": "ماجستير أو دكتوراه"
+     },
+     "text": {
       "en": "Case-level decision-flip audits for Arabic language models after an update",
       "ar": "تدقيق انقلاب القرار على مستوى الحالة في النماذج اللغوية العربية بعد التحديث"
      }

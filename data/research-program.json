@@ -202,7 +202,7 @@
       "contactCta": "Use the contact form",
       "copy": "Email",
       "heading": "We make AI decisions auditable before they are adopted.",
-      "lead": "A research and development lab led by Prof. Adeeb Noor that works as the R&D arm for hospitals, government agencies, companies and universities. We test when an AI system's decision changes for an individual case, and build the evidence an organization needs before it adopts or updates a solution.",
+      "lead": "A research and development lab led by Prof. Adeeb Noor. We study decision-level evidence for AI model updates, starting with drug–drug interaction alerts: we compare the same cases before and after an update to see which alerts appear, which disappear and which need a pharmacist's review. We are looking for a first hospital medication safety team to do this with.",
       "visionKicker": "One vision",
       "visionLabel": "Our vision",
       "vision": "No decision that affects people, whether made by a person or an AI system, is adopted without evidence that can be checked and traced, before adoption and after every change.",
@@ -331,7 +331,7 @@
       "contactHeading": "Have a decision you need to trust?",
       "contactBody": "Send a short description of the problem and your organization, and we will propose a scoping call. Please do not send patient data or unpublished invention details.",
       "flagships": "Flagship work",
-      "flagshipsIntro": "Two lines carry the lab: RIDI, the method, and HEALTHx, the framework where it meets healthcare.",
+      "flagshipsIntro": "Two lines carry the lab: RIDI, the method, applied first to medication alerts, and HEALTHx, the framework where it meets healthcare.",
       "supporting": "Supporting projects",
       "healthxUnits": "HEALTHx research units",
       "exploreHealthx": "Explore HEALTHx",
@@ -360,7 +360,11 @@
       "topicCol": "Open thesis topic",
       "applyHow": "To apply, send your CV and one paragraph: what is the problem, and how would you solve it?",
       "howWeWork": "How we work",
-      "alsoTesting": "Another place to test the questions"
+      "alsoTesting": "Another place to test the questions",
+      "origin": "Since his 2015 PhD on predicting drug–drug interactions and explaining their mechanisms and clinical significance, Adeeb Noor has studied the evidence behind medication alerts.",
+      "questionNote": "Same score. Different decisions.",
+      "pilotLabel": "AI Update Review pilot",
+      "pilot": "We are looking for one hospital that has updated its medication alert system and can review that update with us. Describe the update without including patient information."
     }
   },
   "ar": {
@@ -565,7 +569,7 @@
       "contactCta": "استخدم نموذج التواصل",
       "copy": "البريد",
       "heading": "نجعل قرارات الذكاء الاصطناعي قابلة للتدقيق قبل اعتمادها.",
-      "lead": "مختبر بحث وتطوير يقوده أ.د. أديب نور، يعمل ذراعاً بحثياً للمستشفيات والجهات الحكومية والشركات والجامعات: نختبر متى يتغيّر قرار النظام الذكي لحالة بعينها، ونبني الأدلة التي تحتاجها الجهة قبل أن تعتمد الحل أو تحدّثه.",
+      "lead": "مختبر بحث وتطوير يقوده أ.د. أديب نور. ندرس الدليل على مستوى القرار لتحديثات نماذج الذكاء الاصطناعي، ونبدأ بتنبيهات التداخلات الدوائية: نقارن الحالات نفسها قبل التحديث وبعده لنعرف أي التنبيهات ظهر وأيها اختفى وأيها يحتاج مراجعة الصيدلي. ونبحث عن أول فريق لسلامة الدواء في مستشفى نعمل معه على ذلك.",
       "visionKicker": "رؤية واحدة",
       "visionLabel": "رؤيتنا",
       "vision": "ألّا يُعتمد قرار يمسّ الناس، من إنسان أو نظام ذكي، دون دليل يمكن فحصه وتتبعه، قبل اعتماده وبعد كل تغيير.",
@@ -694,7 +698,7 @@
       "contactHeading": "لديك قرار تريد أن تثق به؟",
       "contactBody": "أرسل وصفاً قصيراً للمشكلة والجهة، وسنقترح مكالمة لتحديد النطاق. لا ترسل بيانات مرضى أو تفاصيل اختراع غير منشورة.",
       "flagships": "العمل الرئيسي",
-      "flagshipsIntro": "خطّان يحملان المختبر: RIDI بوصفه المنهج، وHEALTHx بوصفه الإطار الذي يلتقي فيه المنهج بالرعاية الصحية.",
+      "flagshipsIntro": "خطّان يحملان المختبر: RIDI بوصفه المنهج، ونطبّقه أولاً على تنبيهات الدواء، وHEALTHx بوصفه الإطار الذي يلتقي فيه المنهج بالرعاية الصحية.",
       "supporting": "مشاريع داعمة",
       "healthxUnits": "الوحدات البحثية في HEALTHx",
       "exploreHealthx": "استكشف HEALTHx",
@@ -723,7 +727,11 @@
       "topicCol": "موضوع رسالة مفتوح",
       "applyHow": "للتقديم: أرسل سيرتك الذاتية وفقرة واحدة: ما المشكلة، وكيف ستحلها؟",
       "howWeWork": "كيف نعمل",
-      "alsoTesting": "مكان آخر لاختبار الأسئلة"
+      "alsoTesting": "مكان آخر لاختبار الأسئلة",
+      "origin": "منذ دكتوراه 2015 في التنبؤ بالتداخلات الدوائية وتفسير آلياتها وأهميتها السريرية، يدرس أديب نور الأدلة التي تقوم عليها تنبيهات الدواء.",
+      "questionNote": "الدرجة نفسها، والقرارات مختلفة.",
+      "pilotLabel": "تجربة مراجعة تحديث النظام الذكي",
+      "pilot": "نبحث عن مستشفى واحد حدّث نظام تنبيهات الدواء لديه ويقبل أن يراجع ذلك التحديث معنا. صف التحديث دون أي معلومات عن المرضى."
     }
   }
 }
