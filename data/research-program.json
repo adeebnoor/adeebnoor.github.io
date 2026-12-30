@@ -202,7 +202,7 @@
       "contactCta": "Use the contact form",
       "copy": "Email",
       "heading": "We make AI decisions auditable before they are adopted.",
-      "lead": "A research and development lab led by Prof. Adeeb Noor. We study decision-level evidence for AI model updates, starting with drug–drug interaction alerts: we compare the same cases before and after an update to see which alerts appear, which disappear and which need a pharmacist's review. We are looking for a first hospital medication safety team to do this with.",
+      "lead": "A research and development lab led by Prof. Adeeb Noor. We study decision-level evidence for AI model updates, starting with drug–drug interaction alerts: we compare the same cases before and after an update and report which decisions were kept, which were gained and which were lost. We work from open data and public model releases, so anyone can re-run a result.",
       "visionKicker": "One vision",
       "visionLabel": "Our vision",
       "vision": "No decision that affects people, whether made by a person or an AI system, is adopted without evidence that can be checked and traced, before adoption and after every change.",
@@ -363,8 +363,8 @@
       "alsoTesting": "Another place to test the questions",
       "origin": "Since his 2015 PhD on predicting drug–drug interactions and explaining their mechanisms and clinical significance, Adeeb Noor has studied the evidence behind medication alerts.",
       "questionNote": "Same score. Different decisions.",
-      "pilotLabel": "AI Update Review pilot",
-      "pilot": "We are looking for one hospital that has updated its medication alert system and can review that update with us. Describe the update without including patient information."
+      "pilotLabel": "Open update audits",
+      "pilot": "We audit model updates using public data and public model releases, and publish the code with each result. Checking an audit needs no patient data and no expert panel. If you maintain an open model or dataset that has changed, tell us which release to audit."
     }
   },
   "ar": {
@@ -569,7 +569,7 @@
       "contactCta": "استخدم نموذج التواصل",
       "copy": "البريد",
       "heading": "نجعل قرارات الذكاء الاصطناعي قابلة للتدقيق قبل اعتمادها.",
-      "lead": "مختبر بحث وتطوير يقوده أ.د. أديب نور. ندرس الدليل على مستوى القرار لتحديثات نماذج الذكاء الاصطناعي، ونبدأ بتنبيهات التداخلات الدوائية: نقارن الحالات نفسها قبل التحديث وبعده لنعرف أي التنبيهات ظهر وأيها اختفى وأيها يحتاج مراجعة الصيدلي. ونبحث عن أول فريق لسلامة الدواء في مستشفى نعمل معه على ذلك.",
+      "lead": "مختبر بحث وتطوير يقوده أ.د. أديب نور. ندرس الدليل على مستوى القرار لتحديثات نماذج الذكاء الاصطناعي، ونبدأ بتنبيهات التداخلات الدوائية: نقارن الحالات نفسها قبل التحديث وبعده، ونبيّن أي القرارات بقي وأيها أُضيف وأيها فُقد. نعمل على بيانات مفتوحة وإصدارات نماذج منشورة، فيستطيع أي أحد أن يعيد النتيجة.",
       "visionKicker": "رؤية واحدة",
       "visionLabel": "رؤيتنا",
       "vision": "ألّا يُعتمد قرار يمسّ الناس، من إنسان أو نظام ذكي، دون دليل يمكن فحصه وتتبعه، قبل اعتماده وبعد كل تغيير.",
@@ -730,8 +730,8 @@
       "alsoTesting": "مكان آخر لاختبار الأسئلة",
       "origin": "منذ دكتوراه 2015 في التنبؤ بالتداخلات الدوائية وتفسير آلياتها وأهميتها السريرية، يدرس أديب نور الأدلة التي تقوم عليها تنبيهات الدواء.",
       "questionNote": "الدرجة نفسها، والقرارات مختلفة.",
-      "pilotLabel": "تجربة مراجعة تحديث النظام الذكي",
-      "pilot": "نبحث عن مستشفى واحد حدّث نظام تنبيهات الدواء لديه ويقبل أن يراجع ذلك التحديث معنا. صف التحديث دون أي معلومات عن المرضى."
+      "pilotLabel": "تدقيق مفتوح للتحديثات",
+      "pilot": "ندقّق تحديثات النماذج ببيانات مفتوحة وإصدارات منشورة، وننشر الكود مع كل نتيجة. التحقق من التدقيق لا يحتاج بيانات مرضى ولا لجنة خبراء. إن كنت تشرف على نموذج أو قاعدة بيانات مفتوحة تغيّرت، فأخبرنا أي إصدار ندقّق."
     }
   }
 }
